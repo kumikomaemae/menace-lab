@@ -1,0 +1,36 @@
+# --- never publish: decompiled game internals ---
+dump.cs
+il2cpp_dump/
+DummyDll/
+*.dummy.dll
+
+# --- never publish: game binaries & assets ---
+*.dll
+*.exe
+GameAssembly*
+global-metadata*
+AssetRipper*/
+assets-ripped/
+*.bundle
+*.assets
+
+# --- personal ---
+Saves/
+*.save
+screenshots/
+
+# --- build & tool cruft ---
+bin/
+obj/
+out/
+dump_out/
+*.zip
+*.rar
+*.7z
+
+# --- editor/OS noise ---
+.vs/
+.vscode/
+*.user
+Thumbs.db
+.DS_Store
