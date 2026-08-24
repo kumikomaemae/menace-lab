@@ -1,0 +1,100 @@
+[
+  {
+    "name": "stage.armory",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stage.armory",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "at the armory",
+    "DisplayTitle": "at the armory",
+    "BackgroundImage": "event_stage_05",
+    "m_LocalizedStrings": [
+      "at the armory"
+    ]
+  },
+  {
+    "name": "stage.bridge",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stage.bridge",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "at the bridge",
+    "DisplayTitle": "at the bridge",
+    "BackgroundImage": "event_stage_07",
+    "m_LocalizedStrings": [
+      "at the bridge"
+    ]
+  },
+  {
+    "name": "stage.casino",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stage.casino",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "at the casino",
+    "DisplayTitle": "at the casino",
+    "BackgroundImage": "event_stage_03",
+    "m_LocalizedStrings": [
+      "at the casino"
+    ]
+  },
+  {
+    "name": "stage.command_room",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stage.command_room",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "at the command room",
+    "DisplayTitle": "at the command room",
+    "BackgroundImage": "event_stage_08",
+    "m_LocalizedStrings": [
+      "at the command room"
+    ]
+  },
+  {
+    "name": "stage.hangar",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stage.hangar",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "at the hangar",
+    "DisplayTitle": "at the hangar",
+    "BackgroundImage": "event_stage_07",
+    "m_LocalizedStrings": [
+      "at the hangar"
+    ]
+  },
+  {
+    "name": "stage.med_bay",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stage.med_bay",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "at the med bay",
+    "DisplayTitle": "at the med bay",
+    "BackgroundImage": "event_stage_04",
+    "m_LocalizedStrings": [
+      "at the med bay"
+    ]
+  },
+  {
+    "name": "stage.mess_hall",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stage.mess_hall",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "at the mess hall",
+    "DisplayTitle": "at the mess hall",
+    "BackgroundImage": "event_stage_03",
+    "m_LocalizedStrings": [
+      "at the mess hall"
+    ]
+  }
+]

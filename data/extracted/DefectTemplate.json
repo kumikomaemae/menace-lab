@@ -1,0 +1,546 @@
+[
+  {
+    "name": "defect.accidental_discharge",
+    "Severity": 1,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.accidental_discharge",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.armor_damaged",
+    "Severity": 1,
+    "Chance": 20,
+    "DamageEffect": "damage_effect.armor_damaged",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.autoloader_damaged",
+    "Severity": 1,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.autoloader_damaged",
+    "DisqualifierConditions": [
+      "(ITacticalCondition)"
+    ],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.autoloader_jammed",
+    "Severity": 0,
+    "Chance": 25,
+    "DamageEffect": "damage_effect.autoloader_jammed",
+    "DisqualifierConditions": [
+      "(ITacticalCondition)"
+    ],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.big_fire",
+    "Severity": 2,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.big_fire",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_buckets": [
+        0,
+        0,
+        2
+      ],
+      "_slots": [
+        {
+          "hashCode": 1391475344,
+          "next": 0,
+          "value": "damage_effect.small_fire"
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.controls_overloaded",
+    "Severity": 0,
+    "Chance": 20,
+    "DamageEffect": "damage_effect.controls_overloaded",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.crew_injured",
+    "Severity": 1,
+    "Chance": 25,
+    "DamageEffect": "damage_effect.crew_injured",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.crew_shaken",
+    "Severity": 0,
+    "Chance": 25,
+    "DamageEffect": "damage_effect.crew_shaken",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.critical_hit",
+    "Severity": 2,
+    "Chance": 5,
+    "DamageEffect": "damage_effect.critical_hit",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.destroyed_emp_feedback_inhibitors",
+    "Severity": 2,
+    "Chance": 20,
+    "DamageEffect": "damage_effect.destroyed_emp_capacitators",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.emp_discharge",
+    "Severity": 0,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.emp_discharge",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.energy_cooling_damaged",
+    "Severity": 0,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.small_fire",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.energy_powerlines_damaged",
+    "Severity": 0,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.small_fire",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.engine_damaged",
+    "Severity": 0,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.engine_damaged",
+    "DisqualifierConditions": [
+      "(ITacticalCondition)"
+    ],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.engine_destroyed",
+    "Severity": 2,
+    "Chance": 20,
+    "DamageEffect": "damage_effect.engine_destroyed",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.fuel_leak",
+    "Severity": 1,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.flamethrower_tank_fuel_leak",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.light_weapon_system_damage",
+    "Severity": 0,
+    "Chance": 20,
+    "DamageEffect": "damage_effect.light_weapon_system_damage",
+    "DisqualifierConditions": [
+      "(ITacticalCondition)"
+    ],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.mechanics_damaged",
+    "Severity": 1,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.mechanics_damaged",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.medium_fire",
+    "Severity": 1,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.medium_fire",
+    "DisqualifierConditions": [
+      "(ITacticalCondition)"
+    ],
+    "SkillsRemoved": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.medium_weapon_system_damage",
+    "Severity": 1,
+    "Chance": 25,
+    "DamageEffect": "damage_effect.medium_weapon_system_damage",
+    "DisqualifierConditions": [
+      "(ITacticalCondition)"
+    ],
+    "SkillsRemoved": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.optics_damaged",
+    "Severity": 1,
+    "Chance": 25,
+    "DamageEffect": "damage_effect.optics_damaged",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.passengers_hit",
+    "Severity": 1,
+    "Chance": 60,
+    "DamageEffect": "damage_effect.passengers_hit",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.small_fire",
+    "Severity": 0,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.small_fire",
+    "DisqualifierConditions": [
+      "(ITacticalCondition)"
+    ],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.stabilizers_damaged",
+    "Severity": 0,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.stabilizers_damaged",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.steering_damaged",
+    "Severity": 1,
+    "Chance": 30,
+    "DamageEffect": "damage_effect.steering_damaged",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.walker_arm_lost",
+    "Severity": 2,
+    "Chance": 20,
+    "DamageEffect": "damage_effect.walker_arm_lost",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.walker_knocked_over",
+    "Severity": 0,
+    "Chance": 25,
+    "DamageEffect": "damage_effect.knocked_over",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    }
+  },
+  {
+    "name": "defect.weapon_system_destroyed",
+    "Severity": 2,
+    "Chance": 15,
+    "DamageEffect": "damage_effect.weapon_system_destroyed",
+    "DisqualifierConditions": [],
+    "SkillsRemoved": {
+      "_buckets": [
+        2,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 919061796,
+          "next": -1,
+          "value": "damage_effect.medium_weapon_system_damage"
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": null
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    }
+  }
+]

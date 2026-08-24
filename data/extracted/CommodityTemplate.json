@@ -1,0 +1,1227 @@
+[
+  {
+    "name": "commodity.blazer_card_rare",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.blazer_card_rare",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Rare Blazar Card",
+    "DisplayTitle": "Rare Blazar Card",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A card from a local Wayback CCG worth far more than its actual material costs. This one has extra value becasue it is shiny, has nice art, and/or there are simply fewer copies of it floating around.",
+    "DisplayDescription": "A card from a local Wayback CCG worth far more than its actual material costs. This one has extra value becasue it is shiny, has nice art, and/or there are simply fewer copies of it floating around.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Rare Blazar Card",
+      "",
+      "A card from a local Wayback CCG worth far more than its actual material costs. This one has extra value becasue it is shiny, has nice art, and/or there are simply fewer copies of it floating around."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.blazer_cards_basic",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.blazer_cards_basic",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Basic Blazar Cards",
+    "DisplayTitle": "Basic Blazar Cards",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A card from a local Wayback CCG worth far more than its actual material costs.",
+    "DisplayDescription": "A card from a local Wayback CCG worth far more than its actual material costs.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Basic Blazar Cards",
+      "",
+      "A card from a local Wayback CCG worth far more than its actual material costs."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.civilian_supplies",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.civilian_supplies",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Civilian Supplies",
+    "DisplayTitle": "Civilian Supplies",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "An assortment of food, spare parts, tools and materials.",
+    "DisplayDescription": "An assortment of food, spare parts, tools and materials.",
+    "HasIcon": true,
+    "IconAssetName": "civilian_supplies_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Civilian Supplies",
+      "",
+      "An assortment of food, spare parts, tools and materials."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_alloys",
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_alloys",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Construct Alloys",
+    "DisplayTitle": "Construct Alloys",
+    "ShortName": "Alloys",
+    "DisplayShortName": "Alloys",
+    "Description": "Constructs use unique alloys that have unknown composition and characteristics. A highly sought after resource for advanced material production.",
+    "DisplayDescription": "Constructs use unique alloys that have unknown composition and characteristics. A highly sought after resource for advanced material production.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Construct Alloys",
+      "Alloys",
+      "Constructs use unique alloys that have unknown composition and characteristics. A highly sought after resource for advanced material production."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_electronics",
+    "Rarity": 50,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_electronics",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Construct Electronics",
+    "DisplayTitle": "Construct Electronics",
+    "ShortName": "Electronics",
+    "DisplayShortName": "Electronics",
+    "Description": "The electronic parts used by constructs are highly fragile but technologically advanced. They can be used to enable high-tech weapon research.",
+    "DisplayDescription": "The electronic parts used by constructs are highly fragile but technologically advanced. They can be used to enable high-tech weapon research.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Construct Electronics",
+      "Electronics",
+      "The electronic parts used by constructs are highly fragile but technologically advanced. They can be used to enable high-tech weapon research."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_optics",
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_optics",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Construct Optics",
+    "DisplayTitle": "Construct Optics",
+    "ShortName": "Optics",
+    "DisplayShortName": "Optics",
+    "Description": "The constructs employ high powered advanced optical devices that can be put to use in weapon enhancements, vehicle sensors and more. ",
+    "DisplayDescription": "The constructs employ high powered advanced optical devices that can be put to use in weapon enhancements, vehicle sensors and more. ",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Construct Optics",
+      "Optics",
+      "The constructs employ high powered advanced optical devices that can be put to use in weapon enhancements, vehicle sensors and more. "
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_power_core",
+    "Rarity": 65,
+    "MinCampaignProgress": 0,
+    "TradeValue": 45,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_power_core",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Construct Power Core",
+    "DisplayTitle": "Construct Power Core",
+    "ShortName": "Power Core",
+    "DisplayShortName": "Power Core",
+    "Description": "A construct power core that creates energy for construct entities. So far impossible to recreate or backward engineer and therefore of great worth.",
+    "DisplayDescription": "A construct power core that creates energy for construct entities. So far impossible to recreate or backward engineer and therefore of great worth.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Construct Power Core",
+      "Power Core",
+      "A construct power core that creates energy for construct entities. So far impossible to recreate or backward engineer and therefore of great worth."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_processing_unit",
+    "Rarity": 80,
+    "MinCampaignProgress": 0,
+    "TradeValue": 55,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_processing_unit",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Construct Processing Unit",
+    "DisplayTitle": "Construct Processing Unit",
+    "ShortName": "Processing Unit",
+    "DisplayShortName": "Processing Unit",
+    "Description": "The central processing units of Constructs are embedded deep within their brain tissue, making them exceptionally difficult to extract intact. These units are exceedingly rare and hold immense value for scientists and engineers alike.",
+    "DisplayDescription": "The central processing units of Constructs are embedded deep within their brain tissue, making them exceptionally difficult to extract intact. These units are exceedingly rare and hold immense value for scientists and engineers alike.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Construct Processing Unit",
+      "Processing Unit",
+      "The central processing units of Constructs are embedded deep within their brain tissue, making them exceptionally difficult to extract intact. These units are exceedingly rare and hold immense value for scientists and engineers alike."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.core_world_commodities",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.core_world_commodities",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Core World Commodities",
+    "DisplayTitle": "Core World Commodities",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A collection of valuable commodities from the Core Worlds. Highly sought after by the Wayback people, these items can be traded for basic equipment and essential supplies.",
+    "DisplayDescription": "A collection of valuable commodities from the Core Worlds. Highly sought after by the Wayback people, these items can be traded for basic equipment and essential supplies.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Core World Commodities",
+      "",
+      "A collection of valuable commodities from the Core Worlds. Highly sought after by the Wayback people, these items can be traded for basic equipment and essential supplies."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.core_world_memorabillia",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 65,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.core_world_memorabillia",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Core World Memorabilia",
+    "DisplayTitle": "Core World Memorabilia",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A collection of rare memorabilia from the core worlds. Very valuable when finding the right buyer.",
+    "DisplayDescription": "A collection of rare memorabilia from the core worlds. Very valuable when finding the right buyer.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Core World Memorabilia",
+      "",
+      "A collection of rare memorabilia from the core worlds. Very valuable when finding the right buyer."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.counterfeit_money",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.counterfeit_money",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Counterfeit Money",
+    "DisplayTitle": "Counterfeit Money",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "They look real enough under bad lighting. Pass these off quick and quiet before someone checks the watermark.",
+    "DisplayDescription": "They look real enough under bad lighting. Pass these off quick and quiet before someone checks the watermark.",
+    "HasIcon": true,
+    "IconAssetName": "counterfeit_money_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Counterfeit Money",
+      "",
+      "They look real enough under bad lighting. Pass these off quick and quiet before someone checks the watermark."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.delicious_plants",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 100,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "commodity.delicious_plants",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Delicious Plants",
+    "DisplayTitle": "Delicious Plants",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "It takes some skill and special resources to grow delicious lants like this. A highly valuable commodity in the Wayback, especially for space stations or barren moons.",
+    "DisplayDescription": "It takes some skill and special resources to grow delicious lants like this. A highly valuable commodity in the Wayback, especially for space stations or barren moons.",
+    "HasIcon": true,
+    "IconAssetName": "lost_cargo_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Delicious Plants",
+      "",
+      "It takes some skill and special resources to grow delicious lants like this. A highly valuable commodity in the Wayback, especially for space stations or barren moons."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.fertilizer",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "commodity.fertilizer",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Fertilizer",
+    "DisplayTitle": "Fertilizer",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "It's what plants crave!",
+    "DisplayDescription": "It's what plants crave!",
+    "HasIcon": true,
+    "IconAssetName": "lost_cargo_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Fertilizer",
+      "",
+      "It's what plants crave!"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.high_value_salvage",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 40,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.high_value_salvage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "High Value Salvage",
+    "DisplayTitle": "High Value Salvage",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "High value salvaged parts extracted from wrecks by an experienced crew.",
+    "DisplayDescription": "High value salvaged parts extracted from wrecks by an experienced crew.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "High Value Salvage",
+      "",
+      "High value salvaged parts extracted from wrecks by an experienced crew."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.lost_cargo",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 45,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.lost_cargo",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Lost Cargo",
+    "DisplayTitle": "Lost Cargo",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Boxes with lost cargo, contains valuable electronics and materials.",
+    "DisplayDescription": "Boxes with lost cargo, contains valuable electronics and materials.",
+    "HasIcon": true,
+    "IconAssetName": "lost_cargo_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Lost Cargo",
+      "",
+      "Boxes with lost cargo, contains valuable electronics and materials."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.meager_plants",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "commodity.meager_plants",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Meager Plants",
+    "DisplayTitle": "Meager Plants",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "These meager plants are edible but lack fertilizers to be really nutritious.",
+    "DisplayDescription": "These meager plants are edible but lack fertilizers to be really nutritious.",
+    "HasIcon": true,
+    "IconAssetName": "lost_cargo_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Meager Plants",
+      "",
+      "These meager plants are edible but lack fertilizers to be really nutritious."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.moonshine_crates",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.moonshine_crates",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Moonshine Crates",
+    "DisplayTitle": "Moonshine Crates",
+    "ShortName": "Moonshine Crates",
+    "DisplayShortName": "Moonshine Crates",
+    "Description": "Crates filled with Moonshine bottles. A highly desireable trading commodity in the Wayback",
+    "DisplayDescription": "Crates filled with Moonshine bottles. A highly desireable trading commodity in the Wayback",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Moonshine Crates",
+      "Moonshine Crates",
+      "Crates filled with Moonshine bottles. A highly desireable trading commodity in the Wayback"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.nutritious_plants",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "commodity.nutritious_plants",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Nutritious Plants",
+    "DisplayTitle": "Nutritious Plants",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Nutritious plants that can be traded well on the Wayback's Black Market.",
+    "DisplayDescription": "Nutritious plants that can be traded well on the Wayback's Black Market.",
+    "HasIcon": true,
+    "IconAssetName": "lost_cargo_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Nutritious Plants",
+      "",
+      "Nutritious plants that can be traded well on the Wayback's Black Market."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.salvaged_parts",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 20,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.salvaged_parts",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Salvaged Parts",
+    "DisplayTitle": "Salvaged Parts",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Salvaged electronics, weapons and other vehicle parts from destroyed hardware.",
+    "DisplayDescription": "Salvaged electronics, weapons and other vehicle parts from destroyed hardware.",
+    "HasIcon": true,
+    "IconAssetName": "salvaged_parts_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Salvaged Parts",
+      "",
+      "Salvaged electronics, weapons and other vehicle parts from destroyed hardware."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.single_moonshine_crate",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 20,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.single_moonshine_crate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Moonshine Crate",
+    "DisplayTitle": "Moonshine Crate",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A crate filled with a couple of Moonshine bottles. A highly desireable trading commodity in the Wayback",
+    "DisplayDescription": "A crate filled with a couple of Moonshine bottles. A highly desireable trading commodity in the Wayback",
+    "HasIcon": true,
+    "IconAssetName": "moonshine_crate_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Moonshine Crate",
+      "",
+      "A crate filled with a couple of Moonshine bottles. A highly desireable trading commodity in the Wayback"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.spare_parts",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 5,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.spare_parts",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Spare Parts",
+    "DisplayTitle": "Spare Parts",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A small batch of spare parts, always useful in the Wayback. Ideal to smooth out trades on the blackmarket.",
+    "DisplayDescription": "A small batch of spare parts, always useful in the Wayback. Ideal to smooth out trades on the blackmarket.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Spare Parts",
+      "",
+      "A small batch of spare parts, always useful in the Wayback. Ideal to smooth out trades on the blackmarket."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.synthetic_drugs",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.synthetic_drugs",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Synthetic Drugs",
+    "DisplayTitle": "Synthetic Drugs",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Tightly packed boxes of valuable synthetic drugs.",
+    "DisplayDescription": "Tightly packed boxes of valuable synthetic drugs.",
+    "HasIcon": true,
+    "IconAssetName": "synthetic_drugs_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Synthetic Drugs",
+      "",
+      "Tightly packed boxes of valuable synthetic drugs."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.valuable_minerals",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 80,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.valuable_minerals",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Valuable Minerals",
+    "DisplayTitle": "Valuable Minerals",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Crates of valuable minerals, highly sought after in the wayback.",
+    "DisplayDescription": "Crates of valuable minerals, highly sought after in the wayback.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Valuable Minerals",
+      "",
+      "Crates of valuable minerals, highly sought after in the wayback."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_advanced_alloys",
+    "Rarity": 25,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_advanced_alloys",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Advanced Alloys",
+    "DisplayTitle": "Advanced Alloys",
+    "ShortName": "Alloys",
+    "DisplayShortName": "Alloys",
+    "Description": "Samples of unknown metal alloys taken from construct husks. These offer novel and baffling characteristics and can not yet be synthesised by any means.",
+    "DisplayDescription": "Samples of unknown metal alloys taken from construct husks. These offer novel and baffling characteristics and can not yet be synthesised by any means.",
+    "HasIcon": true,
+    "IconAssetName": "advanced_alloys_144x144",
+    "Tags": [
+      "commodity",
+      "crafting_material"
+    ],
+    "m_LocalizedStrings": [
+      "Advanced Alloys",
+      "Alloys",
+      "Samples of unknown metal alloys taken from construct husks. These offer novel and baffling characteristics and can not yet be synthesised by any means."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_bioprocessor",
+    "Rarity": 60,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_bioprocessor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Bioprocessor",
+    "DisplayTitle": "Bioprocessor",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "An amalgamation of biological and electronic components creating a highly advanced bioprocessor.",
+    "DisplayDescription": "An amalgamation of biological and electronic components creating a highly advanced bioprocessor.",
+    "HasIcon": true,
+    "IconAssetName": "bio_processor_144x144",
+    "Tags": [
+      "commodity",
+      "crafting_material"
+    ],
+    "m_LocalizedStrings": [
+      "Bioprocessor",
+      "",
+      "An amalgamation of biological and electronic components creating a highly advanced bioprocessor."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_cybernetic_optics",
+    "Rarity": 31,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_cybernetic_optics",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Cybernetic Optics",
+    "DisplayTitle": "Cybernetic Optics",
+    "ShortName": "Optics",
+    "DisplayShortName": "Optics",
+    "Description": "Advanced cybernetic optical devices harvested from intact construct remnants.",
+    "DisplayDescription": "Advanced cybernetic optical devices harvested from intact construct remnants.",
+    "HasIcon": true,
+    "IconAssetName": "cybernetic_optics_144x144",
+    "Tags": [
+      "commodity",
+      "crafting_material"
+    ],
+    "m_LocalizedStrings": [
+      "Cybernetic Optics",
+      "Optics",
+      "Advanced cybernetic optical devices harvested from intact construct remnants."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_fusion_power_cells",
+    "Rarity": 50,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_fusion_power_cells",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Fusion Power Cells",
+    "DisplayTitle": "Fusion Power Cells",
+    "ShortName": "Power Cells",
+    "DisplayShortName": "Power Cells",
+    "Description": "High energy power cells widely used by construct entities to fuel their advanced devices, mechanisms and bodies.",
+    "DisplayDescription": "High energy power cells widely used by construct entities to fuel their advanced devices, mechanisms and bodies.",
+    "HasIcon": true,
+    "IconAssetName": "fusion_power_cells_144x144",
+    "Tags": [
+      "commodity",
+      "crafting_material"
+    ],
+    "m_LocalizedStrings": [
+      "Fusion Power Cells",
+      "Power Cells",
+      "High energy power cells widely used by construct entities to fuel their advanced devices, mechanisms and bodies."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_mutated_tissue",
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 40,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_mutated_tissue",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Mutated Tissue",
+    "DisplayTitle": "Mutated Tissue",
+    "ShortName": "Tissue",
+    "DisplayShortName": "Tissue",
+    "Description": "Mutated and wildly grown tissue with unique physical and chemical properties.",
+    "DisplayDescription": "Mutated and wildly grown tissue with unique physical and chemical properties.",
+    "HasIcon": true,
+    "IconAssetName": "mutated_tissue_144x144",
+    "Tags": [
+      "commodity",
+      "crafting_material"
+    ],
+    "m_LocalizedStrings": [
+      "Mutated Tissue",
+      "Tissue",
+      "Mutated and wildly grown tissue with unique physical and chemical properties."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_volatile_reagents",
+    "Rarity": 30,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_volatile_reagents",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Volatile Reagents",
+    "DisplayTitle": "Volatile Reagents",
+    "ShortName": "Reagents",
+    "DisplayShortName": "Reagents",
+    "Description": "Highly volatile reagents extracted from construct innards as well as weapon systems and power units. These have to be handled with extreme care and are highly explosive.",
+    "DisplayDescription": "Highly volatile reagents extracted from construct innards as well as weapon systems and power units. These have to be handled with extreme care and are highly explosive.",
+    "HasIcon": true,
+    "IconAssetName": "volatile_reagents_144x144",
+    "Tags": [
+      "commodity",
+      "crafting_material"
+    ],
+    "m_LocalizedStrings": [
+      "Volatile Reagents",
+      "Reagents",
+      "Highly volatile reagents extracted from construct innards as well as weapon systems and power units. These have to be handled with extreme care and are highly explosive."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.construct_weapon_parts",
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.construct_weapon_parts",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Construct Weapon Parts",
+    "DisplayTitle": "Construct Weapon Parts",
+    "ShortName": "Weapon Parts",
+    "DisplayShortName": "Weapon Parts",
+    "Description": "Salvaged and deconstructed parts of various construct weapons or weaponized devices.",
+    "DisplayDescription": "Salvaged and deconstructed parts of various construct weapons or weaponized devices.",
+    "HasIcon": true,
+    "IconAssetName": "construct_weapon_parts_144x144",
+    "Tags": [
+      "commodity",
+      "crafting_material"
+    ],
+    "m_LocalizedStrings": [
+      "Construct Weapon Parts",
+      "Weapon Parts",
+      "Salvaged and deconstructed parts of various construct weapons or weaponized devices."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.aliens_trash_alien_eggs",
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 40,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.aliens_trash_alien_eggs",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Alien Eggs",
+    "DisplayTitle": "Alien Eggs",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A few intact alien eggs. The right person will give a lot to get their hands on this. ",
+    "DisplayDescription": "A few intact alien eggs. The right person will give a lot to get their hands on this. ",
+    "HasIcon": true,
+    "IconAssetName": "alien_eggs_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Alien Eggs",
+      "",
+      "A few intact alien eggs. The right person will give a lot to get their hands on this. "
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.aliens_trash_chitin_plates",
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.aliens_trash_chitin_plates",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Chitin Plates",
+    "DisplayTitle": "Chitin Plates",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A collection of intact chitin plates. Used as a medical ingredient in the Wayback.",
+    "DisplayDescription": "A collection of intact chitin plates. Used as a medical ingredient in the Wayback.",
+    "HasIcon": true,
+    "IconAssetName": "chitin_plates_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Chitin Plates",
+      "",
+      "A collection of intact chitin plates. Used as a medical ingredient in the Wayback."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.aliens_trash_razor_claw",
+    "Rarity": 25,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.aliens_trash_razor_claw",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Razor Claw",
+    "DisplayTitle": "Razor Claw",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A well preserved razor claw. These claws are highly valued as trophies among hunters and collectors.",
+    "DisplayDescription": "A well preserved razor claw. These claws are highly valued as trophies among hunters and collectors.",
+    "HasIcon": true,
+    "IconAssetName": "razor_claws_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Razor Claw",
+      "",
+      "A well preserved razor claw. These claws are highly valued as trophies among hunters and collectors."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.aliens_trash_xeno_glands",
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.aliens_trash_xeno_glands",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Xeno Glands",
+    "DisplayTitle": "Xeno Glands",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Xeno glands harvested from local critters. The substances produced by it are sought after for chemical and medicinal laboratories.",
+    "DisplayDescription": "Xeno glands harvested from local critters. The substances produced by it are sought after for chemical and medicinal laboratories.",
+    "HasIcon": true,
+    "IconAssetName": "xeno_glands_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Xeno Glands",
+      "",
+      "Xeno glands harvested from local critters. The substances produced by it are sought after for chemical and medicinal laboratories."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.pirates_trash_large_trinkets",
+    "Rarity": 25,
+    "MinCampaignProgress": 0,
+    "TradeValue": 20,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.pirates_trash_large_trinkets",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Large Trinkets",
+    "DisplayTitle": "Large Trinkets",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A haul of large valuables like memorabilia, jewelry and art pieces.",
+    "DisplayDescription": "A haul of large valuables like memorabilia, jewelry and art pieces.",
+    "HasIcon": true,
+    "IconAssetName": "large_trinkets_144x144",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Large Trinkets",
+      "",
+      "A haul of large valuables like memorabilia, jewelry and art pieces."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.pirates_trash_looted_supplies",
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.pirates_trash_looted_supplies",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Looted Supplies",
+    "DisplayTitle": "Looted Supplies",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Supplies looted by the pirates and stashed away to trade or sell later.",
+    "DisplayDescription": "Supplies looted by the pirates and stashed away to trade or sell later.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Looted Supplies",
+      "",
+      "Supplies looted by the pirates and stashed away to trade or sell later."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.pirates_trash_small_trinkets",
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.pirates_trash_small_trinkets",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Small Trinkets",
+    "DisplayTitle": "Small Trinkets",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A selection of small valuables, the pirates usually call trinkets.",
+    "DisplayDescription": "A selection of small valuables, the pirates usually call trinkets.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Small Trinkets",
+      "",
+      "A selection of small valuables, the pirates usually call trinkets."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.pirates_trash_stolen_trade_goods",
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.pirates_trash_stolen_trade_goods",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Stolen Trade Goods",
+    "DisplayTitle": "Stolen Trade Goods",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Crates of stolen trade goods like spare parts, electronics, and chemicals that have a high value in the Wayback.",
+    "DisplayDescription": "Crates of stolen trade goods like spare parts, electronics, and chemicals that have a high value in the Wayback.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Stolen Trade Goods",
+      "",
+      "Crates of stolen trade goods like spare parts, electronics, and chemicals that have a high value in the Wayback."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.rogue_army_trash_intelligence_folder",
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 40,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.rogue_army_trash_intelligence_folder",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Intelligence Folder",
+    "DisplayTitle": "Intelligence Folder",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A digital intelligence folder saved on a physical medium. Contains classified military documents.",
+    "DisplayDescription": "A digital intelligence folder saved on a physical medium. Contains classified military documents.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Intelligence Folder",
+      "",
+      "A digital intelligence folder saved on a physical medium. Contains classified military documents."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.rogue_army_trash_military_comms_devices",
+    "Rarity": 25,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.rogue_army_trash_military_comms_devices",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Military Comms Devices",
+    "DisplayTitle": "Military Comms Devices",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A set of military grade comms devices. Hard to come by and essential for any military operation.",
+    "DisplayDescription": "A set of military grade comms devices. Hard to come by and essential for any military operation.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Military Comms Devices",
+      "",
+      "A set of military grade comms devices. Hard to come by and essential for any military operation."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.rogue_army_trash_repair_tools",
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 20,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.rogue_army_trash_repair_tools",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Repair Tools",
+    "DisplayTitle": "Repair Tools",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A box of repair tools that is needed for any general maintenance task.",
+    "DisplayDescription": "A box of repair tools that is needed for any general maintenance task.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Repair Tools",
+      "",
+      "A box of repair tools that is needed for any general maintenance task."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "commodity.rogue_army_trash_weapon_parts",
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity.rogue_army_trash_weapon_parts",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Weapon Parts",
+    "DisplayTitle": "Weapon Parts",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A small set of weapon parts that can be used to repair and maintain firearms.",
+    "DisplayDescription": "A small set of weapon parts that can be used to repair and maintain firearms.",
+    "HasIcon": true,
+    "IconAssetName": "materials",
+    "Tags": [
+      "commodity"
+    ],
+    "m_LocalizedStrings": [
+      "Weapon Parts",
+      "",
+      "A small set of weapon parts that can be used to repair and maintain firearms."
+    ],
+    "Icon": null
+  }
+]

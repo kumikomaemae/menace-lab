@@ -1,0 +1,236 @@
+[
+  {
+    "name": "weather.desert_clear",
+    "AmbientSound": {
+      "bankId": -1906935000,
+      "itemId": 893842658
+    },
+    "DisableDustEffects": false,
+    "ForceActivateStaticLamps": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.desert_clear",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Clear",
+    "DisplayTitle": "Clear",
+    "CameraEffect": null,
+    "SkillToApply": null,
+    "DawnTemplate": "lightcondition.mock_day",
+    "DayTemplate": "lightcondition.mock_day",
+    "DuskTemplate": "lightcondition.mock_day",
+    "NightTemplate": "lightcondition.mock_night",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Clear"
+    ]
+  },
+  {
+    "name": "weather.desert_overcast",
+    "AmbientSound": {
+      "bankId": -1906935000,
+      "itemId": 893842658
+    },
+    "DisableDustEffects": false,
+    "ForceActivateStaticLamps": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.desert_overcast",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Overcast",
+    "DisplayTitle": "Overcast",
+    "CameraEffect": null,
+    "SkillToApply": null,
+    "DawnTemplate": "lightcondition.mock_dayovercast",
+    "DayTemplate": "lightcondition.mock_dayovercast",
+    "DuskTemplate": "lightcondition.mock_dayovercast",
+    "NightTemplate": "lightcondition.mock_night",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Overcast"
+    ]
+  },
+  {
+    "name": "weather.desert_sandstorm",
+    "AmbientSound": {
+      "bankId": -1906935000,
+      "itemId": 893842658
+    },
+    "DisableDustEffects": false,
+    "ForceActivateStaticLamps": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.desert_sandstorm",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Sandstorm",
+    "DisplayTitle": "Sandstorm",
+    "CameraEffect": "sandstorm_fog",
+    "SkillToApply": "effect.weather.sandstorm",
+    "DawnTemplate": "lightcondition.mock_daysandstorm",
+    "DayTemplate": "lightcondition.mock_daysandstorm",
+    "DuskTemplate": "lightcondition.mock_daysandstorm",
+    "NightTemplate": "lightcondition.mock_nightsandstorm",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Sandstorm"
+    ]
+  },
+  {
+    "name": "weather.snow_clear",
+    "AmbientSound": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "DisableDustEffects": false,
+    "ForceActivateStaticLamps": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.snow_clear",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Clear",
+    "DisplayTitle": "Clear",
+    "CameraEffect": null,
+    "SkillToApply": null,
+    "DawnTemplate": "lightcondition.dice_day",
+    "DayTemplate": "lightcondition.dice_day",
+    "DuskTemplate": "lightcondition.dice_day",
+    "NightTemplate": "lightcondition.dice_night",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Clear"
+    ]
+  },
+  {
+    "name": "weather.snow_light_snowfall",
+    "AmbientSound": {
+      "bankId": -1906935000,
+      "itemId": 1564846705
+    },
+    "DisableDustEffects": false,
+    "ForceActivateStaticLamps": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.snow_light_snowfall",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Light Snowfall",
+    "DisplayTitle": "Light Snowfall",
+    "CameraEffect": "camera_effect_snow",
+    "SkillToApply": "effect.weather.snowfall",
+    "DawnTemplate": "lightcondition.dice_dayovercast",
+    "DayTemplate": "lightcondition.dice_dayovercast",
+    "DuskTemplate": "lightcondition.dice_dayovercast",
+    "NightTemplate": "lightcondition.dice_nightovercast",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Light Snowfall"
+    ]
+  },
+  {
+    "name": "weather.snow_snowstorm",
+    "AmbientSound": {
+      "bankId": -1906935000,
+      "itemId": 1564846705
+    },
+    "DisableDustEffects": false,
+    "ForceActivateStaticLamps": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.snow_snowstorm",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Snowstorm",
+    "DisplayTitle": "Snowstorm",
+    "CameraEffect": "snowstorm_fog",
+    "SkillToApply": "effect.weather.snowstorm",
+    "DawnTemplate": "lightcondition.dice_daysnowstorm",
+    "DayTemplate": "lightcondition.dice_daysnowstorm",
+    "DuskTemplate": "lightcondition.dice_daysnowstorm",
+    "NightTemplate": "lightcondition.dice_nightsnowstorm",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Snowstorm"
+    ]
+  },
+  {
+    "name": "weather.temperate_heavy_rain",
+    "AmbientSound": {
+      "bankId": -1906935000,
+      "itemId": 1693704685
+    },
+    "DisableDustEffects": true,
+    "ForceActivateStaticLamps": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.temperate_heavy_rain",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Heavy Rain",
+    "DisplayTitle": "Heavy Rain",
+    "CameraEffect": "camera_effect_heavy_rain",
+    "SkillToApply": "effect.weather.heavy_rain",
+    "DawnTemplate": "lightcondition.backbone_dayovercast",
+    "DayTemplate": "lightcondition.backbone_dayovercast",
+    "DuskTemplate": "lightcondition.backbone_dayovercast",
+    "NightTemplate": "lightcondition.backbone_night",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Heavy Rain"
+    ]
+  },
+  {
+    "name": "weather.temperate_light_rain",
+    "AmbientSound": {
+      "bankId": -1906935000,
+      "itemId": 159670284
+    },
+    "DisableDustEffects": true,
+    "ForceActivateStaticLamps": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.temperate_light_rain",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Light Rain",
+    "DisplayTitle": "Light Rain",
+    "CameraEffect": "camera_effect_rain",
+    "SkillToApply": null,
+    "DawnTemplate": "lightcondition.backbone_dayovercast",
+    "DayTemplate": "lightcondition.backbone_dayovercast",
+    "DuskTemplate": "lightcondition.backbone_dayovercast",
+    "NightTemplate": "lightcondition.backbone_night",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Light Rain"
+    ]
+  },
+  {
+    "name": "weather.temperate_partly_cloudy",
+    "AmbientSound": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "DisableDustEffects": false,
+    "ForceActivateStaticLamps": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weather.temperate_partly_cloudy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Partly Cloudy",
+    "DisplayTitle": "Partly Cloudy",
+    "CameraEffect": null,
+    "SkillToApply": null,
+    "DawnTemplate": "lightcondition.backbone_day",
+    "DayTemplate": "lightcondition.backbone_day",
+    "DuskTemplate": "lightcondition.backbone_day",
+    "NightTemplate": "lightcondition.backbone_night",
+    "WindControlsTemplate": "wind.calm",
+    "m_LocalizedStrings": [
+      "Partly Cloudy"
+    ]
+  }
+]

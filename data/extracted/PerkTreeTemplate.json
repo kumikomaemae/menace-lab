@@ -1,0 +1,1382 @@
+[
+  {
+    "name": "perk_tree.achilleas_vehicle",
+    "Perks": [
+      {
+        "Skill": "perk.expert_pilot_vehicle",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.lancer",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.dash_walker",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.disruptive_fire",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.fortify",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.drive_by",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.shieldwall",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.vanguard",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.critical_hits",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.full_send",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.bog_vehicle",
+    "Perks": [
+      {
+        "Skill": "perk.expert_pilot_vehicle",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.recycled_parts",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.fragmentation",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.hotwire_vehicle",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.standby",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.critical_hits",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.minimize_silhouette",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fortify",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.overload_vehicle",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.steady_gun",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.lucky_shot",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.carda",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.call_out_target",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.first_aid",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.mobile_infantry",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.share_the_load",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.steady_gun",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.hit_the_deck",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.stubborn",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.full_send",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.team_spirit",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.corlain",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.ice_in_the_veins_corlain",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.quick_hands",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.door_to_door_corlain",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.shooting_gallery",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.pointfire",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.backup_plan_corlain",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.determined",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.vanguard",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.commando",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.nothing_personal_corlain",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.darby",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.covert_ops",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.scavenger",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.standby",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.sharpshooter",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.ambush",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.vanguard",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.take_aim",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.minimize_silhouette",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.commando",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.impossible_shot",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.exconde_vehicle",
+    "Perks": [
+      {
+        "Skill": "perk.expert_pilot_vehicle",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.shepherd",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.fervor",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.hotwire_vehicle",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.unbreakable_vehicle",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.steady_gun",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.minimize_silhouette",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.call_out_target",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.sharpshooter",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.divine_intervention",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.greifinger",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.recover",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.demolitions_expert",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.sharpshooter",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.fortify",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.grenadier",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.vanguard",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.deploy_decoy",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.assassin",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.ivy",
+    "Perks": [
+      {
+        "Skill": "perk.expert_pilot_vehicle",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.shoot_and_scoot",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.fragmentation",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.standby",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.demolitions_expert",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.steady_gun",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.call_out_target",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.directed_fire",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.to_shreds_vehicle",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.barrage",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.full_send",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.kubra",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.payback",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.quick_hands",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.juiced",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.candyman",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.finisher",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.counter_strike",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.to_shreds_vehicle",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.berserk",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.sharpshooter",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.lim",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.run_and_gun",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.mobile_infantry",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.stubborn",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.return_of_serve",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.pointfire",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.grenadier",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.counter_strike",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.berserk",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.blaze_of_glory",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.murdock_vehicle",
+    "Perks": [
+      {
+        "Skill": "perk.expert_pilot_vehicle",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.insurance_murdock",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zb_license_agreement_murdock",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.quick_hands",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.drive_by",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.short_squeeze_murdock",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.take_aim",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fortify",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.overtime_murdock",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.sharpshooter",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.pike",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.standby",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.inspiring_presence",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.call_out_target",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.disruptive_fire",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.determined",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fortify",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.this_is_my_rifle",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.command_rally",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.stalwart_pike_unique",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.firing_line",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.rewa_vehicle",
+    "Perks": [
+      {
+        "Skill": "perk.expert_pilot_vehicle",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.roadkill",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.grind_down",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.to_shreds_vehicle",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.unbreakable_vehicle",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.drive_by",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.vanguard",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fury",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.finisher",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.berserk",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.commando",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.sachin",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.suppressive_fire",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.determined",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.this_is_my_rifle",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.standby",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.steady_gun",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fortify",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.call_out_target",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.jump_the_grenade",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.firing_line",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.reinforcements",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.sy",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.trinketing",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.scavenger",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.hit_the_deck",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.resourceful",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.steady_gun",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.quick_hands",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.disruptive_fire",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fragmentation",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.critical_hits",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.pirates_luck",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.tech",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.demolitions_expert",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.quick_hands",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.linebreaker",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.pointfire",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fragmentation",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.determined",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.long_bomb",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.full_send",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.die_hard",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.vamplew",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.taunt",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.disdain",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.shooting_gallery",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.disruptive_fire",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.pointfire",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.fortify",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.stubborn",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.flamboyant",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.critical_hits",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.full_send",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.weiwu",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.destination_known_weiwu",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.stubborn",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.mobile_infantry",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.divination_by_combat_weiwu",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.zig_zag",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.pointfire",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.critical_hits",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.the_first_sacrifice_weiwu",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.spear_of_the_spine_weiwu",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.counter_strike",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.wetteroth",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.thats_a_knife",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.if_it_bleeds",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.wire_slings",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.call_out_target",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.finisher",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.vanguard",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.take_aim",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.minimize_silhouette",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.finishing_shot",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.critical_hits",
+        "Tier": 4
+      }
+    ]
+  },
+  {
+    "name": "perk_tree.yaz",
+    "Perks": [
+      {
+        "Skill": "perk.athletic",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.solid_grouping",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.new_tricks",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.scout",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.fearsome",
+        "Tier": 1
+      },
+      {
+        "Skill": "perk.buff",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.bags_belts",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.if_it_bleeds",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.mobile_infantry",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.gostepriimstvo_babushki",
+        "Tier": 2
+      },
+      {
+        "Skill": "perk.close_and_personal",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.tankbuster",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.counter_strike",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.finisher",
+        "Tier": 3
+      },
+      {
+        "Skill": "perk.berserk",
+        "Tier": 4
+      },
+      {
+        "Skill": "perk.commando",
+        "Tier": 4
+      }
+    ]
+  }
+]

@@ -1,0 +1,530 @@
+[
+  {
+    "name": "display_display_mode",
+    "IsActive": true,
+    "UIStyle": 1,
+    "DefaultValueIndex": 1,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "display_display_mode",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Fullscreen\nFullscreen Window\nWindowed",
+    "m_TranslatedValues": [
+      "Fullscreen",
+      "Fullscreen Window",
+      "Windowed"
+    ],
+    "Name": "Display Mode",
+    "m_LocalizedStrings": [
+      "Display Mode",
+      "Fullscreen\nFullscreen Window\nWindowed"
+    ]
+  },
+  {
+    "name": "display_max_frame_rate",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "display_max_frame_rate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Unlimited\n30\n60\n90\n120\n144\n240\n300",
+    "m_TranslatedValues": [
+      "Unlimited",
+      "30",
+      "60",
+      "90",
+      "120",
+      "144",
+      "240",
+      "300"
+    ],
+    "Name": "Max. Frame Rate",
+    "m_LocalizedStrings": [
+      "Max. Frame Rate",
+      "Unlimited\n30\n60\n90\n120\n144\n240\n300"
+    ]
+  },
+  {
+    "name": "general_text_language",
+    "IsActive": true,
+    "UIStyle": 1,
+    "DefaultValueIndex": 0,
+    "TranslateValues": false,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_text_language",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "English\nDeutsch (German)\nFrançais (French)\nPolski (Polish)\nEspañol (Spanish)\nPortuguês BR (Portuguese - BR)\nРусский (Russian)\n日本語 (Japanese)\n한국어 (Korean)\n简体中文 (Simplified Chinese)\n繁體中文 (Traditional Chinese)\nTürkçe (Turkish)\nукраїнська (Ukrainian)",
+    "m_TranslatedValues": [
+      "English",
+      "Deutsch (German)",
+      "Français (French)",
+      "Polski (Polish)",
+      "Español (Spanish)",
+      "Português BR (Portuguese - BR)",
+      "Русский (Russian)",
+      "日本語 (Japanese)",
+      "한국어 (Korean)",
+      "简体中文 (Simplified Chinese)",
+      "繁體中文 (Traditional Chinese)",
+      "Türkçe (Turkish)",
+      "українська (Ukrainian)"
+    ],
+    "Name": "Text Language",
+    "m_LocalizedStrings": [
+      "Text Language",
+      "English\nDeutsch (German)\nFrançais (French)\nPolski (Polish)\nEspañol (Spanish)\nPortuguês BR (Portuguese - BR)\nРусский (Russian)\n日本語 (Japanese)\n한국어 (Korean)\n简体中文 (Simplified Chinese)\n繁體中文 (Traditional Chinese)\nTürkçe (Turkish)\nукраїнська (Ukrainian)"
+    ]
+  },
+  {
+    "name": "general_video_codec",
+    "IsActive": true,
+    "UIStyle": 1,
+    "DefaultValueIndex": 0,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_video_codec",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "H.264\nVP8",
+    "m_TranslatedValues": [
+      "H.264",
+      "VP8"
+    ],
+    "Name": "Video Codec",
+    "m_LocalizedStrings": [
+      "Video Codec",
+      "H.264\nVP8"
+    ]
+  },
+  {
+    "name": "graphics_ambient_occlusion_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_ambient_occlusion_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nLow\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Off",
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Ambient Occlusion Quality",
+    "m_LocalizedStrings": [
+      "Ambient Occlusion Quality",
+      "Off\nLow\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_anti_aliasing",
+    "IsActive": true,
+    "UIStyle": 1,
+    "DefaultValueIndex": 4,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_anti_aliasing",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nFXAA\nSMAA Low\nSMAA Medium\nSMAA High",
+    "m_TranslatedValues": [
+      "Off",
+      "FXAA",
+      "SMAA Low",
+      "SMAA Medium",
+      "SMAA High"
+    ],
+    "Name": "Anti-Aliasing",
+    "m_LocalizedStrings": [
+      "Anti-Aliasing",
+      "Off\nFXAA\nSMAA Low\nSMAA Medium\nSMAA High"
+    ]
+  },
+  {
+    "name": "graphics_bloom_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 1,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_bloom_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Bloom Quality",
+    "m_LocalizedStrings": [
+      "Bloom Quality",
+      "Low\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_contact_shadows_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_contact_shadows_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nLow\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Off",
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Contact Shadows Quality",
+    "m_LocalizedStrings": [
+      "Contact Shadows Quality",
+      "Off\nLow\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_depth_of_field_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_depth_of_field_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nLow\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Off",
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Depth of Field Quality",
+    "m_LocalizedStrings": [
+      "Depth of Field Quality",
+      "Off\nLow\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_fog_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 1,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_fog_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Fog Quality",
+    "m_LocalizedStrings": [
+      "Fog Quality",
+      "Low\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_grass_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 1,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_grass_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh\nUltra",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High",
+      "Ultra"
+    ],
+    "Name": "Grass Quality",
+    "m_LocalizedStrings": [
+      "Grass Quality",
+      "Low\nMedium\nHigh\nUltra"
+    ]
+  },
+  {
+    "name": "graphics_grass_shadow_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_grass_shadow_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nMedium\nHigh",
+    "m_TranslatedValues": null,
+    "Name": "Grass Shadow Quality",
+    "m_LocalizedStrings": [
+      "Grass Shadow Quality",
+      "Off\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_material_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_material_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Material Quality",
+    "m_LocalizedStrings": [
+      "Material Quality",
+      "Low\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_model_detail",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 1,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_model_detail",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Model Detail",
+    "m_LocalizedStrings": [
+      "Model Detail",
+      "Low\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_motion_blur_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_motion_blur_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nLow\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Off",
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Motion Blur Quality",
+    "m_LocalizedStrings": [
+      "Motion Blur Quality",
+      "Off\nLow\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_shadow_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_shadow_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh\nUltra",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High",
+      "Ultra"
+    ],
+    "Name": "Shadow Quality",
+    "m_LocalizedStrings": [
+      "Shadow Quality",
+      "Low\nMedium\nHigh\nUltra"
+    ]
+  },
+  {
+    "name": "graphics_subsurface_scattering_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 1,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_subsurface_scattering_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nLow\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Off",
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Subsurface Scattering Quality",
+    "m_LocalizedStrings": [
+      "Subsurface Scattering Quality",
+      "Off\nLow\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_terrain_detail",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 2,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_terrain_detail",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High"
+    ],
+    "Name": "Terrain Detail",
+    "m_LocalizedStrings": [
+      "Terrain Detail",
+      "Low\nMedium\nHigh"
+    ]
+  },
+  {
+    "name": "graphics_texture_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 3,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_texture_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Low\nMedium\nHigh\nUltra",
+    "m_TranslatedValues": [
+      "Low",
+      "Medium",
+      "High",
+      "Ultra"
+    ],
+    "Name": "Texture Quality",
+    "m_LocalizedStrings": [
+      "Texture Quality",
+      "Low\nMedium\nHigh\nUltra"
+    ]
+  },
+  {
+    "name": "graphics_upscaler",
+    "IsActive": true,
+    "UIStyle": 1,
+    "DefaultValueIndex": 0,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_upscaler",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nDLSS\nFSR3",
+    "m_TranslatedValues": [
+      "Off",
+      "DLSS",
+      "FSR3"
+    ],
+    "Name": "Upscaling",
+    "m_LocalizedStrings": [
+      "Upscaling",
+      "Off\nDLSS\nFSR3"
+    ]
+  },
+  {
+    "name": "graphics_upscaler_quality",
+    "IsActive": true,
+    "UIStyle": 0,
+    "DefaultValueIndex": 0,
+    "TranslateValues": true,
+    "m_TranslatedValuesLanguage": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_upscaler_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Values": "Off\nUltra Performance\nPerformance\nBalanced\nQuality\nUltra Quality\nNative AA",
+    "m_TranslatedValues": [
+      "Off",
+      "Ultra Performance",
+      "Performance",
+      "Balanced",
+      "Quality",
+      "Ultra Quality",
+      "Native AA"
+    ],
+    "Name": "Upscaling Quality",
+    "m_LocalizedStrings": [
+      "Upscaling Quality",
+      "Off\nUltra Performance\nPerformance\nBalanced\nQuality\nUltra Quality\nNative AA"
+    ]
+  }
+]

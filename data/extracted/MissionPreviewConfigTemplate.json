@@ -1,0 +1,367 @@
+[
+  {
+    "name": "mission_preview_config",
+    "BorderWidth": 1,
+    "BorderColor": {
+      "r": 0.5754717,
+      "g": 0.31612167,
+      "b": 0.008143453,
+      "a": 1.0
+    },
+    "GridColor": {
+      "r": 0.6226415,
+      "g": 0.2631741,
+      "b": 0.0,
+      "a": 0.043137256
+    },
+    "TileHighlightColor": {
+      "r": 1.0,
+      "g": 0.5793193,
+      "b": 0.15686275,
+      "a": 0.09803922
+    },
+    "TileDragStartColor": {
+      "r": 1.0,
+      "g": 0.5793193,
+      "b": 0.15686275,
+      "a": 0.09803922
+    },
+    "RoadsColor": {
+      "r": 0.3962264,
+      "g": 0.22752936,
+      "b": 0.18503025,
+      "a": 0.0627451
+    },
+    "DeploymentZoneColor": {
+      "r": 0.95686275,
+      "g": 0.44793144,
+      "b": 0.05098039,
+      "a": 0.09803922
+    },
+    "ObjectiveAreaColor": {
+      "r": 0.3962264,
+      "g": 0.49253142,
+      "b": 0.5283019,
+      "a": 0.21176471
+    },
+    "StructureColor": {
+      "r": 0.7169812,
+      "g": 0.50200325,
+      "b": 0.24012107,
+      "a": 0.39215687
+    },
+    "VegetationColor": {
+      "r": 0.4528302,
+      "g": 0.30025515,
+      "b": 0.15592737,
+      "a": 0.18431373
+    },
+    "ActorAreaColor": {
+      "r": 0.8113208,
+      "g": 0.53681993,
+      "b": 0.21813813,
+      "a": 0.4862745
+    },
+    "EntityEdgeAlpha": 0.5,
+    "MinHeightValue": 0.5,
+    "MaxHeightValue": 1.0,
+    "MinHeightColor": {
+      "r": 0.028301895,
+      "g": 0.009433965,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "MaxHeightColor": {
+      "r": 0.13207549,
+      "g": 0.015686275,
+      "b": 0.014328947,
+      "a": 1.0
+    },
+    "HeightShades": 34,
+    "InaccessibleMinHeightValue": 0.5,
+    "InaccessibleMaxHeightValue": 1.0,
+    "InaccessibleMinHeightColor": {
+      "r": 0.084905684,
+      "g": 0.037096173,
+      "b": 0.008410469,
+      "a": 1.0
+    },
+    "InaccessibleMaxHeightColor": {
+      "r": 0.03396219,
+      "g": 0.012726068,
+      "b": 0.00019223604,
+      "a": 1.0
+    },
+    "InaccessibleHeightShades": 12,
+    "UnknownNormalColor": {
+      "r": 0.7294118,
+      "g": 0.58431375,
+      "b": 0.4666667,
+      "a": 1.0
+    },
+    "UnknownHoverColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 0.5882353
+    },
+    "InfoLevelRevealDelayInSec": {
+      "x": 1.0,
+      "y": 1.5
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_preview_config",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "EntityCoverTint": [
+      {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.007812501844783387
+      },
+      {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.002550552125995084
+      },
+      {
+        "r": 0.8941176533699036,
+        "g": 0.6814521551132202,
+        "b": 0.3607843518257141,
+        "a": 0.5882353186607361
+      },
+      {
+        "r": 3.122406869371701E-39,
+        "g": 3.122406869371701E-39,
+        "b": 2.0667603913004928E-19,
+        "a": 9.692499501571444E-77
+      }
+    ],
+    "UnknownFactionName": "Unknown Allegiance",
+    "UnknownFactionShortName": "Unknown",
+    "UnknownUnitTypeName": "Unknown Entity",
+    "IconUnitUnknown": "unit_marker_01",
+    "Civilians": {
+      "NormalColor": {
+        "r": 0.9725491,
+        "g": 0.6784314,
+        "b": 0.2509804,
+        "a": 1.0
+      },
+      "HoverColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.5882353
+      },
+      "DefaultIcon": "unit_marker_07",
+      "UnitTypes": []
+    },
+    "AlienWildlife": {
+      "NormalColor": {
+        "r": 0.97108525,
+        "g": 0.015686274,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "HoverColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.5882353
+      },
+      "DefaultIcon": "unit_marker_06",
+      "UnitTypes": []
+    },
+    "Allies": {
+      "NormalColor": {
+        "r": 0.3019608,
+        "g": 0.79215693,
+        "b": 0.61960787,
+        "a": 1.0
+      },
+      "HoverColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.5882353
+      },
+      "DefaultIcon": "unit_marker_08",
+      "UnitTypes": [
+        {
+          "UnitType": 8,
+          "Icon": "unit_marker_08"
+        },
+        {
+          "UnitType": 48,
+          "Icon": "unit_marker_11"
+        },
+        {
+          "UnitType": 54,
+          "Icon": "unit_marker_09"
+        },
+        {
+          "UnitType": 55,
+          "Icon": "unit_marker_14"
+        },
+        {
+          "UnitType": 47,
+          "Icon": "unit_marker_10"
+        }
+      ]
+    },
+    "Enemies": {
+      "NormalColor": {
+        "r": 1.0,
+        "g": 0.25882354,
+        "b": 0.25882354,
+        "a": 1.0
+      },
+      "HoverColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 0.5882353
+      },
+      "DefaultIcon": "unit_marker_27",
+      "UnitTypes": [
+        {
+          "UnitType": 68,
+          "Icon": "unit_marker_13"
+        },
+        {
+          "UnitType": 8,
+          "Icon": "unit_marker_02"
+        },
+        {
+          "UnitType": 48,
+          "Icon": "unit_marker_04"
+        },
+        {
+          "UnitType": 54,
+          "Icon": "unit_marker_05"
+        },
+        {
+          "UnitType": 55,
+          "Icon": "unit_marker_12"
+        },
+        {
+          "UnitType": 47,
+          "Icon": "unit_marker_03"
+        }
+      ]
+    },
+    "m_IntelligenceLevels": [
+      {
+        "RollsPerUnit": 1,
+        "RollSuccessChance": 50,
+        "MinRollToExplode": 83
+      },
+      {
+        "RollsPerUnit": 2,
+        "RollSuccessChance": 50,
+        "MinRollToExplode": 83
+      },
+      {
+        "RollsPerUnit": 4,
+        "RollSuccessChance": 50,
+        "MinRollToExplode": 83
+      },
+      {
+        "RollsPerUnit": 6,
+        "RollSuccessChance": 50,
+        "MinRollToExplode": 83
+      },
+      {
+        "RollsPerUnit": 8,
+        "RollSuccessChance": 50,
+        "MinRollToExplode": 83
+      },
+      {
+        "RollsPerUnit": 10,
+        "RollSuccessChance": 50,
+        "MinRollToExplode": 83
+      },
+      {
+        "RollsPerUnit": 12,
+        "RollSuccessChance": 50,
+        "MinRollToExplode": 83
+      },
+      {
+        "RollsPerUnit": 12,
+        "RollSuccessChance": 100,
+        "MinRollToExplode": 83
+      }
+    ],
+    "m_IntelligenceInfoLevels": [
+      {
+        "Visible": 0,
+        "ExactPosition": 0,
+        "Tooltip": 0,
+        "UnitFaction": 0,
+        "UnitType": 0,
+        "UnitName": 0,
+        "UnitDescription": 0,
+        "UnitStats": 0
+      },
+      {
+        "Visible": 1,
+        "ExactPosition": 0,
+        "Tooltip": 1,
+        "UnitFaction": 0,
+        "UnitType": 0,
+        "UnitName": 0,
+        "UnitDescription": 0,
+        "UnitStats": 0
+      },
+      {
+        "Visible": 1,
+        "ExactPosition": 0,
+        "Tooltip": 1,
+        "UnitFaction": 1,
+        "UnitType": 0,
+        "UnitName": 0,
+        "UnitDescription": 0,
+        "UnitStats": 0
+      },
+      {
+        "Visible": 1,
+        "ExactPosition": 1,
+        "Tooltip": 1,
+        "UnitFaction": 1,
+        "UnitType": 1,
+        "UnitName": 0,
+        "UnitDescription": 0,
+        "UnitStats": 0
+      },
+      {
+        "Visible": 1,
+        "ExactPosition": 1,
+        "Tooltip": 1,
+        "UnitFaction": 1,
+        "UnitType": 1,
+        "UnitName": 1,
+        "UnitDescription": 1,
+        "UnitStats": 0
+      },
+      {
+        "Visible": 1,
+        "ExactPosition": 1,
+        "Tooltip": 1,
+        "UnitFaction": 1,
+        "UnitType": 1,
+        "UnitName": 1,
+        "UnitDescription": 1,
+        "UnitStats": 1
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Unknown Allegiance",
+      "Unknown Entity",
+      "Unknown"
+    ]
+  }
+]

@@ -1,0 +1,607 @@
+[
+  {
+    "name": "blueprint.accessory_advanced_armor_plates",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint.accessory_advanced_armor_plates",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_CraftingResult": {
+      "Title": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Name",
+        "m_DefaultTranslation": "Advanced Armor Plates",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "ShortName": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "ShortName",
+        "m_DefaultTranslation": "Advanced Plates",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Description": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Desc",
+        "m_DefaultTranslation": "Making use of advanced construct alloys, these additional armor plates can be inserted into most regular body armors. They will substantially increase the protection rating, but the added weight also slows down movements.",
+        "m_AllowPlaceholders": 1,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Icon": "accessory_48_186x186",
+      "Tags": [],
+      "Rarity": 60,
+      "MinCampaignProgress": 0,
+      "TradeValue": 120,
+      "BlackMarketMaxQuantity": 0,
+      "m_GameDesignComment": "",
+      "m_LocaState": 2,
+      "m_ID": "accessory.crafted_advanced_armor_plates",
+      "m_IsGarbage": 0,
+      "m_IsInitialized": 0,
+      "name": "accessory.crafted_advanced_armor_plates"
+    },
+    "m_CraftingMaterials": [
+      {
+        "Template": "commodity.construct_mutated_tissue",
+        "Count": 2
+      },
+      {
+        "Template": null,
+        "Count": 0
+      }
+    ],
+    "Title": "Advanced Armor Plates",
+    "DisplayTitle": "Advanced Armor Plates",
+    "ShortName": "Advanced Plates",
+    "DisplayShortName": "Advanced Plates",
+    "Description": "Making use of advanced construct alloys, these additional armor plates can be inserted into most regular body armors. They will substantially increase the protection rating, but the added weight also slows down movements.",
+    "DisplayDescription": "Making use of advanced construct alloys, these additional armor plates can be inserted into most regular body armors. They will substantially increase the protection rating, but the added weight also slows down movements.",
+    "HasIcon": true,
+    "IconAssetName": "oci_icon_15",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "Advanced Armor Plates",
+      "Advanced Plates",
+      "Making use of advanced construct alloys, these additional armor plates can be inserted into most regular body armors. They will substantially increase the protection rating, but the added weight also slows down movements."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "blueprint.accessory_plasma_grenade",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint.accessory_plasma_grenade",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_CraftingResult": {
+      "Title": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Name",
+        "m_DefaultTranslation": "XGR-P - Plasma Grenade",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "ShortName": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "ShortName",
+        "m_DefaultTranslation": "Plasma Grenade",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Description": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Desc",
+        "m_DefaultTranslation": "Highly volatile reagents can be found among construct equipment and devices. Combined in the right way, these can burst into massive balls of superheated matter that melt most armor when rapidly expanding.",
+        "m_AllowPlaceholders": 1,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Icon": "accessory_46_186x186",
+      "Tags": [],
+      "Rarity": 60,
+      "MinCampaignProgress": 0,
+      "TradeValue": 180,
+      "BlackMarketMaxQuantity": 0,
+      "m_GameDesignComment": "",
+      "m_LocaState": 2,
+      "m_ID": "accessory.crafted_plasma_grenade",
+      "m_IsGarbage": 0,
+      "m_IsInitialized": 0,
+      "name": "accessory.crafted_plasma_grenade"
+    },
+    "m_CraftingMaterials": [
+      {
+        "Template": "commodity.construct_advanced_alloys",
+        "Count": 1
+      },
+      {
+        "Template": "commodity.construct_volatile_reagents",
+        "Count": 4
+      },
+      {
+        "Template": "commodity.construct_mutated_tissue",
+        "Count": 1
+      },
+      {
+        "Template": null,
+        "Count": 0
+      }
+    ],
+    "Title": "XGR-P - Plasma Grenade",
+    "DisplayTitle": "XGR-P - Plasma Grenade",
+    "ShortName": "Plasma Grenade",
+    "DisplayShortName": "Plasma Grenade",
+    "Description": "Highly volatile reagents can be found among construct equipment and devices. Combined in the right way, these can burst into massive balls of superheated matter that melt most armor when rapidly expanding.",
+    "DisplayDescription": "Highly volatile reagents can be found among construct equipment and devices. Combined in the right way, these can burst into massive balls of superheated matter that melt most armor when rapidly expanding.",
+    "HasIcon": true,
+    "IconAssetName": "oci_icon_15",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "XGR-P - Plasma Grenade",
+      "Plasma Grenade",
+      "Highly volatile reagents can be found among construct equipment and devices. Combined in the right way, these can burst into massive balls of superheated matter that melt most armor when rapidly expanding."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "blueprint.accessory_resolve_device_ward",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint.accessory_resolve_device_ward",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_CraftingResult": {
+      "Title": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Name",
+        "m_DefaultTranslation": "WARD - Wearable Advanced Resolve Device",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "ShortName": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "ShortName",
+        "m_DefaultTranslation": "WARD",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Description": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Desc",
+        "m_DefaultTranslation": "A delicate device of neurologically active connectors and diodes that stimulate some brain areas and block others. The effect is an unnaturally high resilience to any psychological trauma or flight reaction. Increases <link=\"discipline\">Discipline</link> by $1.",
+        "m_AllowPlaceholders": 1,
+        "m_Placeholders": [
+          "15"
+        ],
+        "m_SetParentDirty": 0
+      },
+      "Icon": "accessory_49_186x186",
+      "Tags": [],
+      "Rarity": 60,
+      "MinCampaignProgress": 0,
+      "TradeValue": 120,
+      "BlackMarketMaxQuantity": 0,
+      "m_GameDesignComment": "",
+      "m_LocaState": 2,
+      "m_ID": "accessory.crafted_ward_resolve_device",
+      "m_IsGarbage": 0,
+      "m_IsInitialized": 0,
+      "name": "accessory.crafted_ward_resolve_device"
+    },
+    "m_CraftingMaterials": [
+      {
+        "Template": "commodity.construct_mutated_tissue",
+        "Count": 2
+      },
+      {
+        "Template": "commodity.construct_fusion_power_cells",
+        "Count": 1
+      },
+      {
+        "Template": "commodity.construct_bioprocessor",
+        "Count": 1
+      },
+      {
+        "Template": null,
+        "Count": 0
+      }
+    ],
+    "Title": "WARD - Wearable Advanced Resolve Device",
+    "DisplayTitle": "WARD - Wearable Advanced Resolve Device",
+    "ShortName": "WARD",
+    "DisplayShortName": "WARD",
+    "Description": "A delicate device of neurologically active connectors and diodes that stimulate some brain areas and block others. The effect is an unnaturally high resilience to any psychological trauma or flight reaction.",
+    "DisplayDescription": "A delicate device of neurologically active connectors and diodes that stimulate some brain areas and block others. The effect is an unnaturally high resilience to any psychological trauma or flight reaction.",
+    "HasIcon": true,
+    "IconAssetName": "oci_icon_15",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "WARD - Wearable Advanced Resolve Device",
+      "WARD",
+      "A delicate device of neurologically active connectors and diodes that stimulate some brain areas and block others. The effect is an unnaturally high resilience to any psychological trauma or flight reaction."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "blueprint.accessory_thermal_imaging_device",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint.accessory_thermal_imaging_device",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_CraftingResult": {
+      "Title": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Name",
+        "m_DefaultTranslation": "Thermal Imaging Device",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "ShortName": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "ShortName",
+        "m_DefaultTranslation": "Thermal Vision",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Description": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Desc",
+        "m_DefaultTranslation": "The powerful optical devices harvested from construct entities are ideal for creating thermal imaging scopes and goggles that allow troops to spot even the most concealed enemies. Greatly increases <link=\"detection\">Detection</link>.",
+        "m_AllowPlaceholders": 1,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Icon": "accessory_47_186x186",
+      "Tags": [],
+      "Rarity": 60,
+      "MinCampaignProgress": 0,
+      "TradeValue": 120,
+      "BlackMarketMaxQuantity": 0,
+      "m_GameDesignComment": "",
+      "m_LocaState": 2,
+      "m_ID": "accessory.crafted_thermal_vision",
+      "m_IsGarbage": 0,
+      "m_IsInitialized": 0,
+      "name": "accessory.crafted_thermal_vision"
+    },
+    "m_CraftingMaterials": [
+      {
+        "Template": "commodity.construct_cybernetic_optics",
+        "Count": 3
+      },
+      {
+        "Template": "commodity.construct_fusion_power_cells",
+        "Count": 1
+      },
+      {
+        "Template": null,
+        "Count": 0
+      }
+    ],
+    "Title": "Thermal Imaging Device",
+    "DisplayTitle": "Thermal Imaging Device",
+    "ShortName": "Thermal",
+    "DisplayShortName": "Thermal",
+    "Description": "The powerful optical devices harvested from construct entities are ideal for creating thermal imaging scopes and goggles that allow troops to spot even the most concealed enemies. Greatly increases <link=\"detection\">Detection</link>.",
+    "DisplayDescription": "The powerful optical devices harvested from construct entities are ideal for creating thermal imaging scopes and goggles that allow troops to spot even the most concealed enemies. Greatly increases <link=\"detection\">Detection</link>.",
+    "HasIcon": true,
+    "IconAssetName": "oci_icon_15",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "Thermal Imaging Device",
+      "Thermal",
+      "The powerful optical devices harvested from construct entities are ideal for creating thermal imaging scopes and goggles that allow troops to spot even the most concealed enemies. Greatly increases <link=\"detection\">Detection</link>."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "blueprint.special_weapon_he_rocket_launcher",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint.special_weapon_he_rocket_launcher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_CraftingResult": {
+      "Title": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Name",
+        "m_DefaultTranslation": "MOD-C MAAL HE-Rocket Launcher",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "ShortName": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "ShortName",
+        "m_DefaultTranslation": "HE Rocket",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Description": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Desc",
+        "m_DefaultTranslation": "This heavily modified MAAL rocket launcher fires a reverse-engineered explosive warhead. The projectile impacts the target area similarly to a much larger howitzer or mortar shell, despite being deployed from a shoulder-fired system. Very effective against structures and clusters of light infantry.",
+        "m_AllowPlaceholders": 1,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Icon": "weapon_48_144x144",
+      "Tags": [],
+      "Rarity": 60,
+      "MinCampaignProgress": 0,
+      "TradeValue": 120,
+      "BlackMarketMaxQuantity": 0,
+      "m_GameDesignComment": "",
+      "m_LocaState": 2,
+      "m_ID": "specialweapon.crafted_maal_he_rocket_launcher",
+      "m_IsGarbage": 0,
+      "m_IsInitialized": 0,
+      "name": "specialweapon.crafted_maal_he_rocket_launcher"
+    },
+    "m_CraftingMaterials": [
+      {
+        "Template": "commodity.construct_volatile_reagents",
+        "Count": 3
+      },
+      {
+        "Template": "commodity.construct_fusion_power_cells",
+        "Count": 1
+      },
+      {
+        "Template": null,
+        "Count": 0
+      }
+    ],
+    "Title": "MOD-C MAAL HE-Rocket Launcher",
+    "DisplayTitle": "MOD-C MAAL HE-Rocket Launcher",
+    "ShortName": "HE Rocket Launcher",
+    "DisplayShortName": "HE Rocket Launcher",
+    "Description": "This heavily modified MAAL rocket launcher fires a reverse-engineered explosive warhead. The projectile impacts the target area similarly to a much larger howitzer or mortar shell, despite being deployed from a shoulder-fired system. Very effective against structures and clusters of light infantry.",
+    "DisplayDescription": "This heavily modified MAAL rocket launcher fires a reverse-engineered explosive warhead. The projectile impacts the target area similarly to a much larger howitzer or mortar shell, despite being deployed from a shoulder-fired system. Very effective against structures and clusters of light infantry.",
+    "HasIcon": true,
+    "IconAssetName": "oci_icon_15",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "MOD-C MAAL HE-Rocket Launcher",
+      "HE Rocket Launcher",
+      "This heavily modified MAAL rocket launcher fires a reverse-engineered explosive warhead. The projectile impacts the target area similarly to a much larger howitzer or mortar shell, despite being deployed from a shoulder-fired system. Very effective against structures and clusters of light infantry."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "blueprint.special_weapon_stun_bomb_launcher",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint.special_weapon_stun_bomb_launcher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_CraftingResult": {
+      "Title": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Name",
+        "m_DefaultTranslation": "NDL - Stun Bomb Launcher",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "ShortName": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "ShortName",
+        "m_DefaultTranslation": "Stun Launcher",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Description": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Desc",
+        "m_DefaultTranslation": "This Non Deadly Launcher fires grenade-like projectiles over medium distances that detonate in a 3x3 radius. Units hit have a chance to get stunned or at least disrupted. It is highly effective at disrupting or straight up disabling entrenched defenders and, due to its advanced design, will even work on construct entities.",
+        "m_AllowPlaceholders": 1,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Icon": "weapon_54_144x144",
+      "Tags": [],
+      "Rarity": 60,
+      "MinCampaignProgress": 0,
+      "TradeValue": 120,
+      "BlackMarketMaxQuantity": 0,
+      "m_GameDesignComment": "",
+      "m_LocaState": 2,
+      "m_ID": "specialweapon.crafted_ndl_stun_bomb_launcher",
+      "m_IsGarbage": 0,
+      "m_IsInitialized": 0,
+      "name": "specialweapon.crafted_ndl_stun_bomb_launcher"
+    },
+    "m_CraftingMaterials": [
+      {
+        "Template": "commodity.construct_advanced_alloys",
+        "Count": 1
+      },
+      {
+        "Template": "commodity.construct_volatile_reagents",
+        "Count": 3
+      },
+      {
+        "Template": "commodity.construct_mutated_tissue",
+        "Count": 2
+      },
+      {
+        "Template": null,
+        "Count": 0
+      }
+    ],
+    "Title": "NDL - Stun Bomb Launcher",
+    "DisplayTitle": "NDL - Stun Bomb Launcher",
+    "ShortName": "Stun Launcher",
+    "DisplayShortName": "Stun Launcher",
+    "Description": "This Non Deadly Launcher fires grenade-like projectiles over medium distances that detonate in a 3x3 radius. Units hit have a chance to get stunned or at least disrupted. It is highly effective at disrupting or straight up disabling entrenched defenders and, due to its advanced design, will even work on construct entities.",
+    "DisplayDescription": "This Non Deadly Launcher fires grenade-like projectiles over medium distances that detonate in a 3x3 radius. Units hit have a chance to get stunned or at least disrupted. It is highly effective at disrupting or straight up disabling entrenched defenders and, due to its advanced design, will even work on construct entities.",
+    "HasIcon": true,
+    "IconAssetName": "oci_icon_15",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "NDL - Stun Bomb Launcher",
+      "Stun Launcher",
+      "This Non Deadly Launcher fires grenade-like projectiles over medium distances that detonate in a 3x3 radius. Units hit have a chance to get stunned or at least disrupted. It is highly effective at disrupting or straight up disabling entrenched defenders and, due to its advanced design, will even work on construct entities."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "blueprint.squad_weapon_electro_magnetic_enhanced_assault_rifle",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint.squad_weapon_electro_magnetic_enhanced_assault_rifle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_CraftingResult": {
+      "Title": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Name",
+        "m_DefaultTranslation": "Enhanced EM Assault Rifle",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "ShortName": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "ShortName",
+        "m_DefaultTranslation": "Enhanced AR",
+        "m_AllowPlaceholders": 0,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Description": {
+        "m_Category": 7,
+        "m_Id": "",
+        "m_CategoryName": "Items",
+        "m_FieldName": "Desc",
+        "m_DefaultTranslation": "An assault rifle upgraded with an electromagnetic field generator that greatly increases the muzzle velocity of the projectile as it moves down the barrel. This weapon has increased range, high kinetic energy and very low dropoffs over distance.",
+        "m_AllowPlaceholders": 1,
+        "m_Placeholders": [],
+        "m_SetParentDirty": 0
+      },
+      "Icon": "weapon_46_144x144",
+      "Tags": [],
+      "Rarity": 60,
+      "MinCampaignProgress": 0,
+      "TradeValue": 120,
+      "BlackMarketMaxQuantity": 0,
+      "m_GameDesignComment": "",
+      "m_LocaState": 2,
+      "m_ID": "weapon.crafted_enhanced_electro_magnetic_assault_rifle",
+      "m_IsGarbage": 0,
+      "m_IsInitialized": 0,
+      "name": "weapon.crafted_enhanced_electro_magnetic_assault_rifle"
+    },
+    "m_CraftingMaterials": [
+      {
+        "Template": "commodity.construct_advanced_alloys",
+        "Count": 2
+      },
+      {
+        "Template": "commodity.construct_volatile_reagents",
+        "Count": 1
+      },
+      {
+        "Template": null,
+        "Count": 0
+      }
+    ],
+    "Title": "Enhanced EM Assault Rifle",
+    "DisplayTitle": "Enhanced EM Assault Rifle",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "An assault rifle upgraded with an electromagnetic field generator that greatly increases the muzzle velocity of the projectile as it moves down the barrel. This weapon has increased <link=\"range\">range</link>, high kinetic energy and very low dropoffs over distance.",
+    "DisplayDescription": "An assault rifle upgraded with an electromagnetic field generator that greatly increases the muzzle velocity of the projectile as it moves down the barrel. This weapon has increased <link=\"range\">range</link>, high kinetic energy and very low dropoffs over distance.",
+    "HasIcon": true,
+    "IconAssetName": "weapon_22_tier_1_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "Enhanced EM Assault Rifle",
+      "",
+      "An assault rifle upgraded with an electromagnetic field generator that greatly increases the muzzle velocity of the projectile as it moves down the barrel. This weapon has increased <link=\"range\">range</link>, high kinetic energy and very low dropoffs over distance."
+    ],
+    "Icon": null
+  }
+]

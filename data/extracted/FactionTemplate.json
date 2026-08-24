@@ -1,0 +1,405 @@
+[
+  {
+    "name": "faction.alien_wildlife",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 7,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "faction.alien_wildlife",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Alien Wildlife",
+    "Description": "Thanks to big game hunters, black market dealers, and delicatessen connoisseurs, the once Songlurch-exclusive Wayback xeno has since been spread all across the system’s planets. Xenos are a nuisance in isolation, but a credible danger when they travel in swarms. A favored tactic of these creatures is to burrow and travel underground, eventually popping out of bug nests to spring ambushes on unwitting prey.",
+    "DisplayDescription": "Thanks to big game hunters, black market dealers, and delicatessen connoisseurs, the once Songlurch-exclusive Wayback xeno has since been spread all across the system’s planets. Xenos are a nuisance in isolation, but a credible danger when they travel in swarms. A favored tactic of these creatures is to burrow and travel underground, eventually popping out of bug nests to spring ambushes on unwitting prey.",
+    "HasIcon": true,
+    "IconAssetName": "enemy_faction_01",
+    "TurnOrderIcon": "turn_order_aliens",
+    "TurnOrderInactiveIcon": "turn_order_aliens_inactive",
+    "Operations": [
+      "operation.alien_wildlife_alien_infestation",
+      "operation.alien_outbreak_in_colony"
+    ],
+    "EnemyAssets": [
+      null
+    ],
+    "OperationRewardTables": [],
+    "m_LocalizedStrings": [
+      "Alien Wildlife",
+      "Thanks to big game hunters, black market dealers, and delicatessen connoisseurs, the once Songlurch-exclusive Wayback xeno has since been spread all across the system’s planets. Xenos are a nuisance in isolation, but a credible danger when they travel in swarms. A favored tactic of these creatures is to burrow and travel underground, eventually popping out of bug nests to spring ambushes on unwitting prey."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "faction.civilians",
+    "AlliedFactionType": 3,
+    "EnemyFactionType": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "faction.civilians",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Civilians",
+    "Description": "Non-combatants. Do try and protect them, for the best way to win over hearts and minds is to quite literally preserve hearts and minds.",
+    "DisplayDescription": "Non-combatants. Do try and protect them, for the best way to win over hearts and minds is to quite literally preserve hearts and minds.",
+    "HasIcon": true,
+    "IconAssetName": "turn_order_civilians",
+    "TurnOrderIcon": "turn_order_civilians",
+    "TurnOrderInactiveIcon": "turn_order_civilians_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [],
+    "m_LocalizedStrings": [
+      "Civilians",
+      "Non-combatants. Do try and protect them, for the best way to win over hearts and minds is to quite literally preserve hearts and minds."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "faction.constructs",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "faction.constructs",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Constructs",
+    "Description": "Mechanically Enhanced + Neurologically Augmented Combat Enemy.\n\nThe Menace is an alien threat capable of constant and iterative-design. Its material-usage is a mixture of metal and flesh, two elements quite plentiful in the Wayback.",
+    "DisplayDescription": "Mechanically Enhanced + Neurologically Augmented Combat Enemy.\n\nThe Menace is an alien threat capable of constant and iterative-design. Its material-usage is a mixture of metal and flesh, two elements quite plentiful in the Wayback.",
+    "HasIcon": true,
+    "IconAssetName": "enemy_faction_04",
+    "TurnOrderIcon": "turn_order_constructs",
+    "TurnOrderInactiveIcon": "turn_order_constructs_inactive",
+    "Operations": [
+      "operation.constructs_suspected_activity",
+      "operation.constructs_story1",
+      "operation.constructs_war_against_menace"
+    ],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.constructs"
+    ],
+    "m_LocalizedStrings": [
+      "Constructs",
+      "Mechanically Enhanced + Neurologically Augmented Combat Enemy.\n\nThe Menace is an alien threat capable of constant and iterative-design. Its material-usage is a mixture of metal and flesh, two elements quite plentiful in the Wayback."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "faction.marines",
+    "AlliedFactionType": 1,
+    "EnemyFactionType": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "faction.marines",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Marines",
+    "Description": "TCR Marines, the most feared fighting force in all of the Core Worlds.\n\nDue to the possibility of no return, and to ensure full dedication, Marines for the Wayback Mission were strictly volunteer-only.",
+    "DisplayDescription": "TCR Marines, the most feared fighting force in all of the Core Worlds.\n\nDue to the possibility of no return, and to ensure full dedication, Marines for the Wayback Mission were strictly volunteer-only.",
+    "HasIcon": true,
+    "IconAssetName": "turn_order_marines",
+    "TurnOrderIcon": "turn_order_marines",
+    "TurnOrderInactiveIcon": "turn_order_marines_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [],
+    "m_LocalizedStrings": [
+      "Marines",
+      "TCR Marines, the most feared fighting force in all of the Core Worlds.\n\nDue to the possibility of no return, and to ensure full dedication, Marines for the Wayback Mission were strictly volunteer-only."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "faction.neutral",
+    "AlliedFactionType": 0,
+    "EnemyFactionType": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "faction.neutral",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Civilians",
+    "Description": "",
+    "DisplayDescription": "",
+    "HasIcon": true,
+    "IconAssetName": "turn_order_civilians",
+    "TurnOrderIcon": "turn_order_civilians",
+    "TurnOrderInactiveIcon": "turn_order_civilians_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [],
+    "m_LocalizedStrings": [
+      "Civilians",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "faction.pirates",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 6,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "faction.pirates",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pirates",
+    "Description": "Some argue that space piracy was never terminated from the Core Worlds, but instead simply pressed into the Wayback. A ridiculous notion, of course, but the pirates in the system resemble the same threat they used: wild, incohesive, and dangerous simply by having no real uniformity to their methodologies. Despite their disheveled appearance, one should always be prepared for anything and everything when engaging with pirates.\r\n\r\nIn space, pirates are incredibly dangerous to shipping lanes and civilian ships, but will pose zero threat to the TCR Impetus.\r",
+    "DisplayDescription": "Some argue that space piracy was never terminated from the Core Worlds, but instead simply pressed into the Wayback. A ridiculous notion, of course, but the pirates in the system resemble the same threat they used: wild, incohesive, and dangerous simply by having no real uniformity to their methodologies. Despite their disheveled appearance, one should always be prepared for anything and everything when engaging with pirates.\r\n\r\nIn space, pirates are incredibly dangerous to shipping lanes and civilian ships, but will pose zero threat to the TCR Impetus.\r",
+    "HasIcon": true,
+    "IconAssetName": "enemy_faction_03",
+    "TurnOrderIcon": "turn_order_pirates",
+    "TurnOrderInactiveIcon": "turn_order_pirates_inactive",
+    "Operations": [
+      "operation.pirates_counterinsurgency",
+      "operation.pirates_thwart_invasion"
+    ],
+    "EnemyAssets": [
+      "enemy_asset.propaganda_center",
+      "enemy_asset.satellite_targeting_relay_station",
+      "enemy_asset.improvised_metal_workshop",
+      "enemy_asset.insurgents_hideout",
+      "enemy_asset.hidden_supply_stashes",
+      "enemy_asset.combat_drug_laboratory",
+      "enemy_asset.orbital_imaging_relay"
+    ],
+    "OperationRewardTables": [
+      "reward_table.pirates",
+      "reward_table.generic"
+    ],
+    "m_LocalizedStrings": [
+      "Pirates",
+      "Some argue that space piracy was never terminated from the Core Worlds, but instead simply pressed into the Wayback. A ridiculous notion, of course, but the pirates in the system resemble the same threat they used: wild, incohesive, and dangerous simply by having no real uniformity to their methodologies. Despite their disheveled appearance, one should always be prepared for anything and everything when engaging with pirates.\r\n\r\nIn space, pirates are incredibly dangerous to shipping lanes and civilian ships, but will pose zero threat to the TCR Impetus.\r"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "faction.rogue_army",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 9,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "faction.rogue_army",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rogue Army",
+    "Description": "The Rogue Army is a faction that has split from Field Marshal Zama's Planetary Jingwei. Killing them is quite popular with Waybackers.",
+    "DisplayDescription": "The Rogue Army is a faction that has split from Field Marshal Zama's Planetary Jingwei. Killing them is quite popular with Waybackers.",
+    "HasIcon": true,
+    "IconAssetName": "enemy_faction_02",
+    "TurnOrderIcon": "turn_order_rogue_army",
+    "TurnOrderInactiveIcon": "turn_order_rogue_army_inactive",
+    "Operations": [
+      "operation.rogue_army_turn_the_tide"
+    ],
+    "EnemyAssets": [
+      "enemy_asset.counter_intelligence_center",
+      "enemy_asset.forward_operating_bases",
+      "enemy_asset.interdiction",
+      "enemy_asset.combat_training_center",
+      "enemy_asset.terror_camp",
+      "enemy_asset.rogue_atmospheric_comms_jammer",
+      "enemy_asset.anti_tank_weapon_arsenal",
+      "enemy_asset.rogue_raided_armory",
+      "enemy_asset.rogue_road_blocks"
+    ],
+    "OperationRewardTables": [
+      "reward_table.rogue_army"
+    ],
+    "m_LocalizedStrings": [
+      "Rogue Army",
+      "The Rogue Army is a faction that has split from Field Marshal Zama's Planetary Jingwei. Killing them is quite popular with Waybackers."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "story_faction.dice",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "story_faction.dice",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Dice of the Gods",
+    "Description": "<style=\"Highlight\">FACTION:</style> A shadow group of criminals run Dice, maintaining a front of tourism and gambling on an otherwise inhospitable snow planet. Intel analysis finds strong influences of criminal elements, such that the society is essentially lawless the moment you step away from a heat source.\r\n\n<style=\"Highlight\">LEADERSHIP:</style> Frankie Sallustio is the face for the shadowy “benefactors” who operate much of the planet’s gambling and tourism hotspots. \r\n",
+    "DisplayDescription": "<style=\"Highlight\">FACTION:</style> A shadow group of criminals run Dice, maintaining a front of tourism and gambling on an otherwise inhospitable snow planet. Intel analysis finds strong influences of criminal elements, such that the society is essentially lawless the moment you step away from a heat source.\r\n\n<style=\"Highlight\">LEADERSHIP:</style> Frankie Sallustio is the face for the shadowy “benefactors” who operate much of the planet’s gambling and tourism hotspots. \r\n",
+    "HasIcon": true,
+    "IconAssetName": "faction_icon_menu_01",
+    "TurnOrderIcon": "turn_order_allied_forces",
+    "TurnOrderInactiveIcon": "turn_order_allied_forces_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.dice"
+    ],
+    "m_LocalizedStrings": [
+      "Dice of the Gods",
+      "<style=\"Highlight\">FACTION:</style> A shadow group of criminals run Dice, maintaining a front of tourism and gambling on an otherwise inhospitable snow planet. Intel analysis finds strong influences of criminal elements, such that the society is essentially lawless the moment you step away from a heat source.\r\n\n<style=\"Highlight\">LEADERSHIP:</style> Frankie Sallustio is the face for the shadowy “benefactors” who operate much of the planet’s gambling and tourism hotspots. \r\n"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "story_faction.firan",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "story_faction.firan",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "The Firan Reach",
+    "Description": "<style=\"Highlight\">FACTION:</style> Firans are dedicated explorers in pursuit of a way to exit the system without the usage of a warp. Due to the energy shunted onto their planet from the exit gate, which is gravitationally tethered to the Reach, most Firans suffer from silver poisoning, turning their skin blue. Understanding their society has proven difficult for our social scientists and impossible for our intelligence assets.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> “The Dread Wanderer” appears to be a given title. We believe that this person, by some elusive means of selection, coordinates all Firan efforts to escape the Wayback, a key obsession shared by their entire population. Unfortunately, the nature of this individual is hard to assess as penetrating the inner circles of the Firan Reach has proven impossible. What we do know is that, in a bid to return home, the Dread Wanderer has assisted in sending dozens of ships in all directions out of the Wayback – none of which have been seen again.\r\n",
+    "DisplayDescription": "<style=\"Highlight\">FACTION:</style> Firans are dedicated explorers in pursuit of a way to exit the system without the usage of a warp. Due to the energy shunted onto their planet from the exit gate, which is gravitationally tethered to the Reach, most Firans suffer from silver poisoning, turning their skin blue. Understanding their society has proven difficult for our social scientists and impossible for our intelligence assets.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> “The Dread Wanderer” appears to be a given title. We believe that this person, by some elusive means of selection, coordinates all Firan efforts to escape the Wayback, a key obsession shared by their entire population. Unfortunately, the nature of this individual is hard to assess as penetrating the inner circles of the Firan Reach has proven impossible. What we do know is that, in a bid to return home, the Dread Wanderer has assisted in sending dozens of ships in all directions out of the Wayback – none of which have been seen again.\r\n",
+    "HasIcon": true,
+    "IconAssetName": "faction_placeholder_03",
+    "TurnOrderIcon": "turn_order_allied_forces",
+    "TurnOrderInactiveIcon": "turn_order_allied_forces_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.generic"
+    ],
+    "m_LocalizedStrings": [
+      "The Firan Reach",
+      "<style=\"Highlight\">FACTION:</style> Firans are dedicated explorers in pursuit of a way to exit the system without the usage of a warp. Due to the energy shunted onto their planet from the exit gate, which is gravitationally tethered to the Reach, most Firans suffer from silver poisoning, turning their skin blue. Understanding their society has proven difficult for our social scientists and impossible for our intelligence assets.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> “The Dread Wanderer” appears to be a given title. We believe that this person, by some elusive means of selection, coordinates all Firan efforts to escape the Wayback, a key obsession shared by their entire population. Unfortunately, the nature of this individual is hard to assess as penetrating the inner circles of the Firan Reach has proven impossible. What we do know is that, in a bid to return home, the Dread Wanderer has assisted in sending dozens of ships in all directions out of the Wayback – none of which have been seen again.\r\n"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "story_faction.jingwei",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "story_faction.jingwei",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "The Planetary Jingwei",
+    "Description": "<style=\"Highlight\">FACTION:</style> The Planetary Jingwei are a fading military power losing control over the Wayback. Bases and fleets litter the system, albeit all of them staffed with uncommitted and undisciplined soldiers.\r Its potent fleet keeps most of the planets from leaping over one another, but who knows for how long that will remain the case.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Self-appointed, self-named, Field Marshal Zama is the geriatric leader of the Jingwei. Untrustworthy and easily corrupted, but also completely outguns the TCR Impetus. We must deal with this man carefully, and he will no doubt always be curious about what we are up to in return.\r",
+    "DisplayDescription": "<style=\"Highlight\">FACTION:</style> The Planetary Jingwei are a fading military power losing control over the Wayback. Bases and fleets litter the system, albeit all of them staffed with uncommitted and undisciplined soldiers.\r Its potent fleet keeps most of the planets from leaping over one another, but who knows for how long that will remain the case.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Self-appointed, self-named, Field Marshal Zama is the geriatric leader of the Jingwei. Untrustworthy and easily corrupted, but also completely outguns the TCR Impetus. We must deal with this man carefully, and he will no doubt always be curious about what we are up to in return.\r",
+    "HasIcon": true,
+    "IconAssetName": "faction_placeholder_04",
+    "TurnOrderIcon": "turn_order_allied_forces",
+    "TurnOrderInactiveIcon": "turn_order_allied_forces_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.generic"
+    ],
+    "m_LocalizedStrings": [
+      "The Planetary Jingwei",
+      "<style=\"Highlight\">FACTION:</style> The Planetary Jingwei are a fading military power losing control over the Wayback. Bases and fleets litter the system, albeit all of them staffed with uncommitted and undisciplined soldiers.\r Its potent fleet keeps most of the planets from leaping over one another, but who knows for how long that will remain the case.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Self-appointed, self-named, Field Marshal Zama is the geriatric leader of the Jingwei. Untrustworthy and easily corrupted, but also completely outguns the TCR Impetus. We must deal with this man carefully, and he will no doubt always be curious about what we are up to in return.\r"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "story_faction.lurchen",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "story_faction.lurchen",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Songlurch",
+    "Description": "<style=\"Highlight\">FACTION:</style> A band of cultists run Songlurch, using the planet’s unending “hum” to mold their society. Despite being tech-phobes, the Lurchen have somehow managed to stave off threats from other Waybackers. We are still investigating the “how” of this, but intelligence believes it has something to do with the cultists' weaponization of local fauna.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Cobb sits at the center of Songlurch’s culture, surrounding himself with sycophants and a harem doubling as honor guards. Given the planet’s rough economic situation, one has to admit the cultist has taken his faction far, all things considered.\r\n",
+    "DisplayDescription": "<style=\"Highlight\">FACTION:</style> A band of cultists run Songlurch, using the planet’s unending “hum” to mold their society. Despite being tech-phobes, the Lurchen have somehow managed to stave off threats from other Waybackers. We are still investigating the “how” of this, but intelligence believes it has something to do with the cultists' weaponization of local fauna.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Cobb sits at the center of Songlurch’s culture, surrounding himself with sycophants and a harem doubling as honor guards. Given the planet’s rough economic situation, one has to admit the cultist has taken his faction far, all things considered.\r\n",
+    "HasIcon": true,
+    "IconAssetName": "faction_placeholder_05",
+    "TurnOrderIcon": "turn_order_allied_forces",
+    "TurnOrderInactiveIcon": "turn_order_allied_forces_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.generic"
+    ],
+    "m_LocalizedStrings": [
+      "Songlurch",
+      "<style=\"Highlight\">FACTION:</style> A band of cultists run Songlurch, using the planet’s unending “hum” to mold their society. Despite being tech-phobes, the Lurchen have somehow managed to stave off threats from other Waybackers. We are still investigating the “how” of this, but intelligence believes it has something to do with the cultists' weaponization of local fauna.\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Cobb sits at the center of Songlurch’s culture, surrounding himself with sycophants and a harem doubling as honor guards. Given the planet’s rough economic situation, one has to admit the cultist has taken his faction far, all things considered.\r\n"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "story_faction.tolimen",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "story_faction.tolimen",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toliman's Remainder",
+    "Description": "<style=\"Highlight\">FACTION:</style> Despite being in the space age, the Tolimen are a mostly seafaring people. It is alleged that “Great Entities” battle beneath her waves, their combat manifesting enough energy to disrupt flight over the oceans. I have instructed intel to not spend time disproving this obvious myth. Besides, allowing for cultural obsessions can work in our favor.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Queen Hakimi comes from a relatively new royal bloodline. Beloved by her people, she sits on the Royal Anchorage, a massive combination of a dockyard and floating vessel. She and her people alike are suspicious of foreigners.\r\n",
+    "DisplayDescription": "<style=\"Highlight\">FACTION:</style> Despite being in the space age, the Tolimen are a mostly seafaring people. It is alleged that “Great Entities” battle beneath her waves, their combat manifesting enough energy to disrupt flight over the oceans. I have instructed intel to not spend time disproving this obvious myth. Besides, allowing for cultural obsessions can work in our favor.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Queen Hakimi comes from a relatively new royal bloodline. Beloved by her people, she sits on the Royal Anchorage, a massive combination of a dockyard and floating vessel. She and her people alike are suspicious of foreigners.\r\n",
+    "HasIcon": true,
+    "IconAssetName": "faction_placeholder_01",
+    "TurnOrderIcon": "turn_order_allied_forces",
+    "TurnOrderInactiveIcon": "turn_order_allied_forces_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.generic"
+    ],
+    "m_LocalizedStrings": [
+      "Toliman's Remainder",
+      "<style=\"Highlight\">FACTION:</style> Despite being in the space age, the Tolimen are a mostly seafaring people. It is alleged that “Great Entities” battle beneath her waves, their combat manifesting enough energy to disrupt flight over the oceans. I have instructed intel to not spend time disproving this obvious myth. Besides, allowing for cultural obsessions can work in our favor.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Queen Hakimi comes from a relatively new royal bloodline. Beloved by her people, she sits on the Royal Anchorage, a massive combination of a dockyard and floating vessel. She and her people alike are suspicious of foreigners.\r\n"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "story_faction.unbent",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "story_faction.unbent",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "The Backbone",
+    "Description": "<style=\"Highlight\">FACTION:</style> Seeing themselves as the true rulers of the system, the “Unbent” have turned their bountiful earth-like planet into a massive military industrial complex. The notion of ulterior motives does not enter our analysis of them whatsoever: despite their thorny exterior, they are very forward about their intentions of one day ruling the Wayback.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Rulers of the Backbone come to power via a complicated election process wherein candidates must sacrifice a piece of themselves physically. This ensures that they are all-in for fulfilling the role, and also that they do the best for the very constituents their crippled bodies must now depend upon.\r",
+    "DisplayDescription": "<style=\"Highlight\">FACTION:</style> Seeing themselves as the true rulers of the system, the “Unbent” have turned their bountiful earth-like planet into a massive military industrial complex. The notion of ulterior motives does not enter our analysis of them whatsoever: despite their thorny exterior, they are very forward about their intentions of one day ruling the Wayback.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Rulers of the Backbone come to power via a complicated election process wherein candidates must sacrifice a piece of themselves physically. This ensures that they are all-in for fulfilling the role, and also that they do the best for the very constituents their crippled bodies must now depend upon.\r",
+    "HasIcon": true,
+    "IconAssetName": "faction_icon_menu_02",
+    "TurnOrderIcon": "turn_order_allied_forces",
+    "TurnOrderInactiveIcon": "turn_order_allied_forces_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.unbent"
+    ],
+    "m_LocalizedStrings": [
+      "The Backbone",
+      "<style=\"Highlight\">FACTION:</style> Seeing themselves as the true rulers of the system, the “Unbent” have turned their bountiful earth-like planet into a massive military industrial complex. The notion of ulterior motives does not enter our analysis of them whatsoever: despite their thorny exterior, they are very forward about their intentions of one day ruling the Wayback.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Rulers of the Backbone come to power via a complicated election process wherein candidates must sacrifice a piece of themselves physically. This ensures that they are all-in for fulfilling the role, and also that they do the best for the very constituents their crippled bodies must now depend upon.\r"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "story_faction.zayn_beecher",
+    "AlliedFactionType": 4,
+    "EnemyFactionType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "story_faction.zayn_beecher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Zayn-Beecher Corp",
+    "Description": "<style=\"Highlight\">FACTION:</style> Although dwarfed by even its smallest peers in the greater Core Worlds, Zayn-Beecher is the biggest megacorp in the Wayback. Having contracts with almost every faction in the system, ZB has spun a delicate web of interest and financial ties to ensure their fingers are in as many pies as possible.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Intel has been unable to locate the heads of the Zayn-Beecher megacorp. Just as well, any assessment of them is somewhat dependent upon, well, the company’s product. Given the nature of their product line, we can assume they are driven by a mixture of scientism and commercialism.\r",
+    "DisplayDescription": "<style=\"Highlight\">FACTION:</style> Although dwarfed by even its smallest peers in the greater Core Worlds, Zayn-Beecher is the biggest megacorp in the Wayback. Having contracts with almost every faction in the system, ZB has spun a delicate web of interest and financial ties to ensure their fingers are in as many pies as possible.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Intel has been unable to locate the heads of the Zayn-Beecher megacorp. Just as well, any assessment of them is somewhat dependent upon, well, the company’s product. Given the nature of their product line, we can assume they are driven by a mixture of scientism and commercialism.\r",
+    "HasIcon": true,
+    "IconAssetName": "faction_icon_menu_03",
+    "TurnOrderIcon": "turn_order_allied_forces",
+    "TurnOrderInactiveIcon": "turn_order_allied_forces_inactive",
+    "Operations": [],
+    "EnemyAssets": [],
+    "OperationRewardTables": [
+      "reward_table.zayn_beecher"
+    ],
+    "m_LocalizedStrings": [
+      "Zayn-Beecher Corp",
+      "<style=\"Highlight\">FACTION:</style> Although dwarfed by even its smallest peers in the greater Core Worlds, Zayn-Beecher is the biggest megacorp in the Wayback. Having contracts with almost every faction in the system, ZB has spun a delicate web of interest and financial ties to ensure their fingers are in as many pies as possible.\r\n\r\n<style=\"Highlight\">LEADERSHIP:</style> Intel has been unable to locate the heads of the Zayn-Beecher megacorp. Just as well, any assessment of them is somewhat dependent upon, well, the company’s product. Given the nature of their product line, we can assume they are driven by a mixture of scientism and commercialism.\r"
+    ],
+    "Icon": null
+  }
+]

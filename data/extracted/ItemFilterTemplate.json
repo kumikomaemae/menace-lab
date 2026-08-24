@@ -1,0 +1,1710 @@
+[
+  {
+    "name": "accessory",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "accessory",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Accessory",
+    "Description": "High number of <link=\"accessory_slots\">accessory slots</link>",
+    "DisplayDescription": "High number of <link=\"accessory_slots\">accessory slots</link>",
+    "HasIcon": true,
+    "IconAssetName": "filter_12",
+    "ItemSlots": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7209045
+        },
+        {
+          "hashCode": 7602281,
+          "next": 7602259,
+          "value": 807825984
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7602296
+        },
+        {
+          "hashCode": 2883618,
+          "next": 2228268,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Accessory",
+      "High number of <link=\"accessory_slots\">accessory slots</link>"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "anti_armor",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "anti_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Armor",
+    "Description": "High <link=\"armor_penetration\">armor penetration</link>",
+    "DisplayDescription": "High <link=\"armor_penetration\">armor penetration</link>",
+    "HasIcon": true,
+    "IconAssetName": "filter_09",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 5439604
+        },
+        {
+          "hashCode": 6357108,
+          "next": 6881396,
+          "value": 974998368
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 4456482
+        },
+        {
+          "hashCode": 7143521,
+          "next": 6750305,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Anti-Armor",
+      "High <link=\"armor_penetration\">armor penetration</link>"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "anti_vehicle",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "anti_vehicle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Vehicle",
+    "Description": "Specifically effective against vehicles",
+    "DisplayDescription": "Specifically effective against vehicles",
+    "HasIcon": true,
+    "IconAssetName": "filter_11",
+    "ItemSlots": {
+      "_buckets": [
+        3,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 3,
+          "value": 6
+        },
+        {
+          "hashCode": 1,
+          "next": 6,
+          "value": 6881396
+        },
+        {
+          "hashCode": 3080291,
+          "next": 6357092,
+          "value": 974998368
+        }
+      ],
+      "_count": 3,
+      "_lastIndex": 3,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 3,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 2097253
+        },
+        {
+          "hashCode": 6619204,
+          "next": 7077985,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Anti-Vehicle",
+      "Specifically effective against vehicles"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "assault_rifle",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "assault_rifle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Assault Rifle",
+    "Description": "All assault rifle types",
+    "DisplayDescription": "All assault rifle types",
+    "HasIcon": true,
+    "IconAssetName": "filter_05",
+    "ItemSlots": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 4456480
+        },
+        {
+          "hashCode": 6357093,
+          "next": 7602284,
+          "value": 807825984
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 3080291
+        },
+        {
+          "hashCode": 6357092,
+          "next": 6357101,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Assault Rifle",
+      "All assault rifle types"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "available",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "available",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Available",
+    "Description": "The item is available.",
+    "DisplayDescription": "The item is available.",
+    "HasIcon": true,
+    "IconAssetName": "filter_21",
+    "ItemSlots": {
+      "_buckets": [
+        7,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 2,
+          "value": 3
+        },
+        {
+          "hashCode": -1,
+          "next": 3,
+          "value": 4
+        },
+        {
+          "hashCode": -1,
+          "next": 4,
+          "value": 5
+        },
+        {
+          "hashCode": -1,
+          "next": 5,
+          "value": 6
+        },
+        {
+          "hashCode": -1,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": -1,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 807825984
+        }
+      ],
+      "_count": 7,
+      "_lastIndex": 7,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 7,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Available",
+      "The item is available."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "battle_rifle",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "battle_rifle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Battle Rifle",
+    "Description": "All battle rifle types",
+    "DisplayDescription": "All battle rifle types",
+    "HasIcon": true,
+    "IconAssetName": "filter_04",
+    "ItemSlots": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 2228268
+        },
+        {
+          "hashCode": 6619220,
+          "next": 7602296,
+          "value": 807825984
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7536741
+        },
+        {
+          "hashCode": 2228339,
+          "next": 655404,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Battle Rifle",
+      "All battle rifle types"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "camouflage",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "camouflage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camouflage",
+    "Description": "Increases concealment",
+    "DisplayDescription": "Increases concealment",
+    "HasIcon": true,
+    "IconAssetName": "filter_13",
+    "ItemSlots": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 6881395
+        },
+        {
+          "hashCode": 7209071,
+          "next": 2883618,
+          "value": 807825984
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7209071
+        },
+        {
+          "hashCode": 7209065,
+          "next": 2228327,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Camouflage",
+      "Increases concealment"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "deployable",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "deployable",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Deployable",
+    "Description": "Can be deployed on the battlefield as a new entity (mines, drones, cover,...)",
+    "DisplayDescription": "Can be deployed on the battlefield as a new entity (mines, drones, cover,...)",
+    "HasIcon": true,
+    "IconAssetName": "filter_17",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7471205
+        },
+        {
+          "hashCode": 7602241,
+          "next": 7471220,
+          "value": 974998368
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 6881388
+        },
+        {
+          "hashCode": 7929972,
+          "next": 2883618,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Deployable",
+      "Can be deployed on the battlefield as a new entity (mines, drones, cover,...)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "disabling",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "disabling",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Disabling",
+    "Description": "Can disable a unit or vehicle",
+    "DisplayDescription": "Can disable a unit or vehicle",
+    "HasIcon": true,
+    "IconAssetName": "filter_16",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7209045
+        },
+        {
+          "hashCode": 7536757,
+          "next": 6553701,
+          "value": 974998368
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 655404
+        },
+        {
+          "hashCode": 4522018,
+          "next": 7667822,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Disabling",
+      "Can disable a unit or vehicle"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "explosive",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "explosive",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Explosive",
+    "Description": "Explosive and / or area effects",
+    "DisplayDescription": "Explosive and / or area effects",
+    "HasIcon": true,
+    "IconAssetName": "filter_06",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 5439535
+        },
+        {
+          "hashCode": 7471220,
+          "next": 7602273,
+          "value": 974998368
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 5636217
+        },
+        {
+          "hashCode": 7471201,
+          "next": 3080307,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Explosive",
+      "Explosive and / or area effects"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "grenade",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "grenade",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Grenade",
+    "Description": "Any grenade type or throwing device",
+    "DisplayDescription": "Any grenade type or throwing device",
+    "HasIcon": true,
+    "IconAssetName": "filter_18",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7536757
+        },
+        {
+          "hashCode": 6553701,
+          "next": 2228275,
+          "value": 974998368
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 6619220
+        },
+        {
+          "hashCode": 7602296,
+          "next": 2883618,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Grenade",
+      "Any grenade type or throwing device"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "heavy",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "heavy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Heavy",
+    "Description": "High armor value",
+    "DisplayDescription": "High armor value",
+    "HasIcon": true,
+    "IconAssetName": "filter_15",
+    "ItemSlots": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7209045
+        },
+        {
+          "hashCode": 7536757,
+          "next": 6553701,
+          "value": 974998368
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 655404
+        },
+        {
+          "hashCode": 4522018,
+          "next": 7667822,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Heavy",
+      "High armor value"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "light",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "light",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Light",
+    "Description": "Low armor value",
+    "DisplayDescription": "Low armor value",
+    "HasIcon": true,
+    "IconAssetName": "filter_14",
+    "ItemSlots": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 6815843
+        },
+        {
+          "hashCode": 6488165,
+          "next": 7340139,
+          "value": 974998368
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7209065
+        },
+        {
+          "hashCode": 7536756,
+          "next": 4522016,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Light",
+      "Low armor value"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mobile",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mobile",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mobile",
+    "Description": "Can be used while standing upright",
+    "DisplayDescription": "Can be used while standing upright",
+    "HasIcon": true,
+    "IconAssetName": "filter_10",
+    "ItemSlots": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7274601
+        },
+        {
+          "hashCode": 6226030,
+          "next": 7274608,
+          "value": 974998368
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 6881396
+        },
+        {
+          "hashCode": 7209071,
+          "next": 5242912,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Mobile",
+      "Can be used while standing upright"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "new",
+    "OnlyNewItems": true,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "new",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "NEW",
+    "Description": "Newly acquired",
+    "DisplayDescription": "Newly acquired",
+    "HasIcon": true,
+    "IconAssetName": "filter_01",
+    "ItemSlots": {
+      "_buckets": [
+        7,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 2,
+          "value": 3
+        },
+        {
+          "hashCode": -1,
+          "next": 3,
+          "value": 4
+        },
+        {
+          "hashCode": -1,
+          "next": 4,
+          "value": 5
+        },
+        {
+          "hashCode": -1,
+          "next": 5,
+          "value": 6
+        },
+        {
+          "hashCode": -1,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": -1,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 974987064
+        }
+      ],
+      "_count": 7,
+      "_lastIndex": 7,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 7,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_count": 0,
+      "_lastIndex": 0,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 0,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "NEW",
+      "Newly acquired"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "precision",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "precision",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Precision",
+    "Description": "Accurate",
+    "DisplayDescription": "Accurate",
+    "HasIcon": true,
+    "IconAssetName": "filter_08",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 2883618
+        },
+        {
+          "hashCode": 5505058,
+          "next": 7864421,
+          "value": 974987064
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7667822
+        },
+        {
+          "hashCode": 2228339,
+          "next": 655404,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Precision",
+      "Accurate"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "smg",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "smg",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "SMG",
+    "Description": "All submachine gun types",
+    "DisplayDescription": "All submachine gun types",
+    "HasIcon": true,
+    "IconAssetName": "filter_03",
+    "ItemSlots": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 2228324
+        },
+        {
+          "hashCode": 655404,
+          "next": 4522018,
+          "value": 807825984
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7602273
+        },
+        {
+          "hashCode": 7274601,
+          "next": 7536750,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "SMG",
+      "All submachine gun types"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "suppressive",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "suppressive",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Suppressive",
+    "Description": "Good for suppressing enemies",
+    "DisplayDescription": "Good for suppressing enemies",
+    "HasIcon": true,
+    "IconAssetName": "filter_07",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 6553710
+        },
+        {
+          "hashCode": 5242912,
+          "next": 7471205,
+          "value": 974998368
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 6488175
+        },
+        {
+          "hashCode": 6226025,
+          "next": 6619250,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Suppressive",
+      "Good for suppressing enemies"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "unique",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "unique",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Unique",
+    "Description": "Special items",
+    "DisplayDescription": "Special items",
+    "HasIcon": true,
+    "IconAssetName": "filter_02",
+    "ItemSlots": {
+      "_buckets": [
+        7,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "_slots": [
+        {
+          "hashCode": -1,
+          "next": 2,
+          "value": 3
+        },
+        {
+          "hashCode": -1,
+          "next": 3,
+          "value": 4
+        },
+        {
+          "hashCode": -1,
+          "next": 4,
+          "value": 5
+        },
+        {
+          "hashCode": -1,
+          "next": 5,
+          "value": 6
+        },
+        {
+          "hashCode": -1,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": -1,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 807825984
+        }
+      ],
+      "_count": 7,
+      "_lastIndex": 7,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 7,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        1,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7471201
+        },
+        {
+          "hashCode": 3080307,
+          "next": 6488175,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Unique",
+      "Special items"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "utility",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "utility",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Utility",
+    "Description": "Not for attacking",
+    "DisplayDescription": "Not for attacking",
+    "HasIcon": true,
+    "IconAssetName": "filter_20",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 7864421
+        },
+        {
+          "hashCode": 2228340,
+          "next": 2883628,
+          "value": 974998368
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        1,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Utility",
+      "Not for attacking"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "weapon",
+    "OnlyNewItems": false,
+    "OnlyAvailableItems": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weapon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Weapon",
+    "Description": "Used to perform an attack",
+    "DisplayDescription": "Used to perform an attack",
+    "HasIcon": true,
+    "IconAssetName": "filter_19",
+    "ItemSlots": {
+      "_buckets": [
+        2,
+        0,
+        0
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 6,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 807825984
+        }
+      ],
+      "_count": 2,
+      "_lastIndex": 2,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 2,
+      "_siInfo": null
+    },
+    "Tags": {
+      "_buckets": [
+        0,
+        0,
+        1
+      ],
+      "_slots": [
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 0
+        },
+        {
+          "hashCode": 0,
+          "next": 0,
+          "value": 974987064
+        }
+      ],
+      "_count": 1,
+      "_lastIndex": 1,
+      "_freeList": -1,
+      "_comparer": "(IEqualityComparer`1)",
+      "_version": 1,
+      "_siInfo": null
+    },
+    "m_LocalizedStrings": [
+      "Weapon",
+      "Used to perform an attack"
+    ],
+    "Icon": null
+  }
+]

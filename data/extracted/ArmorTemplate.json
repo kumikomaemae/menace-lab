@@ -1,0 +1,5362 @@
+[
+  {
+    "name": "armor.civilian_rogue_army_generic_medium_tier1_SIPV",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 40,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 9
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.civilian_rogue_army_generic_medium_tier1_SIPV",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_local_forces_marines_pow"
+    ],
+    "FemaleModels": [
+      "rmc_local_forces_marines_female_pow"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_local_forces_marines_a",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_07_912x318",
+    "IconEquipmentDisabled": "armor_07_inactive_912x318",
+    "IconSkillBar": "armor_07_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_regular_soldier_bag",
+    "Title": "Protective Vest",
+    "DisplayTitle": "Protective Vest",
+    "ShortName": "SIPV",
+    "DisplayShortName": "SIPV",
+    "Description": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Decently effective against bullets as well.",
+    "DisplayDescription": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Decently effective against bullets as well.",
+    "HasIcon": true,
+    "IconAssetName": "armor_07_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.civilian_worker_outfit",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 0,
+    "DurabilityPerElement": 0,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 5,
+      "itemId": 306440608
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 1
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "armor.civilian_worker_outfit",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "civilian_worker_a",
+      "civilian_worker_a_2",
+      "civilian_worker_a_3",
+      "civilian_worker_b",
+      "civilian_worker_b_2",
+      "civilian_worker_b_3",
+      "civilian_worker_c",
+      "civilian_worker_c_2",
+      "civilian_worker_c_3"
+    ],
+    "FemaleModels": [
+      "civilian_worker_female_a",
+      "civilian_worker_female_a_2",
+      "civilian_worker_female_a_3",
+      "civilian_worker_female_b",
+      "civilian_worker_female_b_2",
+      "civilian_worker_female_b_3",
+      "civilian_worker_female_c",
+      "civilian_worker_female_c_2",
+      "civilian_worker_female_c_3"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": null,
+    "IconEquipment": "empty",
+    "IconEquipmentDisabled": "empty",
+    "IconSkillBar": "empty",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "",
+    "DisplayTitle": "",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "",
+    "DisplayDescription": "",
+    "HasIcon": true,
+    "IconAssetName": "empty",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.model_test",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 30,
+    "DurabilityPerElement": 0,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 1
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "armor.model_test",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      null
+    ],
+    "FemaleModels": [
+      null
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": null,
+    "IconEquipment": null,
+    "IconEquipmentDisabled": null,
+    "IconSkillBar": null,
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Model Test",
+    "DisplayTitle": "Model Test",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "",
+    "DisplayDescription": "",
+    "Icon": null,
+    "Tags": [],
+    "m_LocalizedStrings": null
+  },
+  {
+    "name": "armor.pirate_boarding_commando_armor_jetsuit",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 75,
+    "DurabilityPerElement": 60,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": -2,
+    "DetectionMult": 1.0,
+    "Concealment": -2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.85,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.5,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1249051567
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 25
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.pirate_boarding_commando_armor_jetsuit",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_heavy"
+    ],
+    "FemaleModels": [
+      "pirates_unit_heavy"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": null,
+    "IconEquipment": "pirate_jumpsuit_00_912x318",
+    "IconEquipmentDisabled": "pirate_jumpsuit_00_inactive_912x318",
+    "IconSkillBar": "pirate_jumpsuit_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.pirate_jetpack",
+      "passive.encumbered"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Boarding Commando Jetsuit",
+    "DisplayTitle": "Boarding Commando Jetsuit",
+    "ShortName": "Jetsuit",
+    "DisplayShortName": "Jetsuit",
+    "Description": "A heavy reinforced spacesuit used by pirate boarding commandos for close combat fighting. Very heavy and cumbersome, but it offers decent protection and is equipped with a jetpack for fast movement.",
+    "DisplayDescription": "A heavy reinforced spacesuit used by pirate boarding commandos for close combat fighting. Very heavy and cumbersome, but it offers decent protection and is equipped with a jetpack for fast movement.",
+    "HasIcon": true,
+    "IconAssetName": "pirate_jumpsuit_00_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.pirate_boarding_commando_armor_jetsuit_captain",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 2,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 90,
+    "DurabilityPerElement": 80,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": -2,
+    "DetectionMult": 1.0,
+    "Concealment": -2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.7,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.5,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1249051567
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 30
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 45,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.pirate_boarding_commando_armor_jetsuit_captain",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_heavy_captain"
+    ],
+    "FemaleModels": [
+      "pirates_unit_heavy"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": "pirates_unit_heavy_captain",
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": null,
+    "IconEquipment": "pirate_jumpsuit_captain_912x318",
+    "IconEquipmentDisabled": "pirate_jumpsuit_captain_inactive_912x318",
+    "IconSkillBar": "pirate_jumpsuit_captain_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.pirate_jetpack",
+      "passive.encumbered"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Captain's Jetsuit",
+    "DisplayTitle": "Captain's Jetsuit",
+    "ShortName": "Jetsuit",
+    "DisplayShortName": "Jetsuit",
+    "Description": "An especially well kept boarding commando suit with an integrated jetpack. It has much better durability as well as slightly better protection than comparable armor suits. Only high ranking pirates have access to these special pieces of equipment.",
+    "DisplayDescription": "An especially well kept boarding commando suit with an integrated jetpack. It has much better durability as well as slightly better protection than comparable armor suits. Only high ranking pirates have access to these special pieces of equipment.",
+    "HasIcon": true,
+    "IconAssetName": "pirate_jumpsuit_captain_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.pirate_outcast_rags_armor",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 10,
+    "DurabilityPerElement": 25,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 1,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 6
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "armor.pirate_outcast_rags_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.pirate_outcast_01a_01a_rag",
+      "el.pirate_outcast_01a_01b_rag",
+      "el.pirate_outcast_01a_01c_rag",
+      "el.pirate_outcast_01a_01d_rag",
+      "el.pirate_outcast_01a_02a_rag",
+      "el.pirate_outcast_01a_02b_rag",
+      "el.pirate_outcast_01a_02c_rag",
+      "el.pirate_outcast_01a_02d_rag",
+      "el.pirate_outcast_01b_01a_rag",
+      "el.pirate_outcast_01b_01b_rag",
+      "el.pirate_outcast_01b_01c_rag",
+      "el.pirate_outcast_01b_01d_rag",
+      "el.pirate_outcast_01b_02a_rag",
+      "el.pirate_outcast_01b_02b_rag",
+      "el.pirate_outcast_01b_02c_rag",
+      "el.pirate_outcast_01b_02d_rag"
+    ],
+    "FemaleModels": [
+      "el.pirate_outcast_01a_01a"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_09_912x318",
+    "IconEquipmentDisabled": "armor_09_inactive_912x318",
+    "IconSkillBar": null,
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Outcast Rags",
+    "DisplayTitle": "Outcast Rags",
+    "ShortName": "Outcast Rags",
+    "DisplayShortName": "Outcast Rags",
+    "Description": "",
+    "DisplayDescription": "",
+    "HasIcon": true,
+    "IconAssetName": "armor_09_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.pirate_tier1_chaingun_armor",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 30,
+    "DurabilityPerElement": 30,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 10
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.pirate_tier1_chaingun_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_sniper_v2"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_10_912x318",
+    "IconEquipmentDisabled": "armor_10_inactive_912x318",
+    "IconSkillBar": "armor_10_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Scavengers Suit",
+    "DisplayTitle": "Scavengers Suit",
+    "ShortName": "Scav Suit",
+    "DisplayShortName": "Scav Suit",
+    "Description": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "DisplayDescription": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "HasIcon": true,
+    "IconAssetName": "armor_10_144x144",
+    "Tags": [
+      "light_armor",
+      "many_accessories",
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.pirate_tier1_EMP_armor",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 30,
+    "DurabilityPerElement": 30,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 10
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.pirate_tier1_EMP_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_emp_v2",
+      "pirates_unit_emp"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_10_912x318",
+    "IconEquipmentDisabled": "armor_10_inactive_912x318",
+    "IconSkillBar": "armor_10_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Scavengers Suit",
+    "DisplayTitle": "Scavengers Suit",
+    "ShortName": "Scav Suit",
+    "DisplayShortName": "Scav Suit",
+    "Description": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "DisplayDescription": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "HasIcon": true,
+    "IconAssetName": "armor_10_144x144",
+    "Tags": [
+      "light_armor",
+      "many_accessories"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.pirate_tier1_scavenger_armor_enemy",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 30,
+    "DurabilityPerElement": 30,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 7
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.pirate_tier1_scavenger_armor_enemy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_sniper_v2",
+      "pirates_unit_emp_v2",
+      "pirates_unit_emp",
+      "pirates_unit_scavenger",
+      "pirates_unit_scavenger_v2",
+      "pirates_unit_scavenger"
+    ],
+    "FemaleModels": [
+      "pirates_unit_emp",
+      "pirates_unit_emp_v2",
+      "pirates_unit_scavenger",
+      "pirates_unit_scavenger_v2",
+      "pirates_unit_sniper_v2",
+      "pirates_unit_scavenger",
+      "pirates_unit_scavenger_v2"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_09_912x318",
+    "IconEquipmentDisabled": "armor_09_inactive_912x318",
+    "IconSkillBar": null,
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Scavenger Suit",
+    "DisplayTitle": "Scavenger Suit",
+    "ShortName": "Scav Suit",
+    "DisplayShortName": "Scav Suit",
+    "Description": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "DisplayDescription": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "HasIcon": true,
+    "IconAssetName": "armor_09_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.pirate_tier2_veteran_scavenger_armor",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 50,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 12
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.pirate_tier2_veteran_scavenger_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_sniper"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_10_912x318",
+    "IconEquipmentDisabled": "armor_10_inactive_912x318",
+    "IconSkillBar": "armor_10_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": "scavenger_t2_backpack",
+    "Title": "Veteran Scavenger Suit",
+    "DisplayTitle": "Veteran Scavenger Suit",
+    "ShortName": "Veteran Suit",
+    "DisplayShortName": "Veteran Suit",
+    "Description": "A space suit with improved armor platings and materials. Still not as effective as factory made protection but it can stop smaller caliber rounds.",
+    "DisplayDescription": "A space suit with improved armor platings and materials. Still not as effective as factory made protection but it can stop smaller caliber rounds.",
+    "HasIcon": true,
+    "IconAssetName": "armor_10_144x144",
+    "Tags": [
+      "light_armor",
+      "many_accessories"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_boarding_commando_armor_jetsuit_captain",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 90,
+    "DurabilityPerElement": 80,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": -2,
+    "DetectionMult": 1.0,
+    "Concealment": -2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.7,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.5,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1249051567
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 25
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 45,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_boarding_commando_armor_jetsuit_captain",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_heavy"
+    ],
+    "FemaleModels": [
+      "pirates_unit_heavy"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": null,
+    "IconEquipment": "pirate_jumpsuit_captain_912x318",
+    "IconEquipmentDisabled": "pirate_jumpsuit_captain_inactive_912x318",
+    "IconSkillBar": "pirate_jumpsuit_captain_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.pirate_jetpack",
+      "passive.encumbered"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Captain's Jetsuit",
+    "DisplayTitle": "Captain's Jetsuit",
+    "ShortName": "Jetsuit",
+    "DisplayShortName": "Jetsuit",
+    "Description": "An especially well kept boarding commando suit with an integrated jetpack. It has much better durability as well as slightly better protection than comparable armor suits. Only high ranking pirates have access to these special pieces of equipment.",
+    "DisplayDescription": "An especially well kept boarding commando suit with an integrated jetpack. It has much better durability as well as slightly better protection than comparable armor suits. Only high ranking pirates have access to these special pieces of equipment.",
+    "HasIcon": true,
+    "IconAssetName": "pirate_jumpsuit_captain_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_pirate_tier2_veteran_scavenger_armor",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 50,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 9
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_pirate_tier2_veteran_scavenger_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "pirates_unit_sniper"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "scavenger_veteran_armor_912x318",
+    "IconEquipmentDisabled": "scavenger_veteran_armor_inactive_912x318",
+    "IconSkillBar": "scavenger_veteran_armor_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": "scavenger_t2_backpack",
+    "Title": "Veteran Scavenger Suit",
+    "DisplayTitle": "Veteran Scavenger Suit",
+    "ShortName": "Veteran Suit",
+    "DisplayShortName": "Veteran Suit",
+    "Description": "A space suit with improved armor platings and materials. Still not as effective as factory made protection but it can stop smaller caliber rounds.",
+    "DisplayDescription": "A space suit with improved armor platings and materials. Still not as effective as factory made protection but it can stop smaller caliber rounds.",
+    "HasIcon": true,
+    "IconAssetName": "scavenger_veteran_armor_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.rogue_army_conscript_fatigues",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 10,
+    "DurabilityPerElement": 25,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1157787222
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 5,
+      "itemId": 306440608
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 0
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.rogue_army_conscript_fatigues",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_conscript_soldier",
+      "el.local_forces_conscript_soldier_black",
+      "el.local_forces_conscript_soldier_white"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": "rmc_default_male_soldier_1",
+    "SquadLeaderModelMaleBrown": "rmc_default_male_soldier",
+    "SquadLeaderModelMaleBlack": "rmc_default_male_soldier_2",
+    "SquadLeaderModelFemaleWhite": "rmc_default_female_soldier_1",
+    "SquadLeaderModelFemaleBrown": "rmc_default_female_soldier",
+    "SquadLeaderModelFemaleBlack": "rmc_default_female_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_00_912x318",
+    "IconEquipmentDisabled": "armor_00_inactive_912x318",
+    "IconSkillBar": "armor_class_1_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_default_male_soldier_1",
+    "ModelSecondary": null,
+    "Title": "Conscript Fatigues",
+    "DisplayTitle": "Conscript Fatigues",
+    "ShortName": "Fatigues",
+    "DisplayShortName": "Fatigues",
+    "Description": "",
+    "DisplayDescription": "",
+    "HasIcon": true,
+    "IconAssetName": "armor_00_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.rogue_army_jaeger_fatigues",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 15,
+    "DurabilityPerElement": 30,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 8
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.rogue_army_jaeger_fatigues",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_jaeger_soldier",
+      "el.local_forces_jaeger_soldier_black",
+      "el.local_forces_jaeger_soldier_white"
+    ],
+    "FemaleModels": [
+      "rmc_scout_marine_tier2"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_09_912x318",
+    "IconEquipmentDisabled": "armor_09_inactive_912x318",
+    "IconSkillBar": null,
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Jaeger Suit",
+    "DisplayTitle": "Jaeger Suit",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A set of modified army fatigues with additional camouflage and accessory pouches.",
+    "DisplayDescription": "A set of modified army fatigues with additional camouflage and accessory pouches.",
+    "HasIcon": true,
+    "IconAssetName": "armor_09_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.rogue_army_medium_tier1_SIPV",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 40,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 9
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.rogue_army_medium_tier1_SIPV",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_basic_soldier",
+      "el.local_forces_basic_soldier_black",
+      "el.local_forces_basic_soldier_white"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_07_912x318",
+    "IconEquipmentDisabled": "armor_07_inactive_912x318",
+    "IconSkillBar": "armor_07_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_regular_soldier_bag",
+    "Title": "Protective Vest",
+    "DisplayTitle": "Protective Vest",
+    "ShortName": "SIPV",
+    "DisplayShortName": "SIPV",
+    "Description": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Not effective at stopping bullets.",
+    "DisplayDescription": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Not effective at stopping bullets.",
+    "HasIcon": true,
+    "IconAssetName": "armor_07_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.rogue_army_medium_tier1_SIPV_officer",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 2,
+    "OverrideScale": true,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 40,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 9
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.rogue_army_medium_tier1_SIPV_officer",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_basic_soldier",
+      "el.local_forces_basic_soldier_black",
+      "el.local_forces_basic_soldier_white"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": "local_forces_officer",
+    "SquadLeaderModelMaleBrown": "local_forces_officer",
+    "SquadLeaderModelMaleBlack": "local_forces_officer",
+    "SquadLeaderModelFemaleWhite": "local_forces_officer",
+    "SquadLeaderModelFemaleBrown": "local_forces_officer",
+    "SquadLeaderModelFemaleBlack": "local_forces_officer",
+    "SquadLeaderModelFixed": "local_forces_officer",
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_07_912x318",
+    "IconEquipmentDisabled": "armor_07_inactive_912x318",
+    "IconSkillBar": "armor_07_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_officer_bag",
+    "Title": "Protective Vest",
+    "DisplayTitle": "Protective Vest",
+    "ShortName": "SIPV",
+    "DisplayShortName": "SIPV",
+    "Description": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Not effective at stopping bullets.",
+    "DisplayDescription": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Not effective at stopping bullets.",
+    "HasIcon": true,
+    "IconAssetName": "armor_07_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.rogue_army_medium_tier1_SIPV_weapon team",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 40,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 9
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.rogue_army_medium_tier1_SIPV_weapon team",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_basic_soldier",
+      "el.local_forces_basic_soldier_black",
+      "el.local_forces_basic_soldier_white"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_07_912x318",
+    "IconEquipmentDisabled": "armor_07_inactive_912x318",
+    "IconSkillBar": "armor_07_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_regular_soldier_bag",
+    "Title": "Protective Vest",
+    "DisplayTitle": "Protective Vest",
+    "ShortName": "SIPV",
+    "DisplayShortName": "SIPV",
+    "Description": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Not effective at stopping bullets.",
+    "DisplayDescription": "Standard Issue Protective Vest (SIPV) made to protect against shrapnell and debris. Not effective at stopping bullets.",
+    "HasIcon": true,
+    "IconAssetName": "armor_07_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.rogue_army_storm_trooper_class_3",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 55,
+    "DurabilityPerElement": 45,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 15
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.rogue_army_storm_trooper_class_3",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_stormtrooper_soldier",
+      "el.local_forces_stormtrooper_soldier_black",
+      "el.local_forces_stormtrooper_soldier_white"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": "rmc_local_forces_marines_a",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_17_912x318",
+    "IconEquipmentDisabled": "armor_17_inactive_912x318",
+    "IconSkillBar": "armor_class_3_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_stormtrooper_backpack",
+    "Title": "ST Small Arms Protective Plating",
+    "DisplayTitle": "ST Small Arms Protective Plating",
+    "ShortName": "Storm Trooper Class III",
+    "DisplayShortName": "Storm Trooper Class III",
+    "Description": "A class III rated Small Arms Protective Plating(SAPP). Trial testing includes ballistic tests from SMG caliber weapons over medium and long distances. These calibers will reliably stopped as long as the armor is still intact.",
+    "DisplayDescription": "A class III rated Small Arms Protective Plating(SAPP). Trial testing includes ballistic tests from SMG caliber weapons over medium and long distances. These calibers will reliably stopped as long as the armor is still intact.",
+    "HasIcon": true,
+    "IconAssetName": "armor_17_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.shadow_forces_tactical_armor",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 85,
+    "DurabilityPerElement": 70,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": -2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.8,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.9,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1157787222
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 30
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 80,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "armor.shadow_forces_tactical_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "shadow_forces_regular_tier1"
+    ],
+    "FemaleModels": [
+      "shadow_forces_regular_tier1"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_05_912x318",
+    "IconEquipmentDisabled": "armor_05_inactive_912x318",
+    "IconSkillBar": "armor_05_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "shadow_forces_regular_tier1",
+    "ModelSecondary": "shadow_forces_regular_tier1_bag",
+    "Title": "EPAS",
+    "DisplayTitle": "EPAS",
+    "ShortName": "EPAS",
+    "DisplayShortName": "EPAS",
+    "Description": "An advanced armor system supported by muscle-like electroactive Polymers and equipped with capable optical devices to grant unimpaired vision. It grants almost unimpeded movement and vision while protecting against most conventional weapons.",
+    "DisplayDescription": "An advanced armor system supported by muscle-like electroactive Polymers and equipped with capable optical devices to grant unimpaired vision. It grants almost unimpeded movement and vision while protecting against most conventional weapons.",
+    "HasIcon": true,
+    "IconAssetName": "armor_05_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_boarding_commando_armor_jetsuit",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 75,
+    "DurabilityPerElement": 60,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": -2,
+    "DetectionMult": 1.0,
+    "Concealment": -2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.85,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.5,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1249051567
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 20
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_boarding_commando_armor_jetsuit",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "pirates_unit_heavy"
+    ],
+    "FemaleModels": [
+      "pirates_unit_heavy"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": null,
+    "IconEquipment": "pirate_jumpsuit_00_912x318",
+    "IconEquipmentDisabled": "pirate_jumpsuit_00_inactive_912x318",
+    "IconSkillBar": "pirate_jumpsuit_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.pirate_jetpack",
+      "passive.encumbered"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Boarding Commando Jetsuit",
+    "DisplayTitle": "Boarding Commando Jetsuit",
+    "ShortName": "Jetsuit",
+    "DisplayShortName": "Jetsuit",
+    "Description": "A heavy reinforced spacesuit used by pirate boarding commandos for close combat fighting. Very heavy and cumbersome, but it offers decent protection and is equipped with a jetpack for fast movement.",
+    "DisplayDescription": "A heavy reinforced spacesuit used by pirate boarding commandos for close combat fighting. Very heavy and cumbersome, but it offers decent protection and is equipped with a jetpack for fast movement.",
+    "HasIcon": true,
+    "IconAssetName": "pirate_jumpsuit_00_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Boarding Commando Jetsuit",
+      "Jetsuit",
+      "A heavy reinforced spacesuit used by pirate boarding commandos for close combat fighting. Very heavy and cumbersome, but it offers decent protection and is equipped with a jetpack for fast movement."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_2_soft_armor",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 30,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 3
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_2_soft_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "rmc_class_2_male_soldier_a"
+    ],
+    "FemaleModels": [
+      "rmc_class_2_female_soldier_a"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_class_2_male_soldier_a",
+    "SquadLeaderModelMaleBrown": "rmc_class_2_male_soldier_b",
+    "SquadLeaderModelMaleBlack": "rmc_class_2_male_soldier_c",
+    "SquadLeaderModelFemaleWhite": "rmc_class_2_female_soldier_a",
+    "SquadLeaderModelFemaleBrown": "rmc_class_2_female_soldier_b",
+    "SquadLeaderModelFemaleBlack": "rmc_class_2_female_soldier_c",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_class_2_00_912x318",
+    "IconEquipmentDisabled": "armor_class_2_00_inactive_912x318",
+    "IconSkillBar": "armor_class_2_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": null,
+    "Title": "Soft Armor",
+    "DisplayTitle": "Soft Armor",
+    "ShortName": "Class II",
+    "DisplayShortName": "Class II",
+    "Description": "A soft armor graded as class II, designed to mainly protect against shrapnel from explosions. It will not stop any kind of bullet fired from short distances.",
+    "DisplayDescription": "A soft armor graded as class II, designed to mainly protect against shrapnel from explosions. It will not stop any kind of bullet fired from short distances.",
+    "HasIcon": true,
+    "IconAssetName": "armor_class_2_00_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Soft Armor",
+      "Class II",
+      "A soft armor graded as class II, designed to mainly protect against shrapnel from explosions. It will not stop any kind of bullet fired from short distances."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_3_intensity",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 70,
+    "DurabilityPerElement": 90,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": -1,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.8,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 14
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 70,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_3_intensity",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "sipv_high_intensity_setup"
+    ],
+    "FemaleModels": [
+      "rmc_local_forces_marines_female_a"
+    ],
+    "SquadLeaderModelMaleWhite": "sipv_high_intensity_setup_white",
+    "SquadLeaderModelMaleBrown": "sipv_high_intensity_setup",
+    "SquadLeaderModelMaleBlack": "sipv_high_intensity_setup_black",
+    "SquadLeaderModelFemaleWhite": "sipv_high_intensity_setup_white",
+    "SquadLeaderModelFemaleBrown": "sipv_high_intensity_setup",
+    "SquadLeaderModelFemaleBlack": "sipv_high_intensity_setup_black",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_14_912x318",
+    "IconEquipmentDisabled": "armor_14_inactive_912x318",
+    "IconSkillBar": "armor_14_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "pv.sipv_high_intensity_setup_backpack",
+    "Title": "SAPP High Intensity Setup",
+    "DisplayTitle": "SAPP High Intensity Setup",
+    "ShortName": "Class III Intensity",
+    "DisplayShortName": "Class III Intensity",
+    "Description": "A reinforced SAPP fitted with additional and improved armor plates to make it better suited for frontline troops.",
+    "DisplayDescription": "A reinforced SAPP fitted with additional and improved armor plates to make it better suited for frontline troops.",
+    "HasIcon": true,
+    "IconAssetName": "armor_14_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_3_operator",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 55,
+    "DurabilityPerElement": 45,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 16
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 70,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_3_operator",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "sipv_operator_setup"
+    ],
+    "FemaleModels": [
+      "sipv_operator_setup_female"
+    ],
+    "SquadLeaderModelMaleWhite": "sipv_operator_setup_white",
+    "SquadLeaderModelMaleBrown": "sipv_operator_setup",
+    "SquadLeaderModelMaleBlack": "sipv_operator_setup_black",
+    "SquadLeaderModelFemaleWhite": "sipv_operator_setup_female_white",
+    "SquadLeaderModelFemaleBrown": "sipv_operator_setup_female",
+    "SquadLeaderModelFemaleBlack": "sipv_operator_setup_female_black",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_13_912x318",
+    "IconEquipmentDisabled": "armor_13_inactive_912x318",
+    "IconSkillBar": "armor_13_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "passive.ammo_bag",
+      "passive.magazine_pouches"
+    ],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "pv.sipv_operator_setup_backpack",
+    "Title": "SAPP Operator",
+    "DisplayTitle": "SAPP Operator",
+    "ShortName": "Class III Operator",
+    "DisplayShortName": "Class III Operator",
+    "Description": "A highly flexible setup based on the classic SAPP. Equipped with additional straps, bags and pouches to carry everything possibly needed in a prolonged battle. Increases ammo of all weapons by $1%.",
+    "DisplayDescription": "A highly flexible setup based on the classic SAPP. Equipped with additional straps, bags and pouches to carry everything possibly needed in a prolonged battle. Increases ammo of all weapons by $1%.",
+    "HasIcon": true,
+    "IconAssetName": "armor_13_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_3_recce",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 55,
+    "DurabilityPerElement": 45,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 1,
+    "DetectionMult": 1.0,
+    "Concealment": 1,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 16
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 70,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_3_recce",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "sipv_recce_setup",
+      "sipv_recce_setup_black",
+      "sipv_recce_setup_white"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": "sipv_recce_setup_white",
+    "SquadLeaderModelMaleBrown": "sipv_recce_setup",
+    "SquadLeaderModelMaleBlack": "sipv_recce_setup_black",
+    "SquadLeaderModelFemaleWhite": "sipv_recce_setup_white",
+    "SquadLeaderModelFemaleBrown": "sipv_recce_setup",
+    "SquadLeaderModelFemaleBlack": "sipv_recce_setup_black",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_12_912x318",
+    "IconEquipmentDisabled": "armor_12_inactive_912x318",
+    "IconSkillBar": "armor_12_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "p.sipv_recce_setup_backpack",
+    "Title": "SAPP Recce",
+    "DisplayTitle": "SAPP Recce",
+    "ShortName": "Class III Recce",
+    "DisplayShortName": "Class III Recce",
+    "Description": "This SAPP has been set up for recon forces use with advanced camouflage and additional optical equipment for improved enemy recognition. ",
+    "DisplayDescription": "This SAPP has been set up for recon forces use with advanced camouflage and additional optical equipment for improved enemy recognition. ",
+    "HasIcon": true,
+    "IconAssetName": "armor_12_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_3_rmc_mib",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 65,
+    "DurabilityPerElement": 55,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1157787222
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 11
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 70,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_3_rmc_mib",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_light_marine_tier0_a",
+      "rmc_light_marine_tier0_b",
+      "rmc_light_marine_tier0_c"
+    ],
+    "FemaleModels": [
+      "rmc_light_marine_female_tier0_a",
+      "rmc_light_marine_female_tier0_b",
+      "rmc_light_marine_female_tier0_c"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_light_marine_tier0_b",
+    "SquadLeaderModelMaleBrown": "rmc_light_marine_tier0_a",
+    "SquadLeaderModelMaleBlack": "rmc_light_marine_tier0_c",
+    "SquadLeaderModelFemaleWhite": "rmc_light_marine_female_tier0_b",
+    "SquadLeaderModelFemaleBrown": "rmc_light_marine_female_tier0_a",
+    "SquadLeaderModelFemaleBlack": "rmc_light_marine_female_tier0_c",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_11_912x318",
+    "IconEquipmentDisabled": "armor_11_inactive_912x318",
+    "IconSkillBar": "armor_11_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_regular_marine_tier1",
+    "ModelSecondary": null,
+    "Title": "Marine Infantry Body Armor",
+    "DisplayTitle": "Marine Infantry Body Armor",
+    "ShortName": "Class III MIB",
+    "DisplayShortName": "Class III MIB",
+    "Description": "The Marine Infantry Body Armor (MIB) is the standard armor worn by all basic Marine detachments. It is light but durable and easy to maintain. The protection value is limited to an official class III level, but the armor is way better designed and crafted than the widespread SAPP armors.",
+    "DisplayDescription": "The Marine Infantry Body Armor (MIB) is the standard armor worn by all basic Marine detachments. It is light but durable and easy to maintain. The protection value is limited to an official class III level, but the armor is way better designed and crafted than the widespread SAPP armors.",
+    "HasIcon": true,
+    "IconAssetName": "armor_11_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_3_sapp",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 55,
+    "DurabilityPerElement": 45,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 8
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_3_sapp",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "rmc_local_forces_marines_a"
+    ],
+    "FemaleModels": [
+      "rmc_local_forces_marines_female_a"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_local_forces_marines_a",
+    "SquadLeaderModelMaleBrown": "rmc_local_forces_marines_b",
+    "SquadLeaderModelMaleBlack": "rmc_local_forces_marines_c",
+    "SquadLeaderModelFemaleWhite": "rmc_local_forces_marines_female_a",
+    "SquadLeaderModelFemaleBrown": "rmc_local_forces_marines_female_b",
+    "SquadLeaderModelFemaleBlack": "rmc_local_forces_marines_female_c",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_17_912x318",
+    "IconEquipmentDisabled": "armor_17_inactive_912x318",
+    "IconSkillBar": "armor_class_3_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_regular_soldier_bag",
+    "Title": "Small Arms Protective Plating",
+    "DisplayTitle": "Small Arms Protective Plating",
+    "ShortName": "Class III",
+    "DisplayShortName": "Class III",
+    "Description": "A class III rated Small Arms Protective Plating(SAPP). Trial testing includes ballistic tests from SMG caliber weapons over medium and long distances. These calibers will reliably be stopped as long as the armor is still intact.",
+    "DisplayDescription": "A class III rated Small Arms Protective Plating(SAPP). Trial testing includes ballistic tests from SMG caliber weapons over medium and long distances. These calibers will reliably be stopped as long as the armor is still intact.",
+    "HasIcon": true,
+    "IconAssetName": "armor_17_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Small Arms Protective Plating",
+      "Class III",
+      "A class III rated Small Arms Protective Plating(SAPP). Trial testing includes ballistic tests from SMG caliber weapons over medium and long distances. These calibers will reliably be stopped as long as the armor is still intact."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_4_isapp",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 75,
+    "DurabilityPerElement": 60,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 16
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 30,
+    "MinCampaignProgress": 0,
+    "TradeValue": 55,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_4_isapp",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "generic_heavy_t1_armor_2",
+      "generic_heavy_t1_armor",
+      "generic_heavy_t1_armor_3"
+    ],
+    "FemaleModels": [
+      "generic_heavy_t1_armor_female",
+      "generic_heavy_t1_armor_female_2",
+      "generic_heavy_t1_armor_female_3"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_local_forces_marines_a",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_18_912x318",
+    "IconEquipmentDisabled": "armor_18_inactive_912x318",
+    "IconSkillBar": "armor_class_4_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "rmc_class_4_backpack",
+    "Title": "Improved Small Arms Protective Plating",
+    "DisplayTitle": "Improved Small Arms Protective Plating",
+    "ShortName": "Class IV",
+    "DisplayShortName": "Class IV",
+    "Description": "The Improved Small Arms Protective Plating Class IV is rated for stopping assault rifle-sized calibers reliably with a maximum penetration rate of $1% over medium distance.",
+    "DisplayDescription": "The Improved Small Arms Protective Plating Class IV is rated for stopping assault rifle-sized calibers reliably with a maximum penetration rate of $1% over medium distance.",
+    "HasIcon": true,
+    "IconAssetName": "armor_18_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Improved Small Arms Protective Plating",
+      "Class IV",
+      "The Improved Small Arms Protective Plating Class IV is rated for stopping assault rifle-sized calibers reliably with a maximum penetration rate of $1% over medium distance."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_4_t1_rmc_lpps",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 65,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1157787222
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 25
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 55,
+    "MinCampaignProgress": 0,
+    "TradeValue": 130,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_4_t1_rmc_lpps",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_scout_marine_tier2"
+    ],
+    "FemaleModels": [
+      "rmc_scout_marine_tier2"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_01_912x318",
+    "IconEquipmentDisabled": "armor_01_inactive_912x318",
+    "IconSkillBar": "armor_01_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_scout_marine_tier1",
+    "ModelSecondary": "rmc_scout_marine_tier1_bag",
+    "Title": "Low Profile Protective Suit",
+    "DisplayTitle": "Low Profile Protective Suit",
+    "ShortName": "Class IV LPPS",
+    "DisplayShortName": "Class IV LPPS",
+    "Description": "The Low Profile Protective Suit (LPPS) was developed for maximum mobility and concealment. It is the favorite choice for Special Ops and Recon squads that prefer stealth to open engagements.",
+    "DisplayDescription": "The Low Profile Protective Suit (LPPS) was developed for maximum mobility and concealment. It is the favorite choice for Special Ops and Recon squads that prefer stealth to open engagements.",
+    "HasIcon": true,
+    "IconAssetName": "armor_01_144x144",
+    "Tags": [
+      "camouflage",
+      "many_accessories",
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_4_t1_rmc_mtap",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 85,
+    "DurabilityPerElement": 65,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1157787222
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 18
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 50,
+    "MinCampaignProgress": 0,
+    "TradeValue": 125,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_4_t1_rmc_mtap",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_regular_marine_tier1"
+    ],
+    "FemaleModels": [
+      "rmc_regular_marine_tier1"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_03_912x318",
+    "IconEquipmentDisabled": "armor_03_inactive_912x318",
+    "IconSkillBar": "armor_03_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_regular_marine_tier1",
+    "ModelSecondary": "rmc_regular_marine_bag_tier1",
+    "Title": "TCR Marine Tactical Armored Platesuit",
+    "DisplayTitle": "TCR Marine Tactical Armored Platesuit",
+    "ShortName": "Class IV MTAP",
+    "DisplayShortName": "Class IV MTAP",
+    "Description": "Standard issue armor employed by the fighting TCR Marines in all environments. Offers good protection against most small arms and explosives while not hindering movement. Very durable but hard to come by in the Wayback.",
+    "DisplayDescription": "Standard issue armor employed by the fighting TCR Marines in all environments. Offers good protection against most small arms and explosives while not hindering movement. Very durable but hard to come by in the Wayback.",
+    "HasIcon": true,
+    "IconAssetName": "armor_03_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_4_t2_rmc_lpps_c",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 75,
+    "DurabilityPerElement": 60,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 3,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 30
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 70,
+    "MinCampaignProgress": 0,
+    "TradeValue": 130,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_4_t2_rmc_lpps_c",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_scout_marine_tier2"
+    ],
+    "FemaleModels": [
+      "rmc_scout_marine_tier2"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_02_912x318",
+    "IconEquipmentDisabled": "armor_02_inactive_912x318",
+    "IconSkillBar": "armor_02_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_scout_marine_tier2",
+    "ModelSecondary": "rmc_scout_marine_tier1_bag",
+    "Title": "LPPS Commando",
+    "DisplayTitle": "LPPS Commando",
+    "ShortName": "Class IV LPPS-C",
+    "DisplayShortName": "Class IV LPPS-C",
+    "Description": "The LPPS has been adjusted and improved for use by special forces, creating the Commando version. It has increased protection values and has an even lower signature.",
+    "DisplayDescription": "The LPPS has been adjusted and improved for use by special forces, creating the Commando version. It has increased protection values and has an even lower signature.",
+    "HasIcon": true,
+    "IconAssetName": "armor_02_144x144",
+    "Tags": [
+      "camouflage",
+      "many_accessories",
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_4_t2_rmc_ng_mtap",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 95,
+    "DurabilityPerElement": 70,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.9,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 26
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 70,
+    "MinCampaignProgress": 0,
+    "TradeValue": 130,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_4_t2_rmc_ng_mtap",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_regular_marine_tier2"
+    ],
+    "FemaleModels": [
+      "rmc_regular_marine_tier2"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_04_912x318",
+    "IconEquipmentDisabled": "armor_04_inactive_912x318",
+    "IconSkillBar": "armor_04_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_regular_marine_tier2",
+    "ModelSecondary": "rmc_regular_marine_bag_tier2",
+    "Title": "Next Generation MTAP",
+    "DisplayTitle": "Next Generation MTAP",
+    "ShortName": "Class IV NG-MTAP",
+    "DisplayShortName": "Class IV NG-MTAP",
+    "Description": "The classical MTAP has been improved for maximum combat effectiveness. This is the next generation of Marine Tactical Armor.",
+    "DisplayDescription": "The classical MTAP has been improved for maximum combat effectiveness. This is the next generation of Marine Tactical Armor.",
+    "HasIcon": true,
+    "IconAssetName": "armor_04_144x144",
+    "Tags": [
+      "medium_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_5_esapp",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 90,
+    "DurabilityPerElement": 80,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 0.95,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": -1,
+    "VisionMult": 1.0,
+    "Detection": -1,
+    "DetectionMult": 1.0,
+    "Concealment": -1,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.85,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.6,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 2,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 20
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 40,
+    "MinCampaignProgress": 0,
+    "TradeValue": 80,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_5_esapp",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_class_5"
+    ],
+    "FemaleModels": [
+      "rmc_class_5"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_local_forces_marines_a",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_heavy_movement_sounds",
+    "IconEquipment": "armor_19_912x318",
+    "IconEquipmentDisabled": "armor_19_inactive_912x318",
+    "IconSkillBar": "armor_class_5_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "passive.encumbered"
+    ],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "rmc_class_5_backpack",
+    "Title": "Enhanced Small Arms Protective Plating",
+    "DisplayTitle": "Enhanced Small Arms Protective Plating",
+    "ShortName": "Class V",
+    "DisplayShortName": "Class V",
+    "Description": "Class V and higher-rated body armor will be reserved for specialized assault units that can afford to sacrifice speed, agility, and situational awareness in exchange for superior protection. Enhanced Small Arms Protective Plating (ESAPP) provides reliable defense against the majority of handheld caliber munitions, including those fired from assault and battle rifles.",
+    "DisplayDescription": "Class V and higher-rated body armor will be reserved for specialized assault units that can afford to sacrifice speed, agility, and situational awareness in exchange for superior protection. Enhanced Small Arms Protective Plating (ESAPP) provides reliable defense against the majority of handheld caliber munitions, including those fired from assault and battle rifles.",
+    "HasIcon": true,
+    "IconAssetName": "armor_19_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_6_t1_rmc_bash",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": true,
+    "Scale": {
+      "x": 1.15,
+      "y": 1.15
+    },
+    "AnimSize": 0,
+    "Armor": 130,
+    "DurabilityPerElement": 120,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 0.9,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": -1,
+    "VisionMult": 1.0,
+    "Detection": -1,
+    "DetectionMult": 1.0,
+    "Concealment": -4,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.5,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.2,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 3,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1579104706
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 45
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 65,
+    "MinCampaignProgress": 25,
+    "TradeValue": 250,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_6_t1_rmc_bash",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_heavy_marine_tier1"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_heavy_movement_sounds",
+    "IconEquipment": "armor_05_912x318",
+    "IconEquipmentDisabled": "armor_05_inactive_912x318",
+    "IconSkillBar": "armor_05_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "passive.encumbered"
+    ],
+    "Model": null,
+    "ModelSecondary": "rmc_heavy_marine_tier1_bag",
+    "Title": "TCR Navy Breaching Armor Suit - Heavy",
+    "DisplayTitle": "TCR Navy Breaching Armor Suit - Heavy",
+    "ShortName": "Class VI BAS-H",
+    "DisplayShortName": "Class VI BAS-H",
+    "Description": "TCR Navy Breaching Armor Suit - Heavy (BAS-H) Developed for Navy boarding commandos, this very heavy armor offers extreme protection. Its carapace plating will stop almost all kinetic projectiles, even over short distances. Movement and perception are hindered, though.",
+    "DisplayDescription": "TCR Navy Breaching Armor Suit - Heavy (BAS-H) Developed for Navy boarding commandos, this very heavy armor offers extreme protection. Its carapace plating will stop almost all kinetic projectiles, even over short distances. Movement and perception are hindered, though.",
+    "HasIcon": true,
+    "IconAssetName": "armor_05_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_6_t2_rmc_bash_mk2",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 110,
+    "DurabilityPerElement": 95,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": -2,
+    "DetectionMult": 1.0,
+    "Concealment": -2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.7,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.9,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1579104706
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 55
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 80,
+    "MinCampaignProgress": 0,
+    "TradeValue": 250,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_6_t2_rmc_bash_mk2",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_heavy_marine_tier2"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_heavy_movement_sounds",
+    "IconEquipment": "armor_06_912x318",
+    "IconEquipmentDisabled": "armor_06_inactive_912x318",
+    "IconSkillBar": "armor_06_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "passive.encumbered"
+    ],
+    "Model": "rmc_heavy_marine_tier2",
+    "ModelSecondary": "rmc_heavy_marine_tier2_bag",
+    "Title": "TCR Navy Breaching Armor Suit - Heavy MK02",
+    "DisplayTitle": "TCR Navy Breaching Armor Suit - Heavy MK02",
+    "ShortName": "Class VI BAS-H MK02",
+    "DisplayShortName": "Class VI BAS-H MK02",
+    "Description": "The BAS-H has been improved to withstand even more kinetic energy for its MK02 version. Troops in this armor are to be treated more like tanks than infantry, but maintaining and acquiring these armor pieces is very costly.",
+    "DisplayDescription": "The BAS-H has been improved to withstand even more kinetic energy for its MK02 version. Troops in this armor are to be treated more like tanks than infantry, but maintaining and acquiring these armor pieces is very costly.",
+    "HasIcon": true,
+    "IconAssetName": "armor_06_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_class_6_xsapp",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 110,
+    "DurabilityPerElement": 100,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 0.9,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": -2,
+    "VisionMult": 1.0,
+    "Detection": -2,
+    "DetectionMult": 1.0,
+    "Concealment": -2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 0.75,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 0.2,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 4,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 25
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 50,
+    "MinCampaignProgress": 0,
+    "TradeValue": 120,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_class_6_xsapp",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_class_6"
+    ],
+    "FemaleModels": [
+      "rmc_class_6"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_local_forces_marines_a",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_heavy_movement_sounds",
+    "IconEquipment": "armor_20_912x318",
+    "IconEquipmentDisabled": "armor_20_inactive_912x318",
+    "IconSkillBar": "armor_class_6_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "passive.encumbered"
+    ],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "rmc_class_6_backpack",
+    "Title": "Extreme Small Arms Protective Plating",
+    "DisplayTitle": "Extreme Small Arms Protective Plating",
+    "ShortName": "Class VI",
+    "DisplayShortName": "Class VI",
+    "Description": "Extreme Small Arms Protective Plating (XSAPP) is designated as Class VI armor. It significantly restricts mobility, maneuverability, and field of vision. However, it provides protection approaching that of mechanized walker armor, capable of deflecting large-caliber rounds and withstanding most low-powered energy weapons.",
+    "DisplayDescription": "Extreme Small Arms Protective Plating (XSAPP) is designated as Class VI armor. It significantly restricts mobility, maneuverability, and field of vision. However, it provides protection approaching that of mechanized walker armor, capable of deflecting large-caliber rounds and withstanding most low-powered energy weapons.",
+    "HasIcon": true,
+    "IconAssetName": "armor_20_144x144",
+    "Tags": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_fatigues",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 10,
+    "DurabilityPerElement": 25,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1157787222
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 5,
+      "itemId": 306440608
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 0
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 0,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_fatigues",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "rmc_default_male_soldier",
+      "rmc_default_male_soldier_1",
+      "rmc_default_male_soldier_2"
+    ],
+    "FemaleModels": [
+      "rmc_default_female_soldier",
+      "rmc_default_female_soldier_1",
+      "rmc_default_female_soldier_2"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_default_male_soldier_1",
+    "SquadLeaderModelMaleBrown": "rmc_default_male_soldier",
+    "SquadLeaderModelMaleBlack": "rmc_default_male_soldier_2",
+    "SquadLeaderModelFemaleWhite": "rmc_default_female_soldier_1",
+    "SquadLeaderModelFemaleBrown": "rmc_default_female_soldier",
+    "SquadLeaderModelFemaleBlack": "rmc_default_female_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_00_912x318",
+    "IconEquipmentDisabled": "armor_00_inactive_912x318",
+    "IconSkillBar": "armor_class_1_00_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_default_male_soldier_1",
+    "ModelSecondary": null,
+    "Title": "RMC Fatigues",
+    "DisplayTitle": "RMC Fatigues",
+    "ShortName": "Fatigues",
+    "DisplayShortName": "Fatigues",
+    "Description": "The standard RMC fatigues usually worn by crew on board. They offer no protection and have only limited space to store accessories.",
+    "DisplayDescription": "The standard RMC fatigues usually worn by crew on board. They offer no protection and have only limited space to store accessories.",
+    "HasIcon": true,
+    "IconAssetName": "armor_00_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": [
+      "RMC Fatigues",
+      "Fatigues",
+      "The standard RMC fatigues usually worn by crew on board. They offer no protection and have only limited space to store accessories."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_jaeger_fatigues",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 15,
+    "DurabilityPerElement": 30,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 2,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 3
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_jaeger_fatigues",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_jaeger_soldier",
+      "el.local_forces_jaeger_soldier_black",
+      "el.local_forces_jaeger_soldier_white"
+    ],
+    "FemaleModels": [
+      "el.local_forces_jaeger_soldier",
+      "el.local_forces_jaeger_soldier_black",
+      "el.local_forces_jaeger_soldier_white"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "jaeger_suit_912x318",
+    "IconEquipmentDisabled": "jaeger_suit_inactive_912x318",
+    "IconSkillBar": "jaeger_suit_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Jaeger Fatigues",
+    "DisplayTitle": "Jaeger Fatigues",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "A set of modified army fatigues with additional camouflage and accessory pouches.",
+    "DisplayDescription": "A set of modified army fatigues with additional camouflage and accessory pouches.",
+    "HasIcon": true,
+    "IconAssetName": "jaeger_suit_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_load_bearing_rig",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 10,
+    "DurabilityPerElement": 25,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.1,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 5,
+      "itemId": 1157787222
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 5,
+      "itemId": 306440608
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 2
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_load_bearing_rig",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "rmc_default_male_soldier",
+      "rmc_default_male_soldier_1",
+      "rmc_default_male_soldier_2"
+    ],
+    "FemaleModels": [
+      "rmc_default_female_soldier",
+      "rmc_default_female_soldier_1",
+      "rmc_default_female_soldier_2"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_default_male_soldier_1",
+    "SquadLeaderModelMaleBrown": "rmc_default_male_soldier",
+    "SquadLeaderModelMaleBlack": "rmc_default_male_soldier_2",
+    "SquadLeaderModelFemaleWhite": "rmc_default_female_soldier_1",
+    "SquadLeaderModelFemaleBrown": "rmc_default_female_soldier",
+    "SquadLeaderModelFemaleBlack": "rmc_default_female_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_21_912x318",
+    "IconEquipmentDisabled": "armor_21_inactive_912x318",
+    "IconSkillBar": "armor_class_1_01_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "rmc_default_male_soldier_1",
+    "ModelSecondary": null,
+    "Title": "Load Bearing Rig",
+    "DisplayTitle": "Load Bearing Rig",
+    "ShortName": "LBR",
+    "DisplayShortName": "LBR",
+    "Description": "A load bearing rig worn over the standard issue fatigues. Allows one to carry more accessories into battle but adds no protection.",
+    "DisplayDescription": "A load bearing rig worn over the standard issue fatigues. Allows one to carry more accessories into battle but adds no protection.",
+    "HasIcon": true,
+    "IconAssetName": "armor_21_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Load Bearing Rig",
+      "LBR",
+      "A load bearing rig worn over the standard issue fatigues. Allows one to carry more accessories into battle but adds no protection."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_outcast_rags_armor",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 10,
+    "DurabilityPerElement": 25,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 1,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 2
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_outcast_rags_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "el.pirate_outcast_01a_01a_rag",
+      "el.pirate_outcast_01a_01b_rag",
+      "el.pirate_outcast_01a_01c_rag",
+      "el.pirate_outcast_01a_02a_rag",
+      "el.pirate_outcast_01a_02d_rag",
+      "el.pirate_outcast_01b_01a_rag",
+      "el.pirate_outcast_01b_01c_rag",
+      "el.pirate_outcast_01b_02d_rag"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "outcast_rags_912x318",
+    "IconEquipmentDisabled": "outcast_rags_inactive_912x318",
+    "IconSkillBar": "outcast_rags_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Outcast Rags",
+    "DisplayTitle": "Outcast Rags",
+    "ShortName": "Rags",
+    "DisplayShortName": "Rags",
+    "Description": "Not more than a sturdy cloth garment, these outfits are often in dark color patterns, granting at least a bit of concealment.",
+    "DisplayDescription": "Not more than a sturdy cloth garment, these outfits are often in dark color patterns, granting at least a bit of concealment.",
+    "HasIcon": true,
+    "IconAssetName": "outcast_rags_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Outcast Rags",
+      "Rags",
+      "Not more than a sturdy cloth garment, these outfits are often in dark color patterns, granting at least a bit of concealment."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_pirate_scavenger_armor",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 30,
+    "DurabilityPerElement": 30,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 5
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_pirate_scavenger_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "MaleModels": [
+      "pirates_unit_sniper_v2",
+      "pirates_unit_emp_v2",
+      "pirates_unit_emp",
+      "pirates_unit_scavenger",
+      "pirates_unit_scavenger_v2",
+      "pirates_unit_scavenger"
+    ],
+    "FemaleModels": [
+      "pirates_unit_emp",
+      "pirates_unit_emp_v2",
+      "pirates_unit_scavenger",
+      "pirates_unit_scavenger_v2",
+      "pirates_unit_sniper_v2",
+      "pirates_unit_scavenger",
+      "pirates_unit_scavenger_v2"
+    ],
+    "SquadLeaderModelMaleWhite": null,
+    "SquadLeaderModelMaleBrown": null,
+    "SquadLeaderModelMaleBlack": null,
+    "SquadLeaderModelFemaleWhite": null,
+    "SquadLeaderModelFemaleBrown": null,
+    "SquadLeaderModelFemaleBlack": null,
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_09_912x318",
+    "IconEquipmentDisabled": "armor_09_inactive_912x318",
+    "IconSkillBar": "armor_09_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "pirates_unit_sniper",
+    "ModelSecondary": null,
+    "Title": "Scavenger Suit",
+    "DisplayTitle": "Scavenger Suit",
+    "ShortName": "Scav Suit",
+    "DisplayShortName": "Scav Suit",
+    "Description": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "DisplayDescription": "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible.",
+    "HasIcon": true,
+    "IconAssetName": "armor_09_144x144",
+    "Tags": [
+      "light_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Scavenger Suit",
+      "Scav Suit",
+      "A somewhat armored suit worn by Pirate scavengers while looting and plundering. A surprising amount of bags and belts are fitted to this suit to hold as many items as possible."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "armor.player_rogue_army_standard_SIPV",
+    "HasSpecialFemaleModels": false,
+    "SquadLeaderMode": 1,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 40,
+    "DurabilityPerElement": 40,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 6
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 25,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor.player_rogue_army_standard_SIPV",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "el.local_forces_basic_soldier",
+      "el.local_forces_basic_soldier_black",
+      "el.local_forces_basic_soldier_white"
+    ],
+    "FemaleModels": [],
+    "SquadLeaderModelMaleWhite": "el.local_forces_basic_soldier_white",
+    "SquadLeaderModelMaleBrown": "el.local_forces_basic_soldier",
+    "SquadLeaderModelMaleBlack": "el.local_forces_basic_soldier_black",
+    "SquadLeaderModelFemaleWhite": "el.local_forces_basic_soldier_white",
+    "SquadLeaderModelFemaleBrown": "el.local_forces_basic_soldier",
+    "SquadLeaderModelFemaleBlack": "el.local_forces_basic_soldier_black",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      2,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_class_2+_912x318",
+    "IconEquipmentDisabled": "armor_class_2+_inactive_912x318",
+    "IconSkillBar": "armor_class_2+_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_regular_soldier_bag",
+    "Title": "SIPV Standard Protective Vest",
+    "DisplayTitle": "SIPV Standard Protective Vest",
+    "ShortName": "Class II+",
+    "DisplayShortName": "Class II+",
+    "Description": "The standard issue protective vest is used by most local defense forces and is mostly designed to stop shrapnel and debris. It still offers limited protection against low penetration bullets.",
+    "DisplayDescription": "The standard issue protective vest is used by most local defense forces and is mostly designed to stop shrapnel and debris. It still offers limited protection against low penetration bullets.",
+    "HasIcon": true,
+    "IconAssetName": "armor_class_2+_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "armor.player_template",
+    "HasSpecialFemaleModels": true,
+    "SquadLeaderMode": 0,
+    "OverrideScale": false,
+    "Scale": {
+      "x": 1.0,
+      "y": 1.0
+    },
+    "AnimSize": 0,
+    "Armor": 40,
+    "DurabilityPerElement": 35,
+    "DamageResistance": 0.0,
+    "HitpointsPerElement": 0,
+    "HitpointsPerElementMult": 1.0,
+    "Accuracy": 0,
+    "AccuracyMult": 1.0,
+    "DefenseMult": 1.0,
+    "Discipline": 0.0,
+    "DisciplineMult": 1.0,
+    "Vision": 0,
+    "VisionMult": 1.0,
+    "Detection": 0,
+    "DetectionMult": 1.0,
+    "Concealment": 0,
+    "ConcealmentMult": 1.0,
+    "SuppressionImpactMult": 1.0,
+    "GetDismemberedChanceBonus": 0,
+    "GetDismemberedChanceMult": 1.0,
+    "ActionPoints": 0,
+    "ActionPointsMult": 1.0,
+    "AdditionalMovementCost": 0,
+    "SoundOnMovementStep": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnMovementSymbolic": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnArmorHit": {
+      "bankId": -389963078,
+      "itemId": 1684633558
+    },
+    "SoundOnHitpointsHit": {
+      "bankId": -389963078,
+      "itemId": 250208183
+    },
+    "SoundOnHitpointsHitFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnDeath": {
+      "bankId": 5,
+      "itemId": 432567567
+    },
+    "SoundOnDeathFemale": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SlotType": 2,
+    "ItemType": 2,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 9
+    },
+    "VisualAlterationSlot": 0,
+    "VisualAlterationSlotSecondary": 4,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "armor.player_template",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "MaleModels": [
+      "rmc_local_forces_marines_a"
+    ],
+    "FemaleModels": [
+      "rmc_local_forces_marines_female_a"
+    ],
+    "SquadLeaderModelMaleWhite": "rmc_local_forces_marines_a",
+    "SquadLeaderModelMaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelMaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleWhite": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBrown": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFemaleBlack": "local_forces_regular_soldier_2",
+    "SquadLeaderModelFixed": null,
+    "ItemSlots": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "SoundOnMovementStepOverrides2": "human_steps_movement_sounds",
+    "IconEquipment": "armor_07_912x318",
+    "IconEquipmentDisabled": "armor_07_inactive_912x318",
+    "IconSkillBar": "armor_07_261x117",
+    "IconSkillBarDisabled": null,
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [],
+    "Model": "local_forces_regular_soldier",
+    "ModelSecondary": "local_forces_regular_soldier_bag",
+    "Title": "Template",
+    "DisplayTitle": "Template",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "",
+    "DisplayDescription": "",
+    "HasIcon": true,
+    "IconAssetName": "armor_07_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  }
+]

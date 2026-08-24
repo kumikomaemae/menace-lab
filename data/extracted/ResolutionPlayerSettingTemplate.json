@@ -1,0 +1,14 @@
+[
+  {
+    "name": "display_resolution",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "display_resolution",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Resolution",
+    "m_LocalizedStrings": [
+      "Resolution"
+    ]
+  }
+]

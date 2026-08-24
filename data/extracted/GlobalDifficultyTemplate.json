@@ -1,0 +1,928 @@
+[
+  {
+    "name": "global_difficulty.challenging",
+    "PlayerBaseSupplies": 690,
+    "PlayerSupplyMult": 1.0,
+    "EnemyArmyPoints": 690,
+    "EnemyArmyPointsMult": 1.0,
+    "EnemyArmyPointsSoftCap": {
+      "x": 9000,
+      "y": 10000
+    },
+    "InitialAuthority": 60,
+    "InitialSquaddies": 32,
+    "InitialMaxSquaddies": 70,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "global_difficulty.challenging",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Challenging",
+    "InitialAdditionalUnlockedItems": [
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "vehicle.chassis_carrier",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Generic Carrier Chassis",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "chassis_carrier_144x144",
+        "Tags": [],
+        "Rarity": 20,
+        "MinCampaignProgress": 0,
+        "TradeValue": 70,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "Generic Carrier Chassis"
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "vehicle.chassis_carrier",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "vehicle.chassis_carrier"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "CMG50 MMG",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Light Vehicle Weapon",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. ",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "light_medium_mg_144x144",
+        "Tags": [
+          "vehicle_weapon"
+        ],
+        "Rarity": 15,
+        "MinCampaignProgress": 0,
+        "TradeValue": 40,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "CMG50 MMG",
+          "Light Vehicle Weapon",
+          "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. "
+        ],
+        "m_GameDesignComment": "Tier 1 MMG mod",
+        "m_LocaState": 2,
+        "m_ID": "mod_weapon.light.medium_mg",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "mod_weapon.light.medium_mg"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Challenging"
+    ]
+  },
+  {
+    "name": "global_difficulty.expert",
+    "PlayerBaseSupplies": 690,
+    "PlayerSupplyMult": 1.0,
+    "EnemyArmyPoints": 690,
+    "EnemyArmyPointsMult": 1.3,
+    "EnemyArmyPointsSoftCap": {
+      "x": 9000,
+      "y": 10000
+    },
+    "InitialAuthority": 50,
+    "InitialSquaddies": 28,
+    "InitialMaxSquaddies": 60,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "global_difficulty.expert",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Expert",
+    "InitialAdditionalUnlockedItems": [
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "vehicle.chassis_carrier",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Generic Carrier Chassis",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "chassis_carrier_144x144",
+        "Tags": [],
+        "Rarity": 20,
+        "MinCampaignProgress": 0,
+        "TradeValue": 70,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "Generic Carrier Chassis"
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "vehicle.chassis_carrier",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "vehicle.chassis_carrier"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "CMG50 MMG",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Light Vehicle Weapon",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. ",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "light_medium_mg_144x144",
+        "Tags": [
+          "vehicle_weapon"
+        ],
+        "Rarity": 15,
+        "MinCampaignProgress": 0,
+        "TradeValue": 40,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "CMG50 MMG",
+          "Light Vehicle Weapon",
+          "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. "
+        ],
+        "m_GameDesignComment": "Tier 1 MMG mod",
+        "m_LocaState": 2,
+        "m_ID": "mod_weapon.light.medium_mg",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "mod_weapon.light.medium_mg"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Expert"
+    ]
+  },
+  {
+    "name": "global_difficulty.normal",
+    "PlayerBaseSupplies": 690,
+    "PlayerSupplyMult": 1.3,
+    "EnemyArmyPoints": 690,
+    "EnemyArmyPointsMult": 0.8,
+    "EnemyArmyPointsSoftCap": {
+      "x": 9000,
+      "y": 10000
+    },
+    "InitialAuthority": 70,
+    "InitialSquaddies": 50,
+    "InitialMaxSquaddies": 90,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "global_difficulty.normal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Normal",
+    "InitialAdditionalUnlockedItems": [
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "vehicle.chassis_carrier",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Generic Carrier Chassis",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "chassis_carrier_144x144",
+        "Tags": [],
+        "Rarity": 20,
+        "MinCampaignProgress": 0,
+        "TradeValue": 70,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "Generic Carrier Chassis"
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "vehicle.chassis_carrier",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "vehicle.chassis_carrier"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "CMG50 MMG",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Light Vehicle Weapon",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "mod_weapon.light.medium_mg",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. ",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "light_medium_mg_144x144",
+        "Tags": [
+          "vehicle_weapon"
+        ],
+        "Rarity": 15,
+        "MinCampaignProgress": 0,
+        "TradeValue": 40,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "CMG50 MMG",
+          "Light Vehicle Weapon",
+          "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. "
+        ],
+        "m_GameDesignComment": "Tier 1 MMG mod",
+        "m_LocaState": 2,
+        "m_ID": "mod_weapon.light.medium_mg",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "mod_weapon.light.medium_mg"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "Magazine Pouches",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Magazines",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "accessory.magazine_pouches",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The magazine pouches provide an additional $1% uses for all squad weapons.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [
+            "50"
+          ],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_31_186x186",
+        "Tags": [],
+        "Rarity": 10,
+        "MinCampaignProgress": 0,
+        "TradeValue": 10,
+        "BlackMarketMaxQuantity": 0,
+        "m_LocalizedStrings": [
+          "Magazine Pouches",
+          "Magazines",
+          "The magazine pouches provide an additional $1% uses for all squad weapons."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.magazine_pouches",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "accessory.magazine_pouches"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "specialweapon.medium_machinegun_tier1_cmg50",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "CMG50",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "specialweapon.medium_machinegun_tier1_cmg50",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Medium MG",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "specialweapon.medium_machinegun_tier1_cmg50",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. Has to be deployed to be used due to its heavy weight.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "weapon_06_tier1_144x144",
+        "Tags": [],
+        "Rarity": 15,
+        "MinCampaignProgress": 0,
+        "TradeValue": 30,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "CMG50",
+          "Medium MG",
+          "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. Has to be deployed to be used due to its heavy weight."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "specialweapon.medium_machinegun_tier1_cmg50",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "specialweapon.medium_machinegun_tier1_cmg50"
+      },
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "specialweapon.rocket_launcher_tier1_pal",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "L100 - PAL",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "specialweapon.rocket_launcher_tier1_pal",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "Rocket Launcher",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "specialweapon.rocket_launcher_tier1_pal",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "The 100mm diameter portable anti-tank launcher (PAL) produced by the explosives company Powderworks is a cheap and hard-hitting anti-vehicle solution. It is rather heavy and cumbersome but will take out most light and even medium vehicles with a single hit. In a pinch it can also be employed against fortified positions.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "weapon_09_tier1_144x144",
+        "Tags": [],
+        "Rarity": 20,
+        "MinCampaignProgress": 0,
+        "TradeValue": 50,
+        "BlackMarketMaxQuantity": 1,
+        "m_LocalizedStrings": [
+          "L100 - PAL",
+          "Rocket Launcher",
+          "The 100mm diameter portable anti-tank launcher (PAL) produced by the explosives company Powderworks is a cheap and hard-hitting anti-vehicle solution. It is rather heavy and cumbersome but will take out most light and even medium vehicles with a single hit. In a pinch it can also be employed against fortified positions."
+        ],
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "specialweapon.rocket_launcher_tier1_pal",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 1,
+        "name": "specialweapon.rocket_launcher_tier1_pal"
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Normal"
+    ]
+  }
+]

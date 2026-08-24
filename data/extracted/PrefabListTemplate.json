@@ -1,0 +1,306 @@
+[
+  {
+    "name": "decorations.bricks",
+    "Prefabs": [
+      "pirates_building_garbage_pieces_01_concrete_brick_1",
+      "pirates_building_garbage_pieces_01_concrete_brick_2",
+      "pirates_building_garbage_pieces_01_concrete_brick_3"
+    ]
+  },
+  {
+    "name": "decorations.civilian",
+    "Prefabs": [
+      "pirates_trash_assets_set_004",
+      "pirates_trash_assets_set_005"
+    ]
+  },
+  {
+    "name": "decorations.garbage",
+    "Prefabs": [
+      "pirates_trash_assets_set_001",
+      "pirates_trash_assets_set_002",
+      "pirates_trash_assets_set_003",
+      "pirates_trash_assets_set_004",
+      "pirates_trash_assets_set_005",
+      "pirates_trash_assets_set_006",
+      "pirates_trash_assets_set_007"
+    ]
+  },
+  {
+    "name": "decorations.garbage_small",
+    "Prefabs": [
+      "pirates_trash_assets_set_004",
+      "pirates_trash_assets_set_005"
+    ]
+  },
+  {
+    "name": "decorations.grass_01",
+    "Prefabs": [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "name": "decorations.junk",
+    "Prefabs": [
+      "pirates_building_small_assets_001",
+      "pirates_building_small_assets_002",
+      "pirates_building_small_assets_003",
+      "pirates_building_small_assets_004",
+      "pirates_building_small_assets_005"
+    ]
+  },
+  {
+    "name": "decorations.junk_small",
+    "Prefabs": [
+      "pirates_building_small_assets_003",
+      "pirates_building_small_assets_004",
+      "pirates_building_small_assets_005"
+    ]
+  },
+  {
+    "name": "decorations.rocks_dark",
+    "Prefabs": [
+      "rock_small_rocks_a_dark_optimized",
+      "rock_small_rocks_b_dark_optimized",
+      "rock_small_rocks_c_dark_optimized",
+      "rock_small_rocks_d_dark_optimized",
+      "rock_small_rocks_e_dark_optimized"
+    ]
+  },
+  {
+    "name": "decorations.rocks_grey",
+    "Prefabs": [
+      "SM_Env_Rock_Small_01",
+      "SM_Env_Rock_Small_02",
+      "SM_Env_Rock_Small_03",
+      "SM_Env_Rock_Small_04",
+      "SM_Env_Rock_Small_05",
+      "SM_Env_Rock_Small_06",
+      "SM_Env_Rock_Small_07",
+      "SM_Env_Rock_Small_08",
+      "SM_Env_Rock_Small_09",
+      "SM_Env_Rock_Small_10",
+      "SM_Env_Rock_Small_11",
+      "SM_Env_Rock_Small_12",
+      "SM_Env_Rock_Small_13",
+      "SM_Env_Rock_Small_14",
+      "SM_Env_Rock_Small_15",
+      "SM_Env_Rock_Small_16",
+      "SM_Env_Rock_Small_17",
+      "SM_Env_Rock_Small_18",
+      "SM_Env_Rock_Small_19",
+      "SM_Env_Rock_Small_20",
+      "SM_Env_Rock_Small_21",
+      "SM_Env_Rock_Small_22",
+      "SM_Env_Rock_Small_23",
+      "SM_Env_Rock_Small_24",
+      "SM_Env_Rock_Small_25"
+    ]
+  },
+  {
+    "name": "decorations.rocks_light",
+    "Prefabs": [
+      "rock_small_rocks_a_optimized",
+      "rock_small_rocks_b_optimized",
+      "rock_small_rocks_c_optimized",
+      "rock_small_rocks_d_optimized",
+      "rock_small_rocks_e",
+      "rock_small_rocks_d_optimized"
+    ]
+  },
+  {
+    "name": "decorations.rocks_small_dark",
+    "Prefabs": [
+      "rock_small_rocks_f_dark_optimized",
+      "rock_small_rocks_g_dark_optimized",
+      "rock_small_rocks_h_dark_optimized"
+    ]
+  },
+  {
+    "name": "decorations.rocks_small_grey",
+    "Prefabs": [
+      "SM_Env_Rock_Seeding_01",
+      "SM_Env_Rock_Seeding_01",
+      "SM_Env_Rock_Seeding_02",
+      "SM_Env_Rock_Seeding_02",
+      "SM_Env_Rock_Seeding_03",
+      "SM_Env_Rock_Seeding_03",
+      "SM_Env_Rock_Seeding_04",
+      "SM_Env_Rock_Seeding_05",
+      "SM_Env_Rock_Seeding_05",
+      "SM_Env_Rock_Seeding_06",
+      "SM_Env_Rock_Seeding_07",
+      "SM_Env_Rock_Seeding_08",
+      "SM_Env_Rock_Seeding_09",
+      "SM_Env_Rock_Seeding_10",
+      "SM_Env_Rock_Seeding_11",
+      "SM_Env_Rock_Seeding_12",
+      "SM_Env_Rock_Seeding_13",
+      "SM_Env_Rock_Seeding_14",
+      "SM_Env_Rock_Seeding_14",
+      "SM_Env_Rock_Seeding_15",
+      "SM_Env_Rock_Seeding_16",
+      "SM_Env_Rock_Seeding_17",
+      "SM_Env_Rock_Seeding_17",
+      "SM_Env_Rock_Seeding_18",
+      "SM_Env_Rock_Seeding_19",
+      "SM_Env_Rock_Seeding_20",
+      "SM_Env_Rock_Seeding_21",
+      "SM_Env_Rock_Seeding_22",
+      "SM_Env_Rock_Seeding_23",
+      "SM_Env_Rock_Seeding_24",
+      "SM_Env_Rock_Seeding_25",
+      "SM_Env_Rock_Seeding_26",
+      "SM_Env_Rock_Seeding_27",
+      "SM_Env_Rock_Seeding_28",
+      "SM_Env_Rock_Seeding_29",
+      "SM_Env_Rock_Seeding_30",
+      "SM_Env_Rock_Seeding_31",
+      "SM_Env_Rock_Seeding_32",
+      "SM_Env_Rock_Seeding_33",
+      "SM_Env_Rock_Seeding_34",
+      "SM_Env_Rock_Seeding_35",
+      "SM_Env_Rock_Seeding_36",
+      "SM_Env_Rock_Seeding_37",
+      "SM_Env_Rock_Seeding_38",
+      "SM_Env_Rock_Seeding_39",
+      "SM_Env_Rock_Seeding_40",
+      "SM_Env_Rock_Seeding_41",
+      "SM_Env_Rock_Seeding_42"
+    ]
+  },
+  {
+    "name": "decorations.rocks_small_light",
+    "Prefabs": [
+      "rock_small_rocks_f_optimized",
+      "rock_small_rocks_g_optimized",
+      "rock_small_rocks_h_optimized"
+    ]
+  },
+  {
+    "name": "decorations.storage",
+    "Prefabs": [
+      "civilian_crates_and_containers_round_container",
+      "pirates_building_garbage_pieces_01_plastic_tube",
+      "pirates_building_garbage_pieces_01_palette"
+    ]
+  },
+  {
+    "name": "decorations.wreckage",
+    "Prefabs": [
+      "civilian_crates_and_containers_round_container",
+      "pirates_building_garbage_pieces_01_cable_tube",
+      "pirates_building_garbage_pieces_01_plastic_tube",
+      "wrecked_small_wreck_002",
+      "wrecked_small_wreck_003",
+      "wrecked_small_wreck_004",
+      "wrecked_small_wreck_005",
+      "wrecked_small_wreck_006",
+      "wrecked_small_wreck_007",
+      "wrecked_small_wreck_008",
+      "wrecked_small_wreck_009",
+      "wrecked_small_wreck_010",
+      "wrecked_small_wreck_011"
+    ]
+  },
+  {
+    "name": "decorations.wreckage_small",
+    "Prefabs": [
+      "wrecked_small_wreck_005",
+      "wrecked_small_wreck_007",
+      "wrecked_small_wreck_008",
+      "wrecked_small_wreck_009",
+      "wrecked_small_wreck_003",
+      "wrecked_small_wreck_016"
+    ]
+  },
+  {
+    "name": "decorations.generic_building_parts",
+    "Prefabs": [
+      "ruins_civilian_mini_assets_a",
+      "ruins_civilian_mini_assets_c",
+      "ruins_civilian_mini_assets_e",
+      "ruins_civilian_mini_assets_f",
+      "ruins_civilian_mini_assets_g",
+      "ruins_civilian_mini_assets_j"
+    ]
+  },
+  {
+    "name": "decorations.generic_building_parts_mock",
+    "Prefabs": [
+      "desert_ruins_building_set_small_assets_b_1",
+      "desert_ruins_building_set_small_assets_b_2",
+      "desert_ruins_building_set_small_assets_c_1",
+      "desert_ruins_building_set_small_assets_c_2"
+    ]
+  },
+  {
+    "name": "construct_pieces",
+    "Prefabs": [
+      "construct_junk_a",
+      "construct_junk_b",
+      "construct_junk_c",
+      "construct_junk_cable_a",
+      "construct_junk_d",
+      "construct_junk_device_a",
+      "construct_junk_device_b",
+      "construct_junk_e",
+      "construct_junk_f",
+      "construct_junk_h",
+      "construct_junk_organic_a",
+      "construct_junk_organic_b"
+    ]
+  },
+  {
+    "name": "meat_pieces",
+    "Prefabs": [
+      "meat_pieces_001",
+      "meat_pieces_002",
+      "meat_pieces_003",
+      "meat_pieces_004",
+      "meat_pieces_005",
+      "meat_pieces_006",
+      "meat_pieces_007",
+      "meat_pieces_008",
+      "meat_pieces_009",
+      "meat_pieces_010",
+      "meat_pieces_011",
+      "meat_pieces_012",
+      "meat_pieces_013"
+    ]
+  },
+  {
+    "name": "pile_bones",
+    "Prefabs": [
+      "Pile_Bones_Ashes_1_optimized",
+      "Pile_Bones_Ashes_2_optimized",
+      "Pile_Bones_Ashes_3_optimized",
+      "Pile_Bones_Ashes_4_optimized"
+    ]
+  },
+  {
+    "name": "pile_bones_plasma",
+    "Prefabs": [
+      "Pile_Bones_Ashes_1_plasma_optimized",
+      "Pile_Bones_Ashes_2_plasma_optimized",
+      "Pile_Bones_Ashes_3_plasma_optimized",
+      "Pile_Bones_Ashes_4_plasma_optimized"
+    ]
+  },
+  {
+    "name": "small_alien_pieces",
+    "Prefabs": [
+      "small_alien_piece"
+    ]
+  },
+  {
+    "name": "small_meat_pieces",
+    "Prefabs": [
+      "small_meat_piece_01"
+    ]
+  }
+]

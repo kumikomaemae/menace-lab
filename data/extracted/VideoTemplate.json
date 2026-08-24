@@ -1,0 +1,3738 @@
+[
+  {
+    "name": "video.fmzama_rogue_army_arrival",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "video.fmzama_rogue_army_arrival",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_VideoClip": "vid_fmzama_rogue_army_arrival",
+    "m_VideoClipVP8": "vid_fmzama_rogue_army_arrival_vp8",
+    "m_Subtitles": [
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "0",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(FM Zama) Ahhh... ehem.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 33.4,
+          "y": 36.16
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 0
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "1",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Marine.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 36.16,
+          "y": 37.5
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 1
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "2",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Secretary.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 37.5,
+          "y": 38.93
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 2
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "3",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Hayflick) Field Marshal Zama.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 38.93,
+          "y": 40.63
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 3
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "4",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(FM Zama) I have a delicate matter that needs attending to.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 41.28,
+          "y": 46.56
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 4
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "5",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Some of my men, and a few of their ride-or-die wenches, have decided that my leadership is…",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 46.56,
+          "y": 54.4
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 5
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "6",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Shilly-shallying? Is that the term?",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 54.4,
+          "y": 58.26
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 6
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "7",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Well, by no means would I ever consider myself the reticent sort",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 58.26,
+          "y": 63.93
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 7
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "8",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "but it would not be the Wayback without some sudden deviation into debauchery!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 63.93,
+          "y": 69.53
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 8
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "9",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "A, ehem... a ROGUE element has broken off from the Planetary Jingwei.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 70.466,
+          "y": 77.33
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 9
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "10",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "I would handle this matter myself, but I am sure you can imagine how an outright civil war between us Guardsmen might look…",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 78.233,
+          "y": 88.0
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 10
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "11",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...rather unbecoming in front of the rest of the Wayback.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 88.01,
+          "y": 91.86
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 11
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "12",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Please, whenever these \"rogues\" slither across your transom, destroy them posthaste.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 91.86,
+          "y": 100.933
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 12
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "13",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "As compensation, you can take any of the equipment found or recovered.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 101.9,
+          "y": 108.05
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 13
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "14",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "And seeing as how our equipment is so vastly superior to yours...",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 108.8,
+          "y": 114.8
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 14
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "15",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...consider this an opportunity to seriously upgrade that pauper's closet you call a wardrobe, Marine.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 114.8,
+          "y": 124.765
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 15
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "16",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "End of line.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 124.766,
+          "y": 125.85
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 16
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "17",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Hayflick) Major, given how corrupt and decayed the Jingwei is",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 128.266,
+          "y": 131.76
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 17
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "18",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "it should be little surprise that some Guardsmen smell their outfit's downfall",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 131.76,
+          "y": 136.3
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 18
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "19",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "and are taking matters into their own hands.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 136.3,
+          "y": 138.35
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 19
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "20",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "While I do not endorse the strategy of directly helping the Field Marshal...",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 139.166,
+          "y": 143.75
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 20
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "21",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...SAGE analysis shows that the mere act of killing Guardsmen would be 'generally popular' with all of the Wayback factions.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 143.76,
+          "y": 150.565
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 21
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.fmzama_rogue_army_arrival",
+          "m_Index": "22",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Winning hearts and minds by doing what we do best is an outstanding, pro-TCR propaganda opportunity, Major.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 150.566,
+          "y": 157.166
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 22
+      }
+    ],
+    "m_LocalizedStrings": [
+      "(FM Zama) Ahhh... ehem.",
+      "Marine.",
+      "Secretary.",
+      "(Hayflick) Field Marshal Zama.",
+      "(FM Zama) I have a delicate matter that needs attending to.",
+      "Some of my men, and a few of their ride-or-die wenches, have decided that my leadership is…",
+      "Shilly-shallying? Is that the term?",
+      "Well, by no means would I ever consider myself the reticent sort",
+      "but it would not be the Wayback without some sudden deviation into debauchery!",
+      "A, ehem... a ROGUE element has broken off from the Planetary Jingwei.",
+      "I would handle this matter myself, but I am sure you can imagine how an outright civil war between us Guardsmen might look…",
+      "...rather unbecoming in front of the rest of the Wayback.",
+      "Please, whenever these \"rogues\" slither across your transom, destroy them posthaste.",
+      "As compensation, you can take any of the equipment found or recovered.",
+      "And seeing as how our equipment is so vastly superior to yours...",
+      "...consider this an opportunity to seriously upgrade that pauper's closet you call a wardrobe, Marine.",
+      "End of line.",
+      "(Hayflick) Major, given how corrupt and decayed the Jingwei is",
+      "it should be little surprise that some Guardsmen smell their outfit's downfall",
+      "and are taking matters into their own hands.",
+      "While I do not endorse the strategy of directly helping the Field Marshal...",
+      "...SAGE analysis shows that the mere act of killing Guardsmen would be 'generally popular' with all of the Wayback factions.",
+      "Winning hearts and minds by doing what we do best is an outstanding, pro-TCR propaganda opportunity, Major."
+    ]
+  },
+  {
+    "name": "video.intro_scene_2_impetus",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "video.intro_scene_2_impetus",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_VideoClip": "vid_intro_scene_2_impetus",
+    "m_VideoClipVP8": "vid_intro_scene_2_impetus_vp8",
+    "m_Subtitles": [
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "0",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Hayflick speaking) If he is all we have left, then he is all we have left. Bring him in.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 0.07,
+          "y": 3.47
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 0
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "1",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Major, I am First Lieutenant Hayflick, lead Intelligence Officer for the Wayback Mission.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 4.37,
+          "y": 9.52
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 1
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "2",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "To be blunt: the Impetus suffered a dis-straightening accident coming out of the gate.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 9.52,
+          "y": 13.77
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 2
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "3",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Survivors…",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 13.77,
+          "y": 14.87
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 3
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "4",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...are in the minority.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 14.87,
+          "y": 16.27
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 4
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "5",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "You, Major, are now the acting commander for the Mission. A seltzer and easing tablet are on the table if you need it.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 16.77,
+          "y": 23.62
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 5
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "6",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(FM Zama) Ahhh, I was expecting a General Crozier",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 24.52,
+          "y": 30.32
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 6
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "7",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "but your little secretary has already informed me you experienced a bit of a hiccup coming through the warp.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 30.32,
+          "y": 37.47
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 7
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "8",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "The entire command staff killed, was it?",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 37.47,
+          "y": 41.39
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 8
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "9",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Condolences.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 41.39,
+          "y": 43.52
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 9
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "10",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "But as terrible as your losses MIGHT be, I wish to remind you that your residence here did not come cheap for ME, either.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 43.52,
+          "y": 54.17
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 10
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "11",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Your expense has been in lives, mine in political capital.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 54.77,
+          "y": 60.02
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 11
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "12",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "About time you Core Worlders *almost* made even on your trades.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 60.02,
+          "y": 65.62
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 12
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "13",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "If I may give you one recommendation, TCR Marine: do try and make good with the neighborhood.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 66.27,
+          "y": 76.17
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 13
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "14",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "But while you learn to dance with these factions and fools, be sure not to step on too many toes.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 76.17,
+          "y": 83.67
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 14
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "15",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "We are not your beloved Core Worlds...",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 84.37,
+          "y": 87.79
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 15
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "16",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...there are only so many mistakes one can make in a system absent of second chances.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 88.17,
+          "y": 95.67
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 16
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "17",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "But! You know!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 95.82,
+          "y": 97.87
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 17
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "18",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Welcome to the Wayback!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 98.32,
+          "y": 102.32
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 18
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "19",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "END OF LINE.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 102.37,
+          "y": 103.32
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 19
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "20",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Hayflick) Apologies, Major. The comms team is new and was unaware of alert procedures before patching someone through.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 103.77,
+          "y": 109.87
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 20
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "21",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "However, that was indeed Field Marshal Zama, leader of the Planetary Jingwei.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 109.87,
+          "y": 115.77
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 21
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "22",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "We are NOT to interfere with their operations.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 115.77,
+          "y": 119.27
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 22
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "23",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "More on the relationship between the Core Worlds and the Wayback can be found in the Impedia.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 119.27,
+          "y": 123.52
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 23
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus",
+          "m_Index": "24",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "For now, let's get you acquainted with the strategic map.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 123.52,
+          "y": 128.12
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 24
+      }
+    ],
+    "m_LocalizedStrings": [
+      "(Hayflick speaking) If he is all we have left, then he is all we have left. Bring him in.",
+      "Major, I am First Lieutenant Hayflick, lead Intelligence Officer for the Wayback Mission.",
+      "To be blunt: the Impetus suffered a dis-straightening accident coming out of the gate.",
+      "Survivors…",
+      "...are in the minority.",
+      "You, Major, are now the acting commander for the Mission. A seltzer and easing tablet are on the table if you need it.",
+      "(FM Zama) Ahhh, I was expecting a General Crozier",
+      "but your little secretary has already informed me you experienced a bit of a hiccup coming through the warp.",
+      "The entire command staff killed, was it?",
+      "Condolences.",
+      "But as terrible as your losses MIGHT be, I wish to remind you that your residence here did not come cheap for ME, either.",
+      "Your expense has been in lives, mine in political capital.",
+      "About time you Core Worlders *almost* made even on your trades.",
+      "If I may give you one recommendation, TCR Marine: do try and make good with the neighborhood.",
+      "But while you learn to dance with these factions and fools, be sure not to step on too many toes.",
+      "We are not your beloved Core Worlds...",
+      "...there are only so many mistakes one can make in a system absent of second chances.",
+      "But! You know!",
+      "Welcome to the Wayback!",
+      "END OF LINE.",
+      "(Hayflick) Apologies, Major. The comms team is new and was unaware of alert procedures before patching someone through.",
+      "However, that was indeed Field Marshal Zama, leader of the Planetary Jingwei.",
+      "We are NOT to interfere with their operations.",
+      "More on the relationship between the Core Worlds and the Wayback can be found in the Impedia.",
+      "For now, let's get you acquainted with the strategic map."
+    ]
+  },
+  {
+    "name": "video.intro_scene_2_impetus_part_1",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "video.intro_scene_2_impetus_part_1",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_VideoClip": "vid_intro_scene_1_computer",
+    "m_VideoClipVP8": "vid_intro_scene_1_computer_vp8",
+    "m_Subtitles": [
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "0",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "PASSCODE",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 2.27,
+          "y": 6.54
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 0
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "1",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "ERROR",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 13.6,
+          "y": 14.97
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 1
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "2",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "TCR IMPETUS\nWAY - 9352 MISSION",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 16.37,
+          "y": 20.14
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 2
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "3",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "ENTRANCE STATUS: GRANTED",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 20.14,
+          "y": 20.6
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 3
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "4",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "ENTRANCE STATUS: GRANTED\nERROR UNRELATED TO LICENSE",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 20.6,
+          "y": 22.57
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 4
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "5",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "SILOS OUT OF COMMISSION",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 22.64,
+          "y": 23.14
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 5
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "6",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "SILOS OUT OF COMMISSION \nERROR",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 23.14,
+          "y": 28.0
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 6
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "7",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "STATUS OF MODULES",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 28.04,
+          "y": 28.3
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 7
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "8",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "STATUS OF MODULES\nFULL FUNCTION",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 28.3,
+          "y": 35.77
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 8
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "9",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "STATUS OF MODULES - AUTOMATED RESPONSE",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 36.47,
+          "y": 41.97
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 9
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "10",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "ENTER WATCHWORD: PROTOCOL G-R-D-S\nWarning: incorrect watchword results in lockdown.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 43.94,
+          "y": 49.2
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 10
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "11",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "ALERT, ALERT: TCR IMPETUS AT 15% OF MAXIMUM COMBAT EFFICIENCY \n(REDACTED)",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 49.2,
+          "y": 55.07
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 11
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "12",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "MISSION SUCCESS CHANCE CALCULATION COMPLETE",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 55.44,
+          "y": 65.3
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 12
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "13",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "100%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 55.44,
+          "y": 57.82
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 13
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "14",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "97%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 57.83,
+          "y": 58.66
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 14
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "15",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "81%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 58.66,
+          "y": 59.23
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 15
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "16",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "63%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 59.24,
+          "y": 59.63
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.7857143,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 16
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "17",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "41%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 59.64,
+          "y": 60.0
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.7843138,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 17
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "18",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "28%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 60.01,
+          "y": 60.36
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.7843138,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 18
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "19",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "20%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 60.37,
+          "y": 60.63
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.7843138,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 19
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "20",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "17%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 60.64,
+          "y": 60.83
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 20
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "21",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "11%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 60.84,
+          "y": 61.04
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 21
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "22",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "7%",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 61.04,
+          "y": 61.24
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 22
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "23",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(REDACTED)",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 61.24,
+          "y": 65.3
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 23
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "24",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "DO NOT RECALCULATE",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 55.44,
+          "y": 65.3
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 24
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "25",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "REMEMBER, MARINE",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 66.87,
+          "y": 71.5
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 25
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "26",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "SERVICE IS ALWAYS AN ACT OF VALOR",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 71.5,
+          "y": 78.27
+        },
+        "Color": {
+          "r": 0.36078432,
+          "g": 0.8509804,
+          "b": 0.11764707,
+          "a": 1.0
+        },
+        "HideInEnglish": 1,
+        "LocaIdx": 26
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "27",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Mechanical Voice) ENEMY...",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 78.7,
+          "y": 80.0
+        },
+        "Color": {
+          "r": 0.83137256,
+          "g": 0.043137256,
+          "b": 0.043137256,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 27
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.intro_scene_2_impetus_part_1",
+          "m_Index": "28",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...LOCATED!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 80.01,
+          "y": 82.0
+        },
+        "Color": {
+          "r": 0.83137256,
+          "g": 0.043137256,
+          "b": 0.043137256,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 28
+      }
+    ],
+    "m_LocalizedStrings": [
+      "PASSCODE",
+      "ERROR",
+      "TCR IMPETUS\nWAY - 9352 MISSION",
+      "ENTRANCE STATUS: GRANTED",
+      "ENTRANCE STATUS: GRANTED\nERROR UNRELATED TO LICENSE",
+      "SILOS OUT OF COMMISSION",
+      "SILOS OUT OF COMMISSION \nERROR",
+      "STATUS OF MODULES",
+      "STATUS OF MODULES\nFULL FUNCTION",
+      "STATUS OF MODULES - AUTOMATED RESPONSE",
+      "ENTER WATCHWORD: PROTOCOL G-R-D-S\nWarning: incorrect watchword results in lockdown.",
+      "ALERT, ALERT: TCR IMPETUS AT 15% OF MAXIMUM COMBAT EFFICIENCY \n(REDACTED)",
+      "MISSION SUCCESS CHANCE CALCULATION COMPLETE",
+      "100%",
+      "97%",
+      "81%",
+      "63%",
+      "41%",
+      "28%",
+      "20%",
+      "17%",
+      "11%",
+      "7%",
+      "(REDACTED)",
+      "DO NOT RECALCULATE",
+      "REMEMBER, MARINE",
+      "SERVICE IS ALWAYS AN ACT OF VALOR",
+      "(Mechanical Voice) ENEMY...",
+      "...LOCATED!"
+    ]
+  },
+  {
+    "name": "video.menace_first_contact_aftermath",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "video.menace_first_contact_aftermath",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_VideoClip": "vid_menace_first_contact_aftermath",
+    "m_VideoClipVP8": "vid_menace_first_contact_aftermath_vp8",
+    "m_Subtitles": [
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "0",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(The sound of a projector running.)",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 0.0,
+          "y": 2.2
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 0
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "1",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Hayflick) What we have here is a hermetic bonding of bio-organic and metallurgical materials ",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 4.5,
+          "y": 9.75
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 1
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "2",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "an almost alchemical grafting of composite parts.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 9.76,
+          "y": 13.0
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 2
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "3",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Abnegating ancillary components like adipose tissue while maximizing functional patterns...",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 13.01,
+          "y": 19.24
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 3
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "4",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...the creature's pursuit of weaponization is obvious.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 19.25,
+          "y": 23.14
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 4
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "5",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "An iterative design suggests these were beta-products of ongoing experimentation",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 23.15,
+          "y": 28.48
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 5
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "6",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "which then suggests that whatever created them is likely to make more",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 28.49,
+          "y": 32.74
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 6
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "7",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "and increasingly dangerous ones at that.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 32.75,
+          "y": 35.31
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 7
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "8",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "SAGE designates it as a Mechanically Enhanced+Neurologically Augmented Combat Enemy",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 35.32,
+          "y": 41.5
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 8
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "9",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "or as some Marines have started calling it…",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 41.51,
+          "y": 43.73
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 9
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "10",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "MENACE",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 43.74,
+          "y": 45.16
+        },
+        "Color": {
+          "r": 0.78431374,
+          "g": 0.14901961,
+          "b": 0.09019608,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 10
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "11",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Whatever this thing is, it had the intelligence to honeypot a number of ships using a fake SOS.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 45.17,
+          "y": 51.75
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 11
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "12",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Those captured vessels and crews have since left the area.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 51.76,
+          "y": 55.75
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 12
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "13",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "At this point, there is no saying how much of this Menace is out there",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 55.76,
+          "y": 60.16
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 13
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "14",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "but we are almost certain to come across it again.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 60.17,
+          "y": 63.5
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 14
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "15",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Ah, hold on, Major. I was expecting this man on the comms…",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 63.51,
+          "y": 67.0
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 15
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "16",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(FM Zama) How CONVENIENT!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 69.5,
+          "y": 71.45
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 16
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "17",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Howww... convenient. ",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 71.46,
+          "y": 74.99
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 17
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "18",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "The TCR takes one TINY step into the Wayback",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 75.0,
+          "y": 78.57
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 18
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "19",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "and, OUT OF THE BLUE, these… these THINGS appear!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 78.58,
+          "y": 85.15
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 19
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "20",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Already people are chirping in my ear:",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 85.16,
+          "y": 87.83
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 20
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "21",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "'Let the TCR in, let them in! Their Fleets will save us!'",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 87.84,
+          "y": 93.83
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 21
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "22",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "And not only all this",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 93.84,
+          "y": 97.0
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 22
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "23",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "you drop a NUCLEAR WEAPON on the site, erasing all possible evidence of just what you were doing down there! ",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 97.01,
+          "y": 106.24
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 23
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "24",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Another convenience! You...",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 106.25,
+          "y": 109.57
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 24
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "25",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "You are a CONVENIENT STORE, Marine!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 109.58,
+          "y": 112.83
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 25
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "26",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Peddling lies and, and… insubstantiations!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 112.84,
+          "y": 118.24
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 26
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "27",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Let me be clear:",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 118.25,
+          "y": 121.0
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 27
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "28",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "I do not call you to submit to conspiracy and superstition.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 121.01,
+          "y": 126.16
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 28
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "29",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "I call to tell you that the Wayback will hold its OWN, and my Planetary Jingwei will see to that!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 126.17,
+          "y": 134.65
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 29
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "30",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Once this situation blows over, your presence here will be under STRICT review.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 134.66,
+          "y": 144.66
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 30
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "31",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Your little Planchite-guzzling ship might be fast",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 144.67,
+          "y": 147.25
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 31
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "32",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "but even the quickest of mice can be cornered.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 147.26,
+          "y": 152.0
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 32
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "33",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "END OF LINE!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 152.01,
+          "y": 154.5
+        },
+        "Color": {
+          "r": 0.99215686,
+          "g": 0.84705883,
+          "b": 0.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 33
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "34",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Hayflick) Hm... Major, we of course have no involvement with the Menace's appearance.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 156.75,
+          "y": 161.0
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 34
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "35",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "I will deploy SAGE to watch comms in the Wayback.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 161.01,
+          "y": 164.0
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 35
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "36",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Additionally, social teams will engage internet conversations in a pro-TCR manner:",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 164.01,
+          "y": 169.83
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 36
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "37",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "outward positivism set to Cohesion to help steer away anti-TCR propaganda.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 169.84,
+          "y": 176.0
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 37
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "38",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "While this new threat is startling to many,",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 176.01,
+          "y": 178.83
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 38
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "39",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "we still offer too much value for the Wayback's factions to close their doors entirely.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 178.84,
+          "y": 184.0
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 39
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_aftermath",
+          "m_Index": "40",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "For now, all we can do is continue our mission.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 184.01,
+          "y": 187.5
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 40
+      }
+    ],
+    "m_LocalizedStrings": [
+      "(The sound of a projector running.)",
+      "(Hayflick) What we have here is a hermetic bonding of bio-organic and metallurgical materials ",
+      "an almost alchemical grafting of composite parts.",
+      "Abnegating ancillary components like adipose tissue while maximizing functional patterns...",
+      "...the creature's pursuit of weaponization is obvious.",
+      "An iterative design suggests these were beta-products of ongoing experimentation",
+      "which then suggests that whatever created them is likely to make more",
+      "and increasingly dangerous ones at that.",
+      "SAGE designates it as a Mechanically Enhanced+Neurologically Augmented Combat Enemy",
+      "or as some Marines have started calling it…",
+      "MENACE",
+      "Whatever this thing is, it had the intelligence to honeypot a number of ships using a fake SOS.",
+      "Those captured vessels and crews have since left the area.",
+      "At this point, there is no saying how much of this Menace is out there",
+      "but we are almost certain to come across it again.",
+      "Ah, hold on, Major. I was expecting this man on the comms…",
+      "(FM Zama) How CONVENIENT!",
+      "Howww... convenient. ",
+      "The TCR takes one TINY step into the Wayback",
+      "and, OUT OF THE BLUE, these… these THINGS appear!",
+      "Already people are chirping in my ear:",
+      "'Let the TCR in, let them in! Their Fleets will save us!'",
+      "And not only all this",
+      "you drop a NUCLEAR WEAPON on the site, erasing all possible evidence of just what you were doing down there! ",
+      "Another convenience! You...",
+      "You are a CONVENIENT STORE, Marine!",
+      "Peddling lies and, and… insubstantiations!",
+      "Let me be clear:",
+      "I do not call you to submit to conspiracy and superstition.",
+      "I call to tell you that the Wayback will hold its OWN, and my Planetary Jingwei will see to that!",
+      "Once this situation blows over, your presence here will be under STRICT review.",
+      "Your little Planchite-guzzling ship might be fast",
+      "but even the quickest of mice can be cornered.",
+      "END OF LINE!",
+      "(Hayflick) Hm... Major, we of course have no involvement with the Menace's appearance.",
+      "I will deploy SAGE to watch comms in the Wayback.",
+      "Additionally, social teams will engage internet conversations in a pro-TCR manner:",
+      "outward positivism set to Cohesion to help steer away anti-TCR propaganda.",
+      "While this new threat is startling to many,",
+      "we still offer too much value for the Wayback's factions to close their doors entirely.",
+      "For now, all we can do is continue our mission."
+    ]
+  },
+  {
+    "name": "video.menace_first_contact_intro",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "video.menace_first_contact_intro",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_VideoClip": null,
+    "m_VideoClipVP8": null,
+    "m_Subtitles": [
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "0",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Male distress signal) This is Doctor Ramirez with Doctor Bennett.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 0.06,
+          "y": 2.44
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 0
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "1",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Our science vessel’s electronics briefly shorted and we had to make an emergency landing at coordinates 20 lat—",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 2.45,
+          "y": 7.65
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 1
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "2",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(New Male SOS) Someone send help!",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 7.66,
+          "y": 8.66
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 2
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "3",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "I’ve crashed down here, an-and I’ve my family with me, coords are 20 lat—",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 8.67,
+          "y": 12.05
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 3
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "4",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Female SOS) Ship Five-Eight Zebra-Alpha, tourist transit from Dice.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 12.06,
+          "y": 15.91
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 4
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "5",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "We have crash landed and are in need of help.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 15.92,
+          "y": 18.41
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 5
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "6",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Our coordinates are latitude 20 degrees—",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 18.42,
+          "y": 20.49
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 6
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "7",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(New Male SOS) Mayday mayday, this is the PJ Nebula, of the Planetary Jingwei",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 20.5,
+          "y": 24.74
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 7
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "8",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "I am reporting a crash, fire-on-board but we’ve survivors, in need of S-A-R.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 24.75,
+          "y": 30.91
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 8
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "9",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Position is, latitude 20 degrees—",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 30.92,
+          "y": 34.16
+        },
+        "Color": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 9
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "10",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "(Hayflick) Major, when you have a moment.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 38.0,
+          "y": 39.83
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 10
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "11",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "SAGE has been picking up these distress signals for a few days now.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 39.84,
+          "y": 43.41
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 11
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "12",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Every call so far has been sourced to a long abandoned colony that is still devoid of life.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 43.42,
+          "y": 48.83
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 12
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "13",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Analysis of the location shows no terrestrial or atmospheric danger.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 48.84,
+          "y": 53.47
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 13
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "14",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "So either everyone is by some exceptional improbability crashing into the exact same location, or…",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 53.48,
+          "y": 61.66
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 14
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "15",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "...someone is forcing them down, presumably using the dead colony as a communications relay.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 61.67,
+          "y": 67.5
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 15
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "16",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "I re-analyzed all threat profiles known to us",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 67.51,
+          "y": 70.85
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 16
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "17",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "and it is hard to see which of them would engage in this sort of behavior.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 70.86,
+          "y": 74.78
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 17
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "18",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "My belief, Major, is that whatever is down there wants people to join it",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 74.79,
+          "y": 79.83
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 18
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "19",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "and judging by the shifting nature of the distress calls, it seems to desire VARIETY out of those people.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 79.84,
+          "y": 86.83
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 19
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "20",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "But we are not just 'people', we are TCR Marines.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 86.84,
+          "y": 90.86
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 20
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "21",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Whatever is down there would not be expecting someone of our caliber to be responding.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 90.87,
+          "y": 95.5
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 21
+      },
+      {
+        "Text": {
+          "m_Category": 20,
+          "m_Id": "video.menace_first_contact_intro",
+          "m_Index": "22",
+          "m_CategoryName": "Subtitles",
+          "m_FieldName": "Text",
+          "m_DefaultTranslation": "Major, I believe it is within mission scope to investigate the matter as soon as possible.",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Time": {
+          "x": 95.51,
+          "y": 100.45
+        },
+        "Color": {
+          "r": 0.33333334,
+          "g": 0.92156863,
+          "b": 1.0,
+          "a": 1.0
+        },
+        "HideInEnglish": 0,
+        "LocaIdx": 22
+      }
+    ],
+    "m_LocalizedStrings": [
+      "(Male distress signal) This is Doctor Ramirez with Doctor Bennett.",
+      "Our science vessel’s electronics briefly shorted and we had to make an emergency landing at coordinates 20 lat—",
+      "(New Male SOS) Someone send help!",
+      "I’ve crashed down here, an-and I’ve my family with me, coords are 20 lat—",
+      "(Female SOS) Ship Five-Eight Zebra-Alpha, tourist transit from Dice.",
+      "We have crash landed and are in need of help.",
+      "Our coordinates are latitude 20 degrees—",
+      "(New Male SOS) Mayday mayday, this is the PJ Nebula, of the Planetary Jingwei",
+      "I am reporting a crash, fire-on-board but we’ve survivors, in need of S-A-R.",
+      "Position is, latitude 20 degrees—",
+      "(Hayflick) Major, when you have a moment.",
+      "SAGE has been picking up these distress signals for a few days now.",
+      "Every call so far has been sourced to a long abandoned colony that is still devoid of life.",
+      "Analysis of the location shows no terrestrial or atmospheric danger.",
+      "So either everyone is by some exceptional improbability crashing into the exact same location, or…",
+      "...someone is forcing them down, presumably using the dead colony as a communications relay.",
+      "I re-analyzed all threat profiles known to us",
+      "and it is hard to see which of them would engage in this sort of behavior.",
+      "My belief, Major, is that whatever is down there wants people to join it",
+      "and judging by the shifting nature of the distress calls, it seems to desire VARIETY out of those people.",
+      "But we are not just 'people', we are TCR Marines.",
+      "Whatever is down there would not be expecting someone of our caliber to be responding.",
+      "Major, I believe it is within mission scope to investigate the matter as soon as possible."
+    ]
+  }
+]

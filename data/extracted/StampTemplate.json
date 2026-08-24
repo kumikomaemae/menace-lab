@@ -1,0 +1,4911 @@
+[
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_100",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 22.182072,
+    "RangeHeight": 22.182072,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_100_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_100",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -4.5,
+      "y": 9.25
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 76.0,
+      "y": 112.0
+    },
+    "Circumradius": 67.6757,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.492831,
+    "RangeHeight": 10.492831,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_100",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_100_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_100_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_100"
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_104",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -0.6573849,
+    "MaxHeight": 22.4719,
+    "RangeHeight": 23.129286,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_104_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_104_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_101",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.75,
+      "y": 7.5
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 72.0
+    },
+    "Circumradius": 45.607018,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.549101,
+    "RangeHeight": 6.549101,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_101",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_101_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_101_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_101"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_HeatBloom_101",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "HeatBloom",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 11.75,
+      "y": 3.5
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 92.0,
+      "y": 92.0
+    },
+    "Circumradius": 65.053825,
+    "MinHeight": 0.0,
+    "MaxHeight": 0.0,
+    "RangeHeight": 0.0,
+    "BlendType": 1,
+    "HasBlockData": false,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "grass",
+      "mud",
+      "plainsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_HeatBloom_101"
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_112",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 23.629875,
+    "RangeHeight": 23.629875,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_112_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_102",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -0.5,
+      "y": 5.75
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 72.0
+    },
+    "Circumradius": 48.166378,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.5310273,
+    "RangeHeight": 6.5310273,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_102",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_102_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_102_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_102"
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_100",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -3.3707278,
+    "MaxHeight": 30.856377,
+    "RangeHeight": 34.227104,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_100_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_101",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -3.4121082,
+    "MaxHeight": 30.856377,
+    "RangeHeight": 34.268486,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_101_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_102",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -3.3686566,
+    "MaxHeight": 30.856377,
+    "RangeHeight": 34.225033,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_102_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_103",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -2.461581,
+    "MaxHeight": 30.981232,
+    "RangeHeight": 33.442814,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_103_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_104",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -10.408365,
+    "MaxHeight": 31.084435,
+    "RangeHeight": 41.492798,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_104_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_105",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -10.289763,
+    "MaxHeight": 27.539513,
+    "RangeHeight": 37.829277,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_105_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_106",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -4.09777,
+    "MaxHeight": 28.14581,
+    "RangeHeight": 32.24358,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_106_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_107",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -5.9086986,
+    "MaxHeight": 29.983267,
+    "RangeHeight": 35.891964,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_107_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_108",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -11.37704,
+    "MaxHeight": 29.962769,
+    "RangeHeight": 41.33981,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_108_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_109",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -11.307385,
+    "MaxHeight": 27.449347,
+    "RangeHeight": 38.756733,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_109_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_110",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -5.6034126,
+    "MaxHeight": 29.637188,
+    "RangeHeight": 35.2406,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_110_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_111",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -11.301711,
+    "MaxHeight": 29.746296,
+    "RangeHeight": 41.048008,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_111_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_112",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -10.250726,
+    "MaxHeight": 30.417196,
+    "RangeHeight": 40.667923,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_112_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_113",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -5.834341,
+    "MaxHeight": 27.21668,
+    "RangeHeight": 33.05102,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_113_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_114",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -11.235107,
+    "MaxHeight": 27.57168,
+    "RangeHeight": 38.806786,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_114_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_115",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -5.6296096,
+    "MaxHeight": 28.188534,
+    "RangeHeight": 33.818142,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_115_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_116",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -11.282705,
+    "MaxHeight": 26.247677,
+    "RangeHeight": 37.53038,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_116_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_117",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -10.489485,
+    "MaxHeight": 28.83511,
+    "RangeHeight": 39.324593,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_117_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_118",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -11.333947,
+    "MaxHeight": 28.36868,
+    "RangeHeight": 39.702625,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_118_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Baseplate_Dunes_119",
+    "Type": 0,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "Dunes",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -5.3009195,
+    "MaxHeight": 29.996449,
+    "RangeHeight": 35.297367,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "gravel",
+      "scree",
+      "crackedmud",
+      "wavysand"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Mock_RockyDesert_Baseplate_Dunes_119_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_101",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -5.5,
+      "y": 3.75
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 68.0,
+      "y": 116.0
+    },
+    "Circumradius": 67.23094,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.527939,
+    "RangeHeight": 10.527939,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_101",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_101_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_101_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_101"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_102",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -0.75,
+      "y": 4.75
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 68.0,
+      "y": 108.0
+    },
+    "Circumradius": 63.812225,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.544996,
+    "RangeHeight": 10.544996,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_102",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_102_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_102_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_102"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_103",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.25,
+      "y": 0.5
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 76.0,
+      "y": 108.0
+    },
+    "Circumradius": 66.0303,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.530162,
+    "RangeHeight": 10.530162,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_103",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_103_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_103_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_103"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_104",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.5,
+      "y": 1.25
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 60.0,
+      "y": 104.0
+    },
+    "Circumradius": 60.033325,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.483723,
+    "RangeHeight": 10.483723,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_104",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_104_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_104_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_104"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_105",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -0.75,
+      "y": 1.75
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 76.0,
+      "y": 104.0
+    },
+    "Circumradius": 64.40497,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.533182,
+    "RangeHeight": 10.533182,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_105",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_105_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_105_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_105"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_106",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.5,
+      "y": 0.5
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 60.0,
+      "y": 108.0
+    },
+    "Circumradius": 61.77378,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.496365,
+    "RangeHeight": 10.496365,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_106",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_106_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_106_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_106"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_107",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.75,
+      "y": -3.75
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 68.0,
+      "y": 108.0
+    },
+    "Circumradius": 63.812225,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.472257,
+    "RangeHeight": 10.472257,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_107",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_107_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_107_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_107"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_108",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -0.75,
+      "y": 4.75
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 104.0
+    },
+    "Circumradius": 61.05735,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.465738,
+    "RangeHeight": 10.465738,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_108",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_108_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_108_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_108"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_L_RuggedRock_109",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 2.75,
+      "y": 1.5
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 76.0,
+      "y": 116.0
+    },
+    "Circumradius": 69.339745,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.530663,
+    "RangeHeight": 10.530663,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_109",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_109_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_L_RuggedRock_109_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_L_RuggedRock_109"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_100",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.5,
+      "y": 8.25
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 60.0,
+      "y": 72.0
+    },
+    "Circumradius": 46.8615,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.548175,
+    "RangeHeight": 6.548175,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_100",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_100_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_100_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_100"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_103",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -0.75,
+      "y": 1.25
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 72.0
+    },
+    "Circumradius": 45.607018,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.503374,
+    "RangeHeight": 6.503374,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_103",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_103_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_103_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_103"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_104",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.75,
+      "y": 1.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 72.0
+    },
+    "Circumradius": 45.607018,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.5338063,
+    "RangeHeight": 6.5338063,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_104",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_104_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_104_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_104"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_105",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.0,
+      "y": 0.5
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 72.0,
+      "y": 72.0
+    },
+    "Circumradius": 50.91169,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.540071,
+    "RangeHeight": 6.540071,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_105",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_105_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_105_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_105"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_106",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.0,
+      "y": 4.25
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 68.0,
+      "y": 72.0
+    },
+    "Circumradius": 49.517673,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.5174055,
+    "RangeHeight": 6.5174055,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_106",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_106_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_106_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_106"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_107",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.5,
+      "y": 1.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 72.0
+    },
+    "Circumradius": 45.607018,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.5657125,
+    "RangeHeight": 6.5657125,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_107",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_107_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_107_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_107"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_108",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.0,
+      "y": -3.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 72.0
+    },
+    "Circumradius": 48.166378,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.5595016,
+    "RangeHeight": 6.5595016,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_108",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_108_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_108_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_108"
+  },
+  {
+    "name": "Mock_RockyDesert_Stamp_M_RuggedRock_109",
+    "Type": 1,
+    "Planet": 3,
+    "Biome": 0,
+    "Landform": "RuggedRock",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.5,
+      "y": -0.25
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 72.0,
+      "y": 72.0
+    },
+    "Circumradius": 50.91169,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.55035,
+    "RangeHeight": 6.55035,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "scree"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_109",
+    "GeometryNormalMap": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_109_n",
+    "GeometryMask": "t.geometry_Mock_RockyDesert_Stamp_M_RuggedRock_109_msk",
+    "PreviewMap": "t.preview_Mock_RockyDesert_Stamp_M_RuggedRock_109"
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_111",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 3.8212845,
+    "MaxHeight": 25.964418,
+    "RangeHeight": 22.143133,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_111_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_111_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_101",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -4.0,
+      "y": 4.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 104.0
+    },
+    "Circumradius": 59.05929,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.432101,
+    "RangeHeight": 10.432101,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_101",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_101_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_101_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_101"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_101",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 8.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 48.0,
+      "y": 64.0
+    },
+    "Circumradius": 40.0,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.183891,
+    "RangeHeight": 6.183891,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_101",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_101_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_101_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_101"
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_118",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 20.60348,
+    "RangeHeight": 20.60348,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_118_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_100",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 80.0
+    },
+    "Circumradius": 47.707443,
+    "MinHeight": -1.7225394,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.7225394,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_100",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_100"
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_109",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 17.886272,
+    "RangeHeight": 17.886272,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_109_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_119",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 19.977573,
+    "RangeHeight": 19.977573,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_119_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_108",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 1.0,
+      "y": -0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 80.0
+    },
+    "Circumradius": 47.707443,
+    "MinHeight": -1.8042638,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.8042638,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_108",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_108"
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_117",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 19.614674,
+    "RangeHeight": 19.614674,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_117_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_112",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.14830011,
+    "MaxHeight": 35.817955,
+    "RangeHeight": 35.669655,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_112_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_112_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_102",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 4.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 64.0
+    },
+    "Circumradius": 42.520584,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.176314,
+    "RangeHeight": 6.176314,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_102",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_102_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_102_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_102"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_108",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 4.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 96.0
+    },
+    "Circumradius": 55.569775,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.274419,
+    "RangeHeight": 10.274419,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_108",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_108_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_108_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_108"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_104",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 48.0,
+      "y": 64.0
+    },
+    "Circumradius": 40.0,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.7260885,
+    "RangeHeight": 6.7260885,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_104",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_104_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_104_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_104"
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_107",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.6843611,
+    "MaxHeight": 22.819597,
+    "RangeHeight": 22.135237,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_107_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_107_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_106",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 48.0,
+      "y": 96.0
+    },
+    "Circumradius": 53.66563,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.333574,
+    "RangeHeight": 10.333574,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_106",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_106_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_106_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_106"
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_104",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 19.132074,
+    "RangeHeight": 19.132074,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_104_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_101",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 18.978792,
+    "RangeHeight": 18.978792,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_101_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_102",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 23.787315,
+    "RangeHeight": 23.787315,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_102_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_103",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 21.92694,
+    "RangeHeight": 21.92694,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_103_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_105",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 22.712261,
+    "RangeHeight": 22.712261,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_105_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_106",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 19.444233,
+    "RangeHeight": 19.444233,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_106_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_107",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 18.19448,
+    "RangeHeight": 18.19448,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_107_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_108",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 22.611979,
+    "RangeHeight": 22.611979,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_108_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_110",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 22.040442,
+    "RangeHeight": 22.040442,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_110_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_111",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 23.227716,
+    "RangeHeight": 23.227716,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_111_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_113",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 18.111118,
+    "RangeHeight": 18.111118,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_113_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_114",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 16.77885,
+    "RangeHeight": 16.77885,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_114_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_115",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 19.44926,
+    "RangeHeight": 19.44926,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_115_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Baseplate_SnowField_116",
+    "Type": 0,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "SnowField",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 0.0,
+    "MaxHeight": 21.159573,
+    "RangeHeight": 21.159573,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "flatrock",
+      "steeprock",
+      "windsweptsnow",
+      "crumbledsnow",
+      "frozenlake"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": "t.terrain_Dice_IceHell_Baseplate_SnowField_116_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_HeatBloom_100",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "HeatBloom",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -3.75,
+      "y": -0.5
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 84.0,
+      "y": 108.0
+    },
+    "Circumradius": 68.41052,
+    "MinHeight": 0.0,
+    "MaxHeight": 0.0,
+    "RangeHeight": 0.0,
+    "BlendType": 1,
+    "HasBlockData": false,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "grass",
+      "mud",
+      "plainsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_HeatBloom_100"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_HeatBloom_102",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "HeatBloom",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 8.25,
+      "y": 4.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 92.0,
+      "y": 84.0
+    },
+    "Circumradius": 62.289646,
+    "MinHeight": 0.0,
+    "MaxHeight": 0.0,
+    "RangeHeight": 0.0,
+    "BlendType": 1,
+    "HasBlockData": false,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "grass",
+      "mud",
+      "plainsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_HeatBloom_102"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_100",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -4.0,
+      "y": 8.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 104.0
+    },
+    "Circumradius": 61.05735,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.848538,
+    "RangeHeight": 10.848538,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_100",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_100_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_100_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_100"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_102",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 4.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 96.0
+    },
+    "Circumradius": 55.569775,
+    "MinHeight": 0.0,
+    "MaxHeight": 11.293433,
+    "RangeHeight": 11.293433,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_102",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_102_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_102_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_102"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_103",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 96.0
+    },
+    "Circumradius": 57.68882,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.567386,
+    "RangeHeight": 10.567386,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_103",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_103_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_103_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_103"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_104",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 48.0,
+      "y": 96.0
+    },
+    "Circumradius": 53.66563,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.254833,
+    "RangeHeight": 10.254833,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_104",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_104_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_104_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_104"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_105",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 96.0
+    },
+    "Circumradius": 57.68882,
+    "MinHeight": 0.0,
+    "MaxHeight": 11.166621,
+    "RangeHeight": 11.166621,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_105",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_105_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_105_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_105"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_107",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": -4.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 96.0
+    },
+    "Circumradius": 55.569775,
+    "MinHeight": 0.0,
+    "MaxHeight": 10.40489,
+    "RangeHeight": 10.40489,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_107",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_107_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_107_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_107"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_L_Outcrops_109",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 4.0,
+      "y": -0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 104.0
+    },
+    "Circumradius": 61.05735,
+    "MinHeight": 0.0,
+    "MaxHeight": 11.6357975,
+    "RangeHeight": 11.6357975,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_L_Outcrops_109",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_109_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_L_Outcrops_109_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_L_Outcrops_109"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_100",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 8.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 48.0,
+      "y": 64.0
+    },
+    "Circumradius": 40.0,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.7356405,
+    "RangeHeight": 6.7356405,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_100",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_100_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_100_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_100"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_103",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 48.0,
+      "y": 64.0
+    },
+    "Circumradius": 40.0,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.480744,
+    "RangeHeight": 6.480744,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_103",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_103_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_103_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_103"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_105",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 64.0
+    },
+    "Circumradius": 45.254833,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.6494603,
+    "RangeHeight": 6.6494603,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_105",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_105_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_105_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_105"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_106",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 4.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 64.0
+    },
+    "Circumradius": 42.520584,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.7411942,
+    "RangeHeight": 6.7411942,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_106",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_106_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_106_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_106"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_107",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 48.0,
+      "y": 64.0
+    },
+    "Circumradius": 40.0,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.6025343,
+    "RangeHeight": 6.6025343,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_107",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_107_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_107_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_107"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_108",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": -4.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 56.0,
+      "y": 64.0
+    },
+    "Circumradius": 42.520584,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.626468,
+    "RangeHeight": 6.626468,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_108",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_108_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_108_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_108"
+  },
+  {
+    "name": "Dice_IceHell_Stamp_M_Outcrops_109",
+    "Type": 1,
+    "Planet": 0,
+    "Biome": 2,
+    "Landform": "Outcrops",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 2,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 64.0,
+      "y": 64.0
+    },
+    "Circumradius": 45.254833,
+    "MinHeight": 0.0,
+    "MaxHeight": 6.7027497,
+    "RangeHeight": 6.7027497,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "plainsnow",
+      "crumbledsnow"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Dice_IceHell_Stamp_M_Outcrops_109",
+    "GeometryNormalMap": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_109_n",
+    "GeometryMask": "t.geometry_Dice_IceHell_Stamp_M_Outcrops_109_msk",
+    "PreviewMap": "t.preview_Dice_IceHell_Stamp_M_Outcrops_109"
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_103",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": -0.25
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 80.0
+    },
+    "Circumradius": 47.707443,
+    "MinHeight": -1.7134526,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.7134526,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_103",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_103"
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_105",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.0,
+      "y": -0.25
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 80.0
+    },
+    "Circumradius": 47.707443,
+    "MinHeight": -1.813977,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.813977,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_105",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_105"
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_116",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 2.0277257,
+    "MaxHeight": 23.27087,
+    "RangeHeight": 21.243145,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_116_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_116_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_102",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -0.25,
+      "y": -0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 84.0
+    },
+    "Circumradius": 49.396355,
+    "MinHeight": -1.6958852,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.6958852,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_102",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_102"
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_110",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -3.6619468,
+    "MaxHeight": 23.405373,
+    "RangeHeight": 27.06732,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_110_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_110_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_115",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 1.4160528,
+    "MaxHeight": 27.92942,
+    "RangeHeight": 26.513367,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_115_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_115_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_100",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 3.7699428,
+    "MaxHeight": 31.335173,
+    "RangeHeight": 27.56523,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_100_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_100_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_101",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 1.9701347,
+    "MaxHeight": 19.675804,
+    "RangeHeight": 17.70567,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 80.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_101_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_101_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_102",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 5.259078,
+    "MaxHeight": 34.261494,
+    "RangeHeight": 29.002415,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 80.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_102_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_102_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_104",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -2.75,
+      "y": -0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 72.0
+    },
+    "Circumradius": 44.407207,
+    "MinHeight": -1.6442707,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.6442707,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_104",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_104"
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_109",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -1.0,
+      "y": -0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 80.0
+    },
+    "Circumradius": 47.707443,
+    "MinHeight": -1.7668098,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.7668098,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_109",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_109"
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_113",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 6.484447,
+    "MaxHeight": 37.68673,
+    "RangeHeight": 31.202282,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_113_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_113_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_117",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 2.7924309,
+    "MaxHeight": 24.554195,
+    "RangeHeight": 21.761765,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_117_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_117_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_118",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 2.8519442,
+    "MaxHeight": 22.115522,
+    "RangeHeight": 19.263578,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_118_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_118_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_105",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 2.4057176,
+    "MaxHeight": 25.639263,
+    "RangeHeight": 23.233545,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_105_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_105_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_119",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 4.7588596,
+    "MaxHeight": 22.932907,
+    "RangeHeight": 18.174047,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_119_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_119_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_103",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -1.3212954,
+    "MaxHeight": 24.20379,
+    "RangeHeight": 25.525085,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_103_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_103_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_106",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 4.9617286,
+    "MaxHeight": 22.273468,
+    "RangeHeight": 17.311739,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_106_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_106_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_108",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": -1.7440425,
+    "MaxHeight": 28.015917,
+    "RangeHeight": 29.75996,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_108_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_108_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_109",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 4.2674055,
+    "MaxHeight": 19.54928,
+    "RangeHeight": 15.281875,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_109_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_109_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Baseplate_RollingHills_114",
+    "Type": 0,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "RollingHills",
+    "FitToGrid": false,
+    "PivotOffset": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "SizeConfig": 0,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": false,
+    "Dimensions": {
+      "x": 512.0,
+      "y": 512.0
+    },
+    "Circumradius": 362.03867,
+    "MinHeight": 1.6099384,
+    "MaxHeight": 23.568571,
+    "RangeHeight": 21.958633,
+    "BlendType": 2,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": null,
+    "AlphaMaps": [
+      "grass",
+      "sand",
+      "forestfloor",
+      "gravel"
+    ],
+    "TerrainBaseColor": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_114_b",
+    "TerrainNormalMap": "t.terrain_Backbone_RiparianForest_Baseplate_RollingHills_114_n",
+    "Prefab": null,
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": null
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_101",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": -0.25,
+      "y": 0.25
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 84.0
+    },
+    "Circumradius": 49.396355,
+    "MinHeight": -1.8047614,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.8047614,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_101",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_101"
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_106",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 1.0,
+      "y": 0.25
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 80.0
+    },
+    "Circumradius": 47.707443,
+    "MinHeight": -1.7508347,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.7508347,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_106",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_106"
+  },
+  {
+    "name": "Backbone_RiparianForest_Stamp_L_Pond_107",
+    "Type": 1,
+    "Planet": 5,
+    "Biome": 1,
+    "Landform": "Pond",
+    "FitToGrid": true,
+    "PivotOffset": {
+      "x": 0.25,
+      "y": -0.0
+    },
+    "SizeConfig": 3,
+    "Directional": false,
+    "Direction": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "Incremental90DegreeRotation": true,
+    "Dimensions": {
+      "x": 52.0,
+      "y": 84.0
+    },
+    "Circumradius": 49.396355,
+    "MinHeight": -1.8279505,
+    "MaxHeight": 0.0,
+    "RangeHeight": 1.8279505,
+    "BlendType": 1,
+    "HasBlockData": true,
+    "TileCoverageThreshold": 25.0,
+    "HeightMap": "height",
+    "BlendMask": "blendmask",
+    "AlphaMaps": [
+      "soil",
+      "sand",
+      "wetsand",
+      "grass"
+    ],
+    "TerrainBaseColor": null,
+    "TerrainNormalMap": null,
+    "Prefab": "p.geometry_Backbone_RiparianForest_Stamp_L_Pond_107",
+    "GeometryNormalMap": null,
+    "GeometryMask": null,
+    "PreviewMap": "t.preview_Backbone_RiparianForest_Stamp_L_Pond_107"
+  }
+]

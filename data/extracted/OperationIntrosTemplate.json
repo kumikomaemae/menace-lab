@@ -1,0 +1,2108 @@
+[
+  {
+    "name": "operation_intros.backbone",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation_intros.backbone",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "CustomConditions": [
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_CORLAIN = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1000000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We cannot ascertain if Corlain is on the outs with Frankie Sallustio, or if you, Outsider, are so on the outs that you require the help of an unskilled peasant.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_WEIWU = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1000001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We are pleased to see Weiwu join your service. Fear not for his health: if he dies, he dies. All Amongst the Spine are honored to fight in the name of the Wayback's true rulers.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_MURDOCK = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1000002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Murdock is little more than the discarded remains of what was once a formidable security detail. We are not sure which is more pathetic: that she has been cast away to work for you, Outsider, or that you yourself are in need of her services in the first place.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "FACTION_UNBENT_OPS_FINISHED = 0 & OPERATIONS_FINISHED < 5",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1000003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "You have our sympathies for the status of your ship, and our disdain for your relationship with the Planetary Jingwei. If the fire and flame did not learn you of it, your TCR will not be coming here. So it is: the Wayback belongs to the Backbone. Proceed accordingly, Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 4294967316,
+        "Repeatable": 1
+      }
+    ],
+    "ConditionSettings": [
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967297,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967300,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 0,
+        "Repeatable": 0
+      }
+    ],
+    "Generic": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Business, Outsider, let us see to it.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We've matters that need handling, Outsider, and as of this moment you are the best tool for the job.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We've a matter at your level of capabilities, Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Outsider, we believe this task would be within your scope.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "1004",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FailedLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "2000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Your failures in the Wayback were expected in our calculus, Outsider. Fret not, we are prepared to see you fail more than once.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "2001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "You win or you learn, right Outsider? While your last outing was a disappointment, we have no problem in fielding your services again.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "2002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "One failure does not permit giving up, Outsider. We are glad to see you have returned, no matter your struggles.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "2003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We imagine failures are what brought you to the Wayback to begin with, Outsider. We've no issue in engaging with your ilk again.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FailedManyOpsInRow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "3000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Our patience is generous, Outsider. Not many would ask anything of you after so many failures, yet here we are again.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "3001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Despite your multiple failures, we still see a great future of you destroying the Backbone's enemies.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "3002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Succeeding in the Wayback is not easy, Outsider. Do not think a few failures to be disheartening when you still draw breath.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "3003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "You are not the most dependable to complete a given task, Outsider, but you are quite dependable in showing up. That is a skill in and of itself, no?",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "SucceededLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "4000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "A success, Outsider? Perhaps you do have some place in the Wayback. Let us see.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "4001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We would be most interested in seeing you repeat your recent success, Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "4002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Recent rewards have no doubt spurred you to more action, like a dog to its newfound tricks. What is the opposite of 'roll over', Outsider?",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "4003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Every success shall be scrutinized, Outsider. So, please, give us more to criticize.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "SucceededManyOpsInRow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "5000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Winning so much as you are, please do not get ahead of yourself, Outsider. The silver of success necessarily comes with the lead of ambition. Here is some favorable advice: always keep your perspective understanding of the Backbone. Now, let's talk.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "5001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "One success or one thousand, it matters not to the task that lies before us today, as it is today only that it resides, unhelped by what fortunes you thought yourself beneficiaries of.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "5002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Do not let your triumphs flaw you, Outsider. The Wayback does not bend to the common complacencies of the successful.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "5003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "What are victories but invites to self-destructive idolum? Do not let the 'proof' of your talent undermine the current task, Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FoughtThereLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "6000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We appreciate your attention, Outsider. Come back to the Backbone, and we shall find you a place Amongst the Spine.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "6001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Wedging again, are we? Fit yourself Amongst the Spine, Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "6002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Back again and so soon? The Backbone does not stretch, Outsider, do not believe yourself Amongst the Spine by servility alone.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "6003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Back again? Those seek to be Amongst the Spine do so through total submission. Being on the leash as you are, Outsider, we can only seek for you tasks to our benefit.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "6004",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Hm. Seeking another opportunity here? Is this the real you, or just a mask obfuscating some other desire? No matter, we'll all find out eventually.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetLow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "7000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Intrusion of outsiders necessitates the talent of other Outsiders. A matter of concern is developing with this 'Menace.'",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "7001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "This 'Menace' does not wish to find a place Amongst the Spine. Rid us of them.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "7002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Stiff is the resolve of this 'Menace.' As you are an Outsider so are they, and as they are surely you understand them.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetMid": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "8000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Danger grows upon the Backbone. While our honorable armies take care of most of it, there may be a tinge of glory awaiting you, Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "8001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "The malady that is the Menace is firmly latched upon the Backbone, Outsider. Destroy this disease.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "8002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Our agents have spotted the Menace is in numerous locations. We have prioritized one for you, Outsider, and would prefer that your talents see to its exorcising.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetHigh": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "9000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Our patience with the Menace is at an end. Please, immediately direct your attention to our proposal.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "9001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "The Menace seeks to latch itself Amongst the Spine. We cannot permit such a triumph, not only for ourselves, but for the health of the entire Wayback! Assistance here, Outsider, is as much for your benefit as it is ours.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "9002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Slowly, the Menace wreathes its powers around the Backbone, and with a mere squeeze may crush us entirely. The Wayback could not survive without us, Outsider.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevel3": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "10000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Though an 'Outsider' you may be, but with every traversal of our territories we find ourselves a little stronger. Your presence is most permitted, and is warranted again.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevel6": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "11000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Welcome again, Outsider. You may one day be Amongst the Spine, but that day is not today. The future you can have is still out there, held in the balance of the ever burdensome present. Tread carefully across all potentialities.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevelMax": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.backbone",
+          "m_Index": "12000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "The Unbent would like to see you corded Amongst the Spine. An Outsider you will always be, but when we herald ourselves the true rulers of the Wayback, you've little else place to be but by our side. Let us continue securing that future.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Business, Outsider, let us see to it.",
+      "We've matters that need handling, Outsider, and as of this moment you are the best tool for the job.",
+      "We've a matter at your level of capabilities, Outsider.",
+      "Outsider, we believe this task would be within your scope.",
+      "Outsider.",
+      "Your failures in the Wayback were expected in our calculus, Outsider. Fret not, we are prepared to see you fail more than once.",
+      "You win or you learn, right Outsider? While your last outing was a disappointment, we have no problem in fielding your services again.",
+      "One failure does not permit giving up, Outsider. We are glad to see you have returned, no matter your struggles.",
+      "We imagine failures are what brought you to the Wayback to begin with, Outsider. We've no issue in engaging with your ilk again.",
+      "Our patience is generous, Outsider. Not many would ask anything of you after so many failures, yet here we are again.",
+      "Despite your multiple failures, we still see a great future of you destroying the Backbone's enemies.",
+      "Succeeding in the Wayback is not easy, Outsider. Do not think a few failures to be disheartening when you still draw breath.",
+      "You are not the most dependable to complete a given task, Outsider, but you are quite dependable in showing up. That is a skill in and of itself, no?",
+      "A success, Outsider? Perhaps you do have some place in the Wayback. Let us see.",
+      "We would be most interested in seeing you repeat your recent success, Outsider.",
+      "Recent rewards have no doubt spurred you to more action, like a dog to its newfound tricks. What is the opposite of 'roll over', Outsider?",
+      "Every success shall be scrutinized, Outsider. So, please, give us more to criticize.",
+      "Winning so much as you are, please do not get ahead of yourself, Outsider. The silver of success necessarily comes with the lead of ambition. Here is some favorable advice: always keep your perspective understanding of the Backbone. Now, let's talk.",
+      "One success or one thousand, it matters not to the task that lies before us today, as it is today only that it resides, unhelped by what fortunes you thought yourself beneficiaries of.",
+      "Do not let your triumphs flaw you, Outsider. The Wayback does not bend to the common complacencies of the successful.",
+      "What are victories but invites to self-destructive idolum? Do not let the 'proof' of your talent undermine the current task, Outsider.",
+      "We appreciate your attention, Outsider. Come back to the Backbone, and we shall find you a place Amongst the Spine.",
+      "Wedging again, are we? Fit yourself Amongst the Spine, Outsider.",
+      "Back again and so soon? The Backbone does not stretch, Outsider, do not believe yourself Amongst the Spine by servility alone.",
+      "Back again? Those seek to be Amongst the Spine do so through total submission. Being on the leash as you are, Outsider, we can only seek for you tasks to our benefit.",
+      "Hm. Seeking another opportunity here? Is this the real you, or just a mask obfuscating some other desire? No matter, we'll all find out eventually.",
+      "Intrusion of outsiders necessitates the talent of other Outsiders. A matter of concern is developing with this 'Menace.'",
+      "This 'Menace' does not wish to find a place Amongst the Spine. Rid us of them.",
+      "Stiff is the resolve of this 'Menace.' As you are an Outsider so are they, and as they are surely you understand them.",
+      "Danger grows upon the Backbone. While our honorable armies take care of most of it, there may be a tinge of glory awaiting you, Outsider.",
+      "The malady that is the Menace is firmly latched upon the Backbone, Outsider. Destroy this disease.",
+      "Our agents have spotted the Menace is in numerous locations. We have prioritized one for you, Outsider, and would prefer that your talents see to its exorcising.",
+      "Our patience with the Menace is at an end. Please, immediately direct your attention to our proposal.",
+      "The Menace seeks to latch itself Amongst the Spine. We cannot permit such a triumph, not only for ourselves, but for the health of the entire Wayback! Assistance here, Outsider, is as much for your benefit as it is ours.",
+      "Slowly, the Menace wreathes its powers around the Backbone, and with a mere squeeze may crush us entirely. The Wayback could not survive without us, Outsider.",
+      "Though an 'Outsider' you may be, but with every traversal of our territories we find ourselves a little stronger. Your presence is most permitted, and is warranted again.",
+      "Welcome again, Outsider. You may one day be Amongst the Spine, but that day is not today. The future you can have is still out there, held in the balance of the ever burdensome present. Tread carefully across all potentialities.",
+      "The Unbent would like to see you corded Amongst the Spine. An Outsider you will always be, but when we herald ourselves the true rulers of the Wayback, you've little else place to be but by our side. Let us continue securing that future.",
+      "We cannot ascertain if Corlain is on the outs with Frankie Sallustio, or if you, Outsider, are so on the outs that you require the help of an unskilled peasant.",
+      "We are pleased to see Weiwu join your service. Fear not for his health: if he dies, he dies. All Amongst the Spine are honored to fight in the name of the Wayback's true rulers.",
+      "Murdock is little more than the discarded remains of what was once a formidable security detail. We are not sure which is more pathetic: that she has been cast away to work for you, Outsider, or that you yourself are in need of her services in the first place.",
+      "You have our sympathies for the status of your ship, and our disdain for your relationship with the Planetary Jingwei. If the fire and flame did not learn you of it, your TCR will not be coming here. So it is: the Wayback belongs to the Backbone. Proceed accordingly, Outsider."
+    ]
+  },
+  {
+    "name": "operation_intros.dice",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation_intros.dice",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "CustomConditions": [
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_CORLAIN = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1000000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Treat Mr. Corlain well, Marine, he means… well, he means very little to me, but a piper like him going outs-and-abouts is certainly inspiring to the pile of filth he wormed free of.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_WEIWU = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1000001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "The Backbone has their claws in you, eh? \"Spear of the Spine\" - ha! ZB sells some of those, don't they? Is he also made of silicon and v-v-v-vibrates?",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_MURDOCK = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1000002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Murdock? Last I heard she'd lost her arm and her minerals. Guess stuffing her into some hardware can 'patch' all that right up, eh?",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "FACTION_DICE_OPS_FINISHED = 0 & OPERATIONS_FINISHED < 5",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1000003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Well, hello there, Marine. You cut quite the figure, I must say. A bit of, hmmm, aesthetic whiplash compared to that screaming inferno you call a ship. Not exactly beginner’s luck if your first roll into the Wayback comes up snake eyes, eh? But don’t take me for a fool: I know the TCR doesn’t make bets it can lose. Let us work together, you and I. Get close. Bond a little. Maybe put a couple holes in the right people. See where our desires intersect. You know, be old-fashioned.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 4294967316,
+        "Repeatable": 1
+      }
+    ],
+    "ConditionSettings": [
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967297,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967300,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 0,
+        "Repeatable": 0
+      }
+    ],
+    "Generic": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Chop chop, my little Marine, we've work for you to hop on.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "We've affairs to see to, Marine. Business, affairs, that is. Unless… no, no, business only still.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Sweet seeing you again, Marine. Let us you and I get down to… business.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Was beginning to worry you found something new to play with, Marine. Hurry along now, we've business to attend to.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "1004",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Now there's my strapping green Marine. Let's see what you and your boys and girls can do.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FailedLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "2000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Despite your recent failings, you're still the only gun around worth hiring, Marine. Let's conduct business.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "2001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Your last operation didn't go so well. Why not try and roll the dice again, Marine.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "2002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "When it comes to killing, there's no such thing as good money after bad. Don't let your past fuckups keep you from trying again, my dear Marine.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "2003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Aww, so you fumbled the bag last time out? Who cares? Give Dice another roll.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FailedManyOpsInRow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "3000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "The amount of times you fail and find work is, frankly, impressive. And now, most incredibly, work is to be offered again.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "3001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Do you know how sexy you are stumbling around the Wayback like this? By all means, my prideful green man, keep trying.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "3002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Surely your Momma told you the sun wouldn't always shine? This is the Wayback, Marine, a system of redos and retries, no matter how big of a fuckup you are.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "3003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "You lay in bed at night, scared of your long series of fuckups? Getting fat and old, stuck in this shitass system? Well fear not, my constantly-failing-Marine, this is Dice, and we reward rerolls.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "SucceededLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "4000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "My benefactors still see in you someone worth keeping on the payroll, so to speak. For your consideration.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "4001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Luck is earned, and you've earned it well, Marine. Keep those winnings going with us on Dice.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "4002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "I love it when you win, Marine. My benefactors would very much like to see your 'ways' here on Dice.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "4003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "I promise, Marine, the women of the Wayback see a future with you. My–benefactors, they do, too. Now prove it.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "SucceededManyOpsInRow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "5000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Fare tredici, Marine. Business is always open for a winner like you.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "5001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "I – and my benefactors – are most impressed with all your success, Marine. Please apply your sexy green men to what ails us here on Dice.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "5002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Come out of the party cave, Marine. I know you've been drinking to your success, working out that tight bod of yours, but it's time to work again.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "5003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Just how many times do you say: \"I will\" to requests? Are there any requests to which you'd say \"I do\"? Ah, I'm ahead of my skis again. Clap your handsome eyes on this opportunity, Marine.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FoughtThereLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "6000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Back again so soon? I, for one, am not surprised. To business, my little Marine.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "6001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "I suppose you're not back again for the casinos, hm? No? You're no fun. Here's what my benefactors have in mind.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "6002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Another venture, Marine? My benefactors have something lined up… as do I. I suppose you'll have to get to theirs first, unfortunately.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "6003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Seems dreams do come true: a man willing to stick around! Oh I know you're here for what my benefactors have in mind, but let a gal dream a little, will ya?",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "6004",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Another round, Marine? Your interest in me – and, ehem, my benefactors – is most curious. To business again.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetLow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "7000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "This burgeoning 'Menace' has my benefactors uneasy, Marine. Do something about it.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "7001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "My benefactors, and myself, are quite concerned with this 'Menace.' We've located a number of them and would prefer you handle it.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "7002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "I'm always up for trying new things, but this Menace is a little too extreme for my tastes. Handle it, Marine, before matters get out of hand.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetMid": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "8000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine, the Menace is being located all over Dice. I – my benefactors would like you to act immediately.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "8001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Put the showmanship and gaming aside, Marine. This is a matter of supreme importance: the Menace's presence on Dice is growing and we need it stopped immediately.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "8002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Colonies going dark, casinos not making their dropoffs. The Menace is not playing games, Marine. HANDLE IT.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetHigh": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "9000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Next time we talk, Marine, I might be looking like one of those things. Do your fucking job.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "9001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Would you want me looking like a Construct? Rhetorical question, Marine! This is what my benefactors got, and what we all need.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "9002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "If th-they captured me, do you think they'd know what they got their hands on? Or w-would they make me look like all the rest?",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevel3": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "10000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Do you feel it, Marine? A sense of dizziness? A tinge in the belly, somewhere between an ache and a pleasant sensation? Oh, you can hide your feelings, but not your blushing. May this relationship between us, you and Dice that is, continue.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevel6": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "11000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "My benefactors warned me off of you, Marine. They thought our relationship too connected, too unprofessional. But what do they know? What are they even speaking of, seeing as how we are so far apart, even now… but perhaps one day we'll become closer, no? Let's take another step to see just how close we can become.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevelMax": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.dice",
+          "m_Index": "12000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Full trust with my beneficiaries is quite the accomplishment, Marine. As for you and I… we're something too, aren't we? Continue completing tasks on behalf of Dice and perhaps one day, when all this blows over, you and I can see about making our time in the Wayback a touch more special...",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Chop chop, my little Marine, we've work for you to hop on.",
+      "We've affairs to see to, Marine. Business, affairs, that is. Unless… no, no, business only still.",
+      "Sweet seeing you again, Marine. Let us you and I get down to… business.",
+      "Was beginning to worry you found something new to play with, Marine. Hurry along now, we've business to attend to.",
+      "Now there's my strapping green Marine. Let's see what you and your boys and girls can do.",
+      "Despite your recent failings, you're still the only gun around worth hiring, Marine. Let's conduct business.",
+      "Your last operation didn't go so well. Why not try and roll the dice again, Marine.",
+      "When it comes to killing, there's no such thing as good money after bad. Don't let your past fuckups keep you from trying again, my dear Marine.",
+      "Aww, so you fumbled the bag last time out? Who cares? Give Dice another roll.",
+      "The amount of times you fail and find work is, frankly, impressive. And now, most incredibly, work is to be offered again.",
+      "Do you know how sexy you are stumbling around the Wayback like this? By all means, my prideful green man, keep trying.",
+      "Surely your Momma told you the sun wouldn't always shine? This is the Wayback, Marine, a system of redos and retries, no matter how big of a fuckup you are.",
+      "You lay in bed at night, scared of your long series of fuckups? Getting fat and old, stuck in this shitass system? Well fear not, my constantly-failing-Marine, this is Dice, and we reward rerolls.",
+      "My benefactors still see in you someone worth keeping on the payroll, so to speak. For your consideration.",
+      "Luck is earned, and you've earned it well, Marine. Keep those winnings going with us on Dice.",
+      "I love it when you win, Marine. My benefactors would very much like to see your 'ways' here on Dice.",
+      "I promise, Marine, the women of the Wayback see a future with you. My–benefactors, they do, too. Now prove it.",
+      "Fare tredici, Marine. Business is always open for a winner like you.",
+      "I – and my benefactors – are most impressed with all your success, Marine. Please apply your sexy green men to what ails us here on Dice.",
+      "Come out of the party cave, Marine. I know you've been drinking to your success, working out that tight bod of yours, but it's time to work again.",
+      "Just how many times do you say: \"I will\" to requests? Are there any requests to which you'd say \"I do\"? Ah, I'm ahead of my skis again. Clap your handsome eyes on this opportunity, Marine.",
+      "Back again so soon? I, for one, am not surprised. To business, my little Marine.",
+      "I suppose you're not back again for the casinos, hm? No? You're no fun. Here's what my benefactors have in mind.",
+      "Another venture, Marine? My benefactors have something lined up… as do I. I suppose you'll have to get to theirs first, unfortunately.",
+      "Seems dreams do come true: a man willing to stick around! Oh I know you're here for what my benefactors have in mind, but let a gal dream a little, will ya?",
+      "Another round, Marine? Your interest in me – and, ehem, my benefactors – is most curious. To business again.",
+      "This burgeoning 'Menace' has my benefactors uneasy, Marine. Do something about it.",
+      "My benefactors, and myself, are quite concerned with this 'Menace.' We've located a number of them and would prefer you handle it.",
+      "I'm always up for trying new things, but this Menace is a little too extreme for my tastes. Handle it, Marine, before matters get out of hand.",
+      "Marine, the Menace is being located all over Dice. I – my benefactors would like you to act immediately.",
+      "Put the showmanship and gaming aside, Marine. This is a matter of supreme importance: the Menace's presence on Dice is growing and we need it stopped immediately.",
+      "Colonies going dark, casinos not making their dropoffs. The Menace is not playing games, Marine. HANDLE IT.",
+      "Next time we talk, Marine, I might be looking like one of those things. Do your fucking job.",
+      "Would you want me looking like a Construct? Rhetorical question, Marine! This is what my benefactors got, and what we all need.",
+      "If th-they captured me, do you think they'd know what they got their hands on? Or w-would they make me look like all the rest?",
+      "Do you feel it, Marine? A sense of dizziness? A tinge in the belly, somewhere between an ache and a pleasant sensation? Oh, you can hide your feelings, but not your blushing. May this relationship between us, you and Dice that is, continue.",
+      "My benefactors warned me off of you, Marine. They thought our relationship too connected, too unprofessional. But what do they know? What are they even speaking of, seeing as how we are so far apart, even now… but perhaps one day we'll become closer, no? Let's take another step to see just how close we can become.",
+      "Full trust with my beneficiaries is quite the accomplishment, Marine. As for you and I… we're something too, aren't we? Continue completing tasks on behalf of Dice and perhaps one day, when all this blows over, you and I can see about making our time in the Wayback a touch more special...",
+      "Treat Mr. Corlain well, Marine, he means… well, he means very little to me, but a piper like him going outs-and-abouts is certainly inspiring to the pile of filth he wormed free of.",
+      "The Backbone has their claws in you, eh? \"Spear of the Spine\" - ha! ZB sells some of those, don't they? Is he also made of silicon and v-v-v-vibrates?",
+      "Murdock? Last I heard she'd lost her arm and her minerals. Guess stuffing her into some hardware can 'patch' all that right up, eh?",
+      "Well, hello there, Marine. You cut quite the figure, I must say. A bit of, hmmm, aesthetic whiplash compared to that screaming inferno you call a ship. Not exactly beginner’s luck if your first roll into the Wayback comes up snake eyes, eh? But don’t take me for a fool: I know the TCR doesn’t make bets it can lose. Let us work together, you and I. Get close. Bond a little. Maybe put a couple holes in the right people. See where our desires intersect. You know, be old-fashioned."
+    ]
+  },
+  {
+    "name": "operation_intros.zaynbeecher",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation_intros.zaynbeecher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "CustomConditions": [
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_CORLAIN = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1000000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "The Board finds the hiring of Harlan Corlain to be a non-interest. Surely a man from Dice's \"pipes\" is of little value, but do not let our analyses bother you. Our actual interests, however, are still most certainly present.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_WEIWU = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1000001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "(One-sided decrypted phone message.)\n \n- Sir, the tekkers have a unit from the Backbone.\n- Spear of the Spine.\n- Yes sir, Spear of the Spine.\n- No sir.\n- No sir, I don't know if they consulted a marketing team.\n- Yes sir, it is a silly name.\n- No sir, I won't say that publicly.\n- Yes sir, continuing work with the tekkers, yes sir.\n\n(End of message)",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "LEADER_STATUS_MURDOCK = 3",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1000002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Despite her appearance, Murdock is not \"damaged goods.\" We always look after our best employees and expect you to do the same in return, Marine.\n\nNow, onto business:",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 10,
+        "Repeatable": 0
+      },
+      {
+        "Comment": "",
+        "Condition": {
+          "ExpressionStr": "FACTION_ZBC_OPS_FINISHED = 0 & OPERATIONS_FINISHED < 5",
+          "AutoCompleteSuggestions": []
+        },
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1000003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\n\nTruly, the Impetus is like a penny in a fountain: good luck will spring from its presence here in the waters of the Wayback. If interested, we have many strong speculations that need pursuing. May your feathers find the ink of the world – and peruse our newest catalogue of product!\n\nYours truly,\n \nBoard of Zayn-Beecher",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Priority": 4294967316,
+        "Repeatable": 1
+      }
+    ],
+    "ConditionSettings": [
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967299,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967297,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967298,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 4294967300,
+        "Repeatable": 1
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 2,
+        "Repeatable": 0
+      },
+      {
+        "Priority": 0,
+        "Repeatable": 0
+      }
+    ],
+    "Generic": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n The relationship between us can always be strengthened. Let us see to it.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n Opportunities await! Click here, Dear ($Customer_FName$).",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n Please see attached inquiry.\r\n\r\nDo NOT place in Spam folder.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n It is with great honor that we extend this task to you. Please see attached.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "1004",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n A proposal for your consideration.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FailedLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "2000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n We bake failure into our forecasts. Hopefully it does not happen again, but we can only cross our fingers in regards to your performances. Perhaps a moment of redemption for you is at hand…",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "2001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n Most unfortunate what happened last time. Let us not repeat it.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "2002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n Let us not focus on what happened last time. Let us strive to do better. The Board wishes only to see you succeed in all your endeavors.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "2003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n Failures like your last operation are a part of our forecasts for you, do not take it to heart.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FailedManyOpsInRow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "3000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n The forecasts aren't even necessary, your lackluster performance speaks for itself – and repeatedly so. That said, perhaps you can try and amend the projections this time around…",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "3001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n You are exceeding our negative projections. Please, if you can, reverse course on this unfortunate trajectory of failure after failure.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "3002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n The Board only wishes to see you succeed. So many failures is a disappointment, but we still believe in your capabilities as a freelancer.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "3003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n The Board has insured your existence in the Wayback. Do not let the threat of failure, and our disappointment, linger over you. We are unbothered by your distinct lack of triumph.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "SucceededLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "4000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n Congratulations on your last outing. We are more than happy to oblige a meshing of shared interests again…",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "4001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n The Board would like to offer you a role in continuing your successes here in the Wayback.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "4002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n We would hazard against hiring of Firan Reach members. They refuse to accept the situation of the Wayback and are thus opportunistic interlocutors at best. All the same...",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "4003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n We can see the value in your core competencies and humbly invite you to the handling of this priority item.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "SucceededManyOpsInRow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "5000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n The Board is most impressed. Please, continue meeting our forecasts…",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "5001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n You are exceeding all forecasts. One success after another. Please, continue. Important information enclosed.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "5002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n You are very much in the black. Surprising, for someone so new to the Wayback…\r\n \r\n Important information enclosed.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "5003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n This is merely a quick note about your successes: we'd like to see more.\r\n \r\n Pertinent information has been attached.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "FoughtThereLastOp": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "6000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations again, Marine.\r\n \r\n Good to see you back so soon. Please see an operation we have included in our forecasts…",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "6001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations again, Marine.\r\n \r\n The Board is pleased to have your return. Once again, please see attachment.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "6002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations again, Marine.\r\n \r\n Only Zayn-Beecher's most valued customers see to us more than you! Please see attached.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "6003",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations again, Marine.\r\n \r\n We are glad to see helping Zayn-Beecher is well within your wheelhouse. Please see attached for new deliverables.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "6004",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n The security teams have given The Board notes about your persistent presence. Do not be alarmed: it is only routine. We appreciate your attitude toward helping us. Please see the next operation that is baked into our forecasts.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetLow": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "7000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n The Menace has made its presence known on Rhakar. Let us go to the details…",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "7001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n We are studying the Menace closely, but a few of its number are now proving to be a military-threat. Please take of this.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "7002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n A few of ours have been killed while trying to observe the Menace. We do not find these particular specimens worth studying any longer and want them removed.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetMid": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "8000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n The Menace's presence has grown stronger. If you would please kindly address our forecasts A-S-A-P.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "8001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n We need an immediate Deep Dive on the Menace threat. We will do the studying, you handle security measures.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "8002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Marine.\r\n \r\n At this juncture, our researchers refuse to even engage in their jobs with studying the Menace. While we take them aside for HR relations, we'll unfortunately need you to see to this Menace and remove it for the time being.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "MenaceOnPlanetHigh": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "9000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Mrinea, pleas s3e to our revcent projections concenring the Menace in on our planet, Rhakar cannot standaleno vs. this threat, read it, ASAP, please, THANK YOU. P.s. ASAP-ASAP ,.)) this means, as soon as possible!",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "9001",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "AS PER OUR LAST EMAIL, WHIHCH YOU MAY ORMAYT NOT HAVE GOTTEN, THE MENACE REQUIRES )))immediate((( DESTRUCTION.\r\n \r\n DO NOT 'CIRCKLE BACKL TO US', MAREN, THIS IS IMPORTANT. HANDLE IT, ASAP.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      },
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "9002",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "HIGH PRIO ACTION ITEM:",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevel3": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "10000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Salutations, Marine.\r\n \r\n If you were an employee, you would be promoted. But you are not. We give you thanks without formal business connections nor any tax burdens to speak of. Please do not respond to these niceties for the sake of our accountants and lawyers. Instead, direct your attention to this data packet.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevel6": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "11000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Hello, janitor.\r\n \r\n While your decades spent with Zayn-Beecher have been most appreciated, we regret to inform you that you are being downsized. Your separation-packet will be mailed. Do not return to the offices as your entrance rights have been revoked.\r\n \r\n Enjoy your weekend!",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "TrustLevelMax": [
+      {
+        "Text": {
+          "m_Category": 11,
+          "m_Id": "operation_intros.zaynbeecher",
+          "m_Index": "12000",
+          "m_CategoryName": "Operations",
+          "m_FieldName": "IntroText",
+          "m_DefaultTranslation": "Apologies, Marine.\r\n \r\n We now realize one of our automated systems sent you the wrong email some time ago. Here at Zayn-Beecher, we pride ourselves on taking care of employees and freelancers alike. Your dedication to service has not gone unnoticed, and few in the Wayback can claim to be atop of the freelance-pyramid as you are.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        }
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Salutations, Marine.\r\n \r\n The relationship between us can always be strengthened. Let us see to it.",
+      "Salutations, Marine.\r\n \r\n Opportunities await! Click here, Dear ($Customer_FName$).",
+      "Salutations, Marine.\r\n \r\n Please see attached inquiry.\r\n\r\nDo NOT place in Spam folder.",
+      "Salutations, Marine.\r\n \r\n It is with great honor that we extend this task to you. Please see attached.",
+      "Salutations, Marine.\r\n \r\n A proposal for your consideration.",
+      "Marine.\r\n \r\n We bake failure into our forecasts. Hopefully it does not happen again, but we can only cross our fingers in regards to your performances. Perhaps a moment of redemption for you is at hand…",
+      "Marine.\r\n \r\n Most unfortunate what happened last time. Let us not repeat it.",
+      "Marine.\r\n \r\n Let us not focus on what happened last time. Let us strive to do better. The Board wishes only to see you succeed in all your endeavors.",
+      "Marine.\r\n \r\n Failures like your last operation are a part of our forecasts for you, do not take it to heart.",
+      "Marine.\r\n \r\n The forecasts aren't even necessary, your lackluster performance speaks for itself – and repeatedly so. That said, perhaps you can try and amend the projections this time around…",
+      "Marine.\r\n \r\n You are exceeding our negative projections. Please, if you can, reverse course on this unfortunate trajectory of failure after failure.",
+      "Marine.\r\n \r\n The Board only wishes to see you succeed. So many failures is a disappointment, but we still believe in your capabilities as a freelancer.",
+      "Marine.\r\n \r\n The Board has insured your existence in the Wayback. Do not let the threat of failure, and our disappointment, linger over you. We are unbothered by your distinct lack of triumph.",
+      "Salutations, Marine.\r\n \r\n Congratulations on your last outing. We are more than happy to oblige a meshing of shared interests again…",
+      "Salutations, Marine.\r\n \r\n The Board would like to offer you a role in continuing your successes here in the Wayback.",
+      "Salutations, Marine.\r\n \r\n We would hazard against hiring of Firan Reach members. They refuse to accept the situation of the Wayback and are thus opportunistic interlocutors at best. All the same...",
+      "Salutations, Marine.\r\n \r\n We can see the value in your core competencies and humbly invite you to the handling of this priority item.",
+      "Salutations, Marine.\r\n \r\n The Board is most impressed. Please, continue meeting our forecasts…",
+      "Salutations, Marine.\r\n \r\n You are exceeding all forecasts. One success after another. Please, continue. Important information enclosed.",
+      "Salutations, Marine.\r\n \r\n You are very much in the black. Surprising, for someone so new to the Wayback…\r\n \r\n Important information enclosed.",
+      "Salutations, Marine.\r\n \r\n This is merely a quick note about your successes: we'd like to see more.\r\n \r\n Pertinent information has been attached.",
+      "Salutations again, Marine.\r\n \r\n Good to see you back so soon. Please see an operation we have included in our forecasts…",
+      "Salutations again, Marine.\r\n \r\n The Board is pleased to have your return. Once again, please see attachment.",
+      "Salutations again, Marine.\r\n \r\n Only Zayn-Beecher's most valued customers see to us more than you! Please see attached.",
+      "Salutations again, Marine.\r\n \r\n We are glad to see helping Zayn-Beecher is well within your wheelhouse. Please see attached for new deliverables.",
+      "Marine.\r\n \r\n The security teams have given The Board notes about your persistent presence. Do not be alarmed: it is only routine. We appreciate your attitude toward helping us. Please see the next operation that is baked into our forecasts.",
+      "Salutations, Marine.\r\n \r\n The Menace has made its presence known on Rhakar. Let us go to the details…",
+      "Salutations, Marine.\r\n \r\n We are studying the Menace closely, but a few of its number are now proving to be a military-threat. Please take of this.",
+      "Salutations, Marine.\r\n \r\n A few of ours have been killed while trying to observe the Menace. We do not find these particular specimens worth studying any longer and want them removed.",
+      "Marine.\r\n \r\n The Menace's presence has grown stronger. If you would please kindly address our forecasts A-S-A-P.",
+      "Marine.\r\n \r\n We need an immediate Deep Dive on the Menace threat. We will do the studying, you handle security measures.",
+      "Marine.\r\n \r\n At this juncture, our researchers refuse to even engage in their jobs with studying the Menace. While we take them aside for HR relations, we'll unfortunately need you to see to this Menace and remove it for the time being.",
+      "Mrinea, pleas s3e to our revcent projections concenring the Menace in on our planet, Rhakar cannot standaleno vs. this threat, read it, ASAP, please, THANK YOU. P.s. ASAP-ASAP ,.)) this means, as soon as possible!",
+      "AS PER OUR LAST EMAIL, WHIHCH YOU MAY ORMAYT NOT HAVE GOTTEN, THE MENACE REQUIRES )))immediate((( DESTRUCTION.\r\n \r\n DO NOT 'CIRCKLE BACKL TO US', MAREN, THIS IS IMPORTANT. HANDLE IT, ASAP.",
+      "HIGH PRIO ACTION ITEM:",
+      "Salutations, Marine.\r\n \r\n If you were an employee, you would be promoted. But you are not. We give you thanks without formal business connections nor any tax burdens to speak of. Please do not respond to these niceties for the sake of our accountants and lawyers. Instead, direct your attention to this data packet.",
+      "Hello, janitor.\r\n \r\n While your decades spent with Zayn-Beecher have been most appreciated, we regret to inform you that you are being downsized. Your separation-packet will be mailed. Do not return to the offices as your entrance rights have been revoked.\r\n \r\n Enjoy your weekend!",
+      "Apologies, Marine.\r\n \r\n We now realize one of our automated systems sent you the wrong email some time ago. Here at Zayn-Beecher, we pride ourselves on taking care of employees and freelancers alike. Your dedication to service has not gone unnoticed, and few in the Wayback can claim to be atop of the freelance-pyramid as you are.",
+      "The Board finds the hiring of Harlan Corlain to be a non-interest. Surely a man from Dice's \"pipes\" is of little value, but do not let our analyses bother you. Our actual interests, however, are still most certainly present.",
+      "(One-sided decrypted phone message.)\n \n- Sir, the tekkers have a unit from the Backbone.\n- Spear of the Spine.\n- Yes sir, Spear of the Spine.\n- No sir.\n- No sir, I don't know if they consulted a marketing team.\n- Yes sir, it is a silly name.\n- No sir, I won't say that publicly.\n- Yes sir, continuing work with the tekkers, yes sir.\n\n(End of message)",
+      "Despite her appearance, Murdock is not \"damaged goods.\" We always look after our best employees and expect you to do the same in return, Marine.\n\nNow, onto business:",
+      "Salutations, Marine.\n\nTruly, the Impetus is like a penny in a fountain: good luck will spring from its presence here in the waters of the Wayback. If interested, we have many strong speculations that need pursuing. May your feathers find the ink of the world – and peruse our newest catalogue of product!\n\nYours truly,\n \nBoard of Zayn-Beecher"
+    ]
+  }
+]

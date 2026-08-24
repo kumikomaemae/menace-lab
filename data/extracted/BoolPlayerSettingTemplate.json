@@ -1,0 +1,212 @@
+[
+  {
+    "name": "audio_disable_idle_vehicle_sounds",
+    "Type": 13,
+    "DefaultValue": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_disable_idle_vehicle_sounds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Disable Idle Vehicle Sounds",
+    "m_LocalizedStrings": [
+      "Disable Idle Vehicle Sounds"
+    ]
+  },
+  {
+    "name": "audio_mute_in_background",
+    "Type": 0,
+    "DefaultValue": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_mute_in_background",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mute In Background",
+    "m_LocalizedStrings": [
+      "Mute In Background"
+    ]
+  },
+  {
+    "name": "controls_cam_mouse_wheel_zoom",
+    "Type": 1,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_mouse_wheel_zoom",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mouse Wheel Zoom",
+    "m_LocalizedStrings": [
+      "Mouse Wheel Zoom"
+    ]
+  },
+  {
+    "name": "controls_keep_skill_selected_if_still_usable",
+    "Type": 2,
+    "DefaultValue": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_keep_skill_selected_if_still_usable",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Keep Skills Selected If Still Usable",
+    "m_LocalizedStrings": [
+      "Keep Skills Selected If Still Usable"
+    ]
+  },
+  {
+    "name": "dev_auto_camera_focus",
+    "Type": 5,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_auto_camera_focus",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Auto Camera Focus",
+    "m_LocalizedStrings": [
+      "Auto Camera Focus"
+    ]
+  },
+  {
+    "name": "dev_auto_pause_after_player_turn",
+    "Type": 6,
+    "DefaultValue": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_auto_pause_after_player_turn",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Auto Pause After Player Turn",
+    "m_LocalizedStrings": [
+      "Auto Pause After Player Turn"
+    ]
+  },
+  {
+    "name": "display_vsync",
+    "Type": 3,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "display_vsync",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "VSync",
+    "m_LocalizedStrings": [
+      "VSync"
+    ]
+  },
+  {
+    "name": "general_allow_movement_while_deployed",
+    "Type": 11,
+    "DefaultValue": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_allow_movement_while_deployed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Allow Movement while Deployed",
+    "m_LocalizedStrings": [
+      "Allow Movement while Deployed"
+    ]
+  },
+  {
+    "name": "general_end_turn_on_low_ap",
+    "Type": 10,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_end_turn_on_low_ap",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Auto end turns",
+    "m_LocalizedStrings": [
+      "Auto end turns"
+    ]
+  },
+  {
+    "name": "general_end_turn_on_select",
+    "Type": 8,
+    "DefaultValue": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_end_turn_on_select",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "End turn on selecting unit",
+    "m_LocalizedStrings": [
+      "End turn on selecting unit"
+    ]
+  },
+  {
+    "name": "general_show_movement_range",
+    "Type": 9,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_show_movement_range",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Show Movement Range",
+    "m_LocalizedStrings": [
+      "Show Movement Range"
+    ]
+  },
+  {
+    "name": "general_show_unique_leader_heads",
+    "Type": 4,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_show_unique_leader_heads",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Show Unique Leader Heads",
+    "m_LocalizedStrings": [
+      "Show Unique Leader Heads"
+    ]
+  },
+  {
+    "name": "general_stop_movement_on_enemy_sighted",
+    "Type": 7,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_stop_movement_on_enemy_sighted",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Stop Movement On Enemy Sighted",
+    "m_LocalizedStrings": [
+      "Stop Movement On Enemy Sighted"
+    ]
+  },
+  {
+    "name": "general_subtitles",
+    "Type": 12,
+    "DefaultValue": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_subtitles",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Subtitles",
+    "m_LocalizedStrings": [
+      "Subtitles"
+    ]
+  },
+  {
+    "name": "graphics_additional_shadows",
+    "Type": 14,
+    "DefaultValue": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_additional_shadows",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Additional Shadows",
+    "m_LocalizedStrings": [
+      "Additional Shadows"
+    ]
+  }
+]

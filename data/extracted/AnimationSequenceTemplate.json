@@ -1,0 +1,65 @@
+[
+  {
+    "name": "dropship.aggressive_flyover",
+    "HasRandomRotation": true,
+    "MinRandomAngle": 0.0,
+    "MaxRandomAngle": 0.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "dropship.aggressive_flyover",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Prefab": "pv.dropship_show_of_force",
+    "Phases": [
+      "(BaseAnimationPhase)",
+      "(BaseAnimationPhase)"
+    ]
+  },
+  {
+    "name": "dropship.landing",
+    "HasRandomRotation": true,
+    "MinRandomAngle": -45.0,
+    "MaxRandomAngle": 45.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "dropship.landing",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Prefab": "p.dropship",
+    "Phases": [
+      "(BaseAnimationPhase)"
+    ]
+  },
+  {
+    "name": "dropship.mission_start",
+    "HasRandomRotation": true,
+    "MinRandomAngle": -45.0,
+    "MaxRandomAngle": 45.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "dropship.mission_start",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Prefab": "p.dropship",
+    "Phases": [
+      "(BaseAnimationPhase)",
+      "(BaseAnimationPhase)"
+    ]
+  },
+  {
+    "name": "dropship.start_in_air",
+    "HasRandomRotation": true,
+    "MinRandomAngle": -45.0,
+    "MaxRandomAngle": 45.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "dropship.start_in_air",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Prefab": "p.dropship",
+    "Phases": [
+      "(BaseAnimationPhase)",
+      "(BaseAnimationPhase)"
+    ]
+  }
+]

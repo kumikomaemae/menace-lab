@@ -1,0 +1,173 @@
+[
+  {
+    "name": "mission_poi.admin_center",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.admin_center",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Admin Center",
+    "Description": "The civil administration center of the settlement. Head here and get in touch with local authorities about the situation.",
+    "DisplayDescription": "The civil administration center of the settlement. Head here and get in touch with local authorities about the situation.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_capture_132x132",
+    "m_LocalizedStrings": [
+      "Admin Center",
+      "The civil administration center of the settlement. Head here and get in touch with local authorities about the situation."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.capture_primary",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.capture_primary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Capture",
+    "Description": "Move friendly units into the designated zone. Enemies in the zone will reduce the capture rate.",
+    "DisplayDescription": "Move friendly units into the designated zone. Enemies in the zone will reduce the capture rate.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_capture_132x132",
+    "m_LocalizedStrings": [
+      "Capture",
+      "Move friendly units into the designated zone. Enemies in the zone will reduce the capture rate."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.destroy_primary",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.destroy_primary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Destroy",
+    "Description": "Destroy the designated unit or structure.",
+    "DisplayDescription": "Destroy the designated unit or structure.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_destroy_132x132",
+    "m_LocalizedStrings": [
+      "Destroy",
+      "Destroy the designated unit or structure."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.evacuate_primary",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.evacuate_primary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Evacuate",
+    "Description": "Move all units into the evac zone.",
+    "DisplayDescription": "Move all units into the evac zone.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_capture_132x132",
+    "m_LocalizedStrings": [
+      "Evacuate",
+      "Move all units into the evac zone."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.hold_ground_primary",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.hold_ground_primary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Defend",
+    "Description": "Make sure no active enemy units are in the designated zone.",
+    "DisplayDescription": "Make sure no active enemy units are in the designated zone.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_defend_132x132",
+    "m_LocalizedStrings": [
+      "Defend",
+      "Make sure no active enemy units are in the designated zone."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.investigate",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.investigate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Investigate",
+    "Description": "Scans show smoke, large heat signatures and structural damages. Deploy and investigate.",
+    "DisplayDescription": "Scans show smoke, large heat signatures and structural damages. Deploy and investigate.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_capture_132x132",
+    "m_LocalizedStrings": [
+      "Investigate",
+      "Scans show smoke, large heat signatures and structural damages. Deploy and investigate."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.recover_primary",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.recover_primary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Recover",
+    "Description": "Move a squad to the object to pick it up, then take it into the designated zone.",
+    "DisplayDescription": "Move a squad to the object to pick it up, then take it into the designated zone.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_capture_132x132",
+    "m_LocalizedStrings": [
+      "Recover",
+      "Move a squad to the object to pick it up, then take it into the designated zone."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.rescue_primary",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.rescue_primary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rescue",
+    "Description": "Get close to the target unit, take it over and move it into the evac zone.",
+    "DisplayDescription": "Get close to the target unit, take it over and move it into the evac zone.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_capture_132x132",
+    "m_LocalizedStrings": [
+      "Rescue",
+      "Get close to the target unit, take it over and move it into the evac zone."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mission_poi.sabotage_primary",
+    "Type": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_poi.sabotage_primary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Sabotage",
+    "Description": "Move an infantry unit close to the target and use the \"Sabotage\" skill.",
+    "DisplayDescription": "Move an infantry unit close to the target and use the \"Sabotage\" skill.",
+    "HasIcon": true,
+    "IconAssetName": "objective_marker_attack_132x132",
+    "m_LocalizedStrings": [
+      "Sabotage",
+      "Move an infantry unit close to the target and use the \"Sabotage\" skill."
+    ],
+    "Icon": null
+  }
+]

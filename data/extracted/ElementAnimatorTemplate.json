@@ -1,0 +1,1495 @@
+[
+  {
+    "name": "animator.alien_01",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 1,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.alien_01_big",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.15
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.2
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 2,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": true,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.alien_01_blaster_bug",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.15
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.2
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 2,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": true,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.alien_bombardier",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.15
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.2
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 2,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.alien_dragonfly",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.6,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.175
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.015,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 180.0,
+    "Aiming": true,
+    "AimSpeed": 160.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_boomer",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.6,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.19
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": true,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 160.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_carrier",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.6,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.175
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 3,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.015,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 180.0,
+    "Aiming": false,
+    "AimSpeed": 160.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_gunslinger",
+    "SpeedBlendTime": 0.33,
+    "StanceDelay": 0.261,
+    "DisableDelay": 0.209,
+    "MovementStanceDelay": 0.5,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_skirmisher",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.5,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.3
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_soldier",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.2
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.15
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_stalker",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.5,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.3
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 100000.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_strider",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.6,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.175
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 3,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.015,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 180.0,
+    "Aiming": true,
+    "AimSpeed": 160.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.construct_worker",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 2.5,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.3
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.generic",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 0,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": false,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": false,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.guncrawler",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": false,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": true,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": false,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.hoverbomb",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.6,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.175
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 3,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.015,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 180.0,
+    "Aiming": true,
+    "AimSpeed": 160.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": true,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.human",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.6,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.175
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": true,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 160.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": true,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.human_ai",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.4,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 0.6,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.175
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": true,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 640.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": true,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": [
+      {
+        "Type": 3,
+        "Name": "z_PlayRateMultiplierAimTurn",
+        "Value": "10"
+      },
+      {
+        "Type": 3,
+        "Name": "z_PlayRateMultiplierAimTurnCrouched",
+        "Value": "10"
+      }
+    ]
+  },
+  {
+    "name": "animator.sentry_turret",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 2,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": false,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": [
+      {
+        "Type": 3,
+        "Name": "LC_IdleAddPlay",
+        "Value": "1"
+      }
+    ]
+  },
+  {
+    "name": "animator.sentry_turret_radar",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 2,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": false,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": [
+      {
+        "Type": 3,
+        "Name": "LC_Thickness",
+        "Value": "0"
+      },
+      {
+        "Type": 3,
+        "Name": "LC_Extendness",
+        "Value": "1"
+      },
+      {
+        "Type": 3,
+        "Name": "LC_Narrowness",
+        "Value": "1"
+      },
+      {
+        "Type": 1,
+        "Name": "PickExtendedDestroyedAnim",
+        "Value": "True"
+      },
+      {
+        "Type": 3,
+        "Name": "LC_IdleAddPlay",
+        "Value": "0"
+      }
+    ]
+  },
+  {
+    "name": "animator.skybot",
+    "SpeedBlendTime": 0.15,
+    "StanceDelay": 0.6,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.175
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.25
+    },
+    "DeathBehaviour": 3,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": true,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": false,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.015,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 180.0,
+    "Aiming": true,
+    "AimSpeed": 160.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": true,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.vehicle_carrier",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 0,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": true,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 30.0,
+    "Aiming": true,
+    "AimSpeed": 240.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.vehicle_heavy_tank",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 0,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": false,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": true,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.vehicle_mbt",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 0,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": true,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 150.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.vehicle_tank_medium",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 0,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": false,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": true,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 180.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.vehicle_truck_heavy",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 0,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": true,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 30.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.vehicle_truck_light",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 0,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": false,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": true,
+    "SteeringDirection": true,
+    "MaxClampSteeringAngle": 30.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.walker_light",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -50.0
+    },
+    "AdditionalRagdollKillImpulseArea": 2,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": true,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 70.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": true,
+    "AngleMapping": 0,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  },
+  {
+    "name": "animator.walker_medium",
+    "SpeedBlendTime": 0.05,
+    "StanceDelay": 0.5,
+    "DisableDelay": 0.1,
+    "MovementStanceDelay": 1.2,
+    "MovementDelayPerElement": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "UnderAttackResetDelay": 5.0,
+    "InitialAimDelay": {
+      "x": 0.0,
+      "y": 0.0
+    },
+    "DeathBehaviour": 1,
+    "AdditionalRagdollKillImpulse": {
+      "x": 20.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "AdditionalRagdollKillImpulseArea": 0,
+    "HitAnimations": true,
+    "RecoilOnHit": false,
+    "DisableAttachmentAnimatorsOnDeath": true,
+    "ExhaustEffects": true,
+    "NeedsLightCondition": false,
+    "HumanIK": false,
+    "LeftHandIKBlendTime": 0.2,
+    "IKHintLeftElbowOffset": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "NegativeSpeedTurns": false,
+    "SteeringDirection": false,
+    "MaxClampSteeringAngle": 15.0,
+    "Aiming": true,
+    "AimSpeed": 270.0,
+    "TurnDelay180Degree": 2.0,
+    "UseRootMotionAiming": false,
+    "AngleMapping": 1,
+    "AnimatorInPlaceTurningSpeedCurve": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "DmgToHitAnimationStrength": {
+      "m_RequiresNativeCleanup": 1
+    },
+    "InitialParameters": []
+  }
+]

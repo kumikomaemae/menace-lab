@@ -1,0 +1,226 @@
+[
+  {
+    "name": "surface_type.concrete",
+    "SurfaceType": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.concrete",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Concrete",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Concrete",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.dirt_road",
+    "SurfaceType": 13,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.dirt_road",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Dirt Road",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Dirt Road",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.earth",
+    "SurfaceType": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.earth",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Earth",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Earth",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.forest",
+    "SurfaceType": 11,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.forest",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Forest",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Forest",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.glass",
+    "SurfaceType": 10,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.glass",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Glass",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Glass",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.grass",
+    "SurfaceType": 9,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.grass",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Grass",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Grass",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.metal",
+    "SurfaceType": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.metal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Metal",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Metal",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.mud",
+    "SurfaceType": 8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.mud",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mud",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Mud",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.rock",
+    "SurfaceType": 12,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.rock",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rock",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Rock",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.ruins",
+    "SurfaceType": 6,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.ruins",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Ruins",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Ruins",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.sand",
+    "SurfaceType": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.sand",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Sand",
+    "Description": "Dry and loose sand, barren of any life.",
+    "DisplayDescription": "Dry and loose sand, barren of any life.",
+    "m_LocalizedStrings": [
+      "Sand",
+      "Dry and loose sand, barren of any life."
+    ]
+  },
+  {
+    "name": "surface_type.sand_stone",
+    "SurfaceType": 7,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.sand_stone",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Sand Stone",
+    "Description": "Firm sand stone.",
+    "DisplayDescription": "Firm sand stone.",
+    "m_LocalizedStrings": [
+      "Sand Stone",
+      "Firm sand stone."
+    ]
+  },
+  {
+    "name": "surface_type.snow",
+    "SurfaceType": 4,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.snow",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Snow",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Snow",
+      ""
+    ]
+  },
+  {
+    "name": "surface_type.water",
+    "SurfaceType": 5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "surface_type.water",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Water",
+    "Description": "",
+    "DisplayDescription": "",
+    "m_LocalizedStrings": [
+      "Water",
+      ""
+    ]
+  }
+]

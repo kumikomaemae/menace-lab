@@ -1,0 +1,44 @@
+[
+  {
+    "name": "BoolDisabled",
+    "ParameterName": "Disabled",
+    "ParameterType": 1,
+    "m_ParamHash": 0
+  },
+  {
+    "name": "BoolIsEjected",
+    "ParameterName": "IsEjected",
+    "ParameterType": 1,
+    "m_ParamHash": 0
+  },
+  {
+    "name": "IntAmmoCount",
+    "ParameterName": "AmmoCount",
+    "ParameterType": 2,
+    "m_ParamHash": 0
+  },
+  {
+    "name": "TriggerCustomSkillEffect",
+    "ParameterName": "CustomSkillEffect",
+    "ParameterType": 0,
+    "m_ParamHash": 0
+  },
+  {
+    "name": "TriggerExplosionOrderReceived",
+    "ParameterName": "ExplosionOrderReceived",
+    "ParameterType": 1,
+    "m_ParamHash": 0
+  },
+  {
+    "name": "TriggerShootSingle",
+    "ParameterName": "Shoot_Single",
+    "ParameterType": 0,
+    "m_ParamHash": 0
+  },
+  {
+    "name": "TriggerUsingJetpack",
+    "ParameterName": "UsingJetpack",
+    "ParameterType": 0,
+    "m_ParamHash": 0
+  }
+]

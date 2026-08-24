@@ -1,0 +1,68 @@
+[
+  {
+    "name": "DynamicMeshDecal",
+    "m_TotalTriangleCount": 0,
+    "m_TotalVertexCount": 0,
+    "TextureAtlasBA": "t.meshdecal_ba",
+    "TextureAtlasNGO": "t.meshdecal_ngo",
+    "StaticDecalMesh": "sm.testmeshdecal_01",
+    "MasterMaterial": "m.terrainmeshdecal_00",
+    "Decals": [
+      {
+        "Mesh": "0",
+        "Weight": 1,
+        "TargetDimensions": {
+          "x": 0.95,
+          "y": 0.68
+        },
+        "BaseScale": 1.0,
+        "MinScaleMultiplier": 8.0,
+        "MaxScaleMultiplier": 8.0
+      },
+      {
+        "Mesh": "1",
+        "Weight": 1,
+        "TargetDimensions": {
+          "x": 0.52,
+          "y": 0.46
+        },
+        "BaseScale": 1.0,
+        "MinScaleMultiplier": 8.0,
+        "MaxScaleMultiplier": 8.0
+      },
+      {
+        "Mesh": "2",
+        "Weight": 1,
+        "TargetDimensions": {
+          "x": 0.48,
+          "y": 0.59
+        },
+        "BaseScale": 1.0,
+        "MinScaleMultiplier": 8.0,
+        "MaxScaleMultiplier": 8.0
+      },
+      {
+        "Mesh": "3",
+        "Weight": 1,
+        "TargetDimensions": {
+          "x": 0.31,
+          "y": 0.32
+        },
+        "BaseScale": 1.0,
+        "MinScaleMultiplier": 8.0,
+        "MaxScaleMultiplier": 8.0
+      },
+      {
+        "Mesh": "4",
+        "Weight": 1,
+        "TargetDimensions": {
+          "x": 0.52,
+          "y": 0.83
+        },
+        "BaseScale": 1.0,
+        "MinScaleMultiplier": 8.0,
+        "MaxScaleMultiplier": 8.0
+      }
+    ]
+  }
+]

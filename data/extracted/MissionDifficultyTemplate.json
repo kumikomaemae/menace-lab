@@ -1,0 +1,87 @@
+[
+  {
+    "name": "mission_difficulty_easy",
+    "DifficultyType": 0,
+    "Skulls": 1,
+    "PromotionPointsMult": 0.75,
+    "PlayerSupplyMult": 1.0,
+    "EnemyArmyPointsMult": 0.9,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_difficulty_easy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Easy",
+    "m_LocalizedStrings": [
+      "Easy"
+    ]
+  },
+  {
+    "name": "mission_difficulty_final",
+    "DifficultyType": 3,
+    "Skulls": 2,
+    "PromotionPointsMult": 1.25,
+    "PlayerSupplyMult": 1.0,
+    "EnemyArmyPointsMult": 1.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_difficulty_final",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Final",
+    "m_LocalizedStrings": [
+      "Final"
+    ]
+  },
+  {
+    "name": "mission_difficulty_hard",
+    "DifficultyType": 2,
+    "Skulls": 3,
+    "PromotionPointsMult": 1.25,
+    "PlayerSupplyMult": 1.0,
+    "EnemyArmyPointsMult": 1.1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_difficulty_hard",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hard",
+    "m_LocalizedStrings": [
+      "Hard"
+    ]
+  },
+  {
+    "name": "mission_difficulty_normal",
+    "DifficultyType": 1,
+    "Skulls": 2,
+    "PromotionPointsMult": 1.0,
+    "PlayerSupplyMult": 1.0,
+    "EnemyArmyPointsMult": 1.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_difficulty_normal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Normal",
+    "m_LocalizedStrings": [
+      "Normal"
+    ]
+  },
+  {
+    "name": "mission_difficulty_unlimited_points",
+    "DifficultyType": 1,
+    "Skulls": 2,
+    "PromotionPointsMult": 1.25,
+    "PlayerSupplyMult": 3.0,
+    "EnemyArmyPointsMult": 1.5,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mission_difficulty_unlimited_points",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Normal",
+    "m_LocalizedStrings": [
+      "Normal"
+    ]
+  }
+]

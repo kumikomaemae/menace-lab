@@ -1,0 +1,2056 @@
+[
+  {
+    "name": "army.alien_absolute_early",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 8
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_absolute_early",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 30,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 50,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_dragonfly",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.alien_early",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 8
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_early",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_stinger",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_dragonfly",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_acid_spitter_bombardier",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_harpy",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.alien_early_reinforcements",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 8
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_early_reinforcements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 30,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_stinger",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_dragonfly",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_acid_spitter_bombardier",
+        "Weight": 6,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_harpy",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.alien_late",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 30,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_late",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 2,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_stinger",
+        "Weight": 4,
+        "WeightMultAfterPick": 0.25,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_dragonfly",
+        "Weight": 4,
+        "WeightMultAfterPick": 0.25,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened_4",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_evolved",
+        "Weight": 30,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_acid_spitter_bombardier",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_harpy",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 50
+      },
+      {
+        "Template": "enemy.alien_big_harpy_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 45
+      },
+      {
+        "Template": "enemy.alien_01_big_blaster_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 40
+      }
+    ]
+  },
+  {
+    "name": "army.alien_late_big_guys_only",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 30,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_late_big_guys_only",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened_4",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_evolved",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_queen",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 50
+      },
+      {
+        "Template": "enemy.alien_big_harpy_queen",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 45
+      },
+      {
+        "Template": "enemy.alien_01_big_blaster_queen",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 40
+      }
+    ]
+  },
+  {
+    "name": "army.alien_late_reinforcements",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 30,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_late_reinforcements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 2,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_stinger",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_dragonfly",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened_4",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_evolved",
+        "Weight": 30,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_acid_spitter_bombardier",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_harpy",
+        "Weight": 22,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_big_harpy_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_01_big_blaster_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 22
+      }
+    ]
+  },
+  {
+    "name": "army.alien_mid",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 8,
+      "y": 50
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_mid",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_stinger",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_dragonfly",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 30,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_acid_spitter_bombardier",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_harpy",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 50
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_evolved",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_big_harpy_queen",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 50
+      },
+      {
+        "Template": "enemy.alien_01_big_blaster_queen",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 50
+      }
+    ]
+  },
+  {
+    "name": "army.alien_mid_big_guys_only",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 8,
+      "y": 50
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_mid_big_guys_only",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.75,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_queen",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 50
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_evolved",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 30
+      }
+    ]
+  },
+  {
+    "name": "army.alien_mid_reinforcements",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 8,
+      "y": 50
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_mid_reinforcements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_stinger",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_dragonfly",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 30,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_acid_spitter_bombardier",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 20
+      },
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 30
+      },
+      {
+        "Template": "enemy.alien_harpy",
+        "Weight": 22,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_evolved",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 20
+      }
+    ]
+  },
+  {
+    "name": "army.alien_reinforce_blasterbugs_only",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 10,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_reinforce_blasterbugs_only",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_big_blaster_bug",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 30
+      }
+    ]
+  },
+  {
+    "name": "army.alien_reinforce_queen_only",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 15,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_reinforce_queen_only",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_big_warrior_queen",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.0010000000474974513,
+        "MaxConcurrentPctOfArmyPoints": 50
+      }
+    ]
+  },
+  {
+    "name": "army.alien_reinforce_spiderlings_only",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_reinforce_spiderlings_only",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.alien_reinforce_warriors_only",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 2,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_reinforce_warriors_only",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_big_warrior_young",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.alien_01_big_warrior_hardened",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.alien_test",
+    "FactionType": 7,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.alien_test",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.alien_wildlife",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.alien_01_small_spiderling",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.construct_first_wave",
+    "FactionType": 8,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.construct_first_wave",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.constructs",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.construct_worker_drone",
+        "Weight": 50,
+        "WeightMultAfterPick": 0.8999999761581421,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_boomer_shambler",
+        "Weight": 40,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_soldier_tier1",
+        "Weight": 40,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_guncrawler_tier1",
+        "Weight": 35,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_carrier",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.05000000074505806,
+        "MaxConcurrentPctOfArmyPoints": 25
+      },
+      {
+        "Template": "enemy.construct_skirmisher",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.10000000149011612,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.construct_first_wave_reinforcements",
+    "FactionType": 8,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.construct_first_wave_reinforcements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.constructs",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.construct_worker_drone",
+        "Weight": 40,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_boomer_shambler",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_soldier_tier1",
+        "Weight": 30,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_guncrawler_tier1",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_skirmisher",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.construct_intro_mission",
+    "FactionType": 8,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.construct_intro_mission",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.constructs",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.construct_worker_drone",
+        "Weight": 50,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_soldier_tier1",
+        "Weight": 40,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.construct_guncrawler_tier1",
+        "Weight": 35,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.construct_test",
+    "FactionType": 8,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.construct_test",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.constructs",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.construct_soldier_tier1",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_defensive_early_game",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 10
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_defensive_early_game",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 75,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_scavengers",
+        "Weight": 30,
+        "WeightMultAfterPick": 0.8999999761581421,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_chaingun_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_flamethrower_team",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team",
+        "Weight": 6,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_boarding_commandos",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.flamethrower_heavy_truck",
+        "Weight": 0,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.heavy_mg_heavy_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.10000000149011612,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_veteran_scavengers_t2",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_defensive_mid_game",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 10,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_defensive_mid_game",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_scavengers",
+        "Weight": 40,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_chaingun_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_flamethrower_team",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_boarding_commandos",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 36
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.flamethrower_heavy_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.heavy_mg_heavy_truck",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_veteran_scavengers_t2",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": null,
+        "Weight": 10,
+        "WeightMultAfterPick": 0.10000000149011612,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_defensive_performance_test",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_defensive_performance_test",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_scavengers",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_chaingun_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_flamethrower_team",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_boarding_commandos",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.flamethrower_heavy_truck",
+        "Weight": 40,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_offensive_early_game",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 10
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_offensive_early_game",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 0,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_outcasts_on_heavy_truck",
+        "Weight": 40,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_scavengers_on_heavy_truck",
+        "Weight": 40,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_chaingun_team_on_light_truck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_flamethrower_team_on_light_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team_on_light_truck",
+        "Weight": 6,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_boarding_commando_on_light_truck",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.flamethrower_heavy_truck",
+        "Weight": 0,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.heavy_mg_heavy_truck",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_veteran_scavengers_tier_2_on_heavy_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_offensive_early_game_reinforcements",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 10
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_offensive_early_game_reinforcements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 0,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_outcasts_on_heavy_truck",
+        "Weight": 35,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_scavengers_on_heavy_truck",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_chaingun_team_on_light_truck",
+        "Weight": 12,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_flamethrower_team_on_light_truck",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team_on_light_truck",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_boarding_commando_on_light_truck",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 3,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 3,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.flamethrower_heavy_truck",
+        "Weight": 0,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.heavy_mg_heavy_truck",
+        "Weight": 5,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_veteran_scavengers_tier_2_on_heavy_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_offensive_mid_game",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 10,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_offensive_mid_game",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_scavengers_on_heavy_truck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_chaingun_team_on_light_truck",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_flamethrower_team_on_light_truck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team_on_light_truck",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_boarding_commando_on_light_truck",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 36
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.flamethrower_heavy_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.heavy_mg_heavy_truck",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_veteran_scavengers_tier_2_on_heavy_truck",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.8999999761581421,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_mercenary_medium_walker",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.10000000149011612,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_offensive_mid_game_reinforcements",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 10,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_offensive_mid_game_reinforcements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_scavengers_on_heavy_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_chaingun_team_on_light_truck",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_flamethrower_team_on_light_truck",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team_on_light_truck",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_boarding_commando_on_light_truck",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 36
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 12,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.flamethrower_heavy_truck",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.heavy_mg_heavy_truck",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_veteran_scavengers_tier_2_on_heavy_truck",
+        "Weight": 25,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_saboteurs",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_saboteurs",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_saboteurs_scavengers",
+        "Weight": 40,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_saboteur_chaingun_team",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.chaingun_guntruck",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.laser_guntruck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_emp_team",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.pirate_test",
+    "FactionType": 6,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.pirate_test",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.pirates",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.pirate_scavengers",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_vehicle.rocket_guntruck",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.pirate_outcasts",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.rogue_army_list_general_early_game",
+    "FactionType": 9,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 30
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.rogue_army_list_general_early_game",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.rogue_army",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.rogue_army_conscripts",
+        "Weight": 50,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_infantry",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry_in_light_carrier",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_medium_machinegun_weapon_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.699999988079071,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_mortar_weapon_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_autocannon_weapon_team",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_atgm_weapon_team",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_officer_squad",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.10000000149011612,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_sniper_team_jaeger",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_storm_troopers",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_laser_walker",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_autocannon_walker",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_heavy_tank",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 57
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_battle_tank",
+        "Weight": 10,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 57
+      }
+    ]
+  },
+  {
+    "name": "army.rogue_army_list_general_early_game_reinfocements",
+    "FactionType": 9,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 30
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.rogue_army_list_general_early_game_reinfocements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.rogue_army",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.rogue_army_conscripts",
+        "Weight": 35,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_infantry",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry_in_light_carrier",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_medium_machinegun_weapon_team",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_mortar_weapon_team",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_autocannon_weapon_team",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_atgm_weapon_team",
+        "Weight": 8,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_officer_squad",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_sniper_team_jaeger",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_storm_troopers",
+        "Weight": 5,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_laser_walker",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_autocannon_walker",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_heavy_tank",
+        "Weight": 3,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 57
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_battle_tank",
+        "Weight": 4,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 57
+      }
+    ]
+  },
+  {
+    "name": "army.rogue_army_list_general_mid_game",
+    "FactionType": 9,
+    "ReqCampaignProgress": {
+      "x": 30,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.rogue_army_list_general_mid_game",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.rogue_army",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.rogue_army_conscripts",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 12
+      },
+      {
+        "Template": "enemy.rogue_army_infantry",
+        "Weight": 30,
+        "WeightMultAfterPick": 0.800000011920929,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry_in_light_carrier",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_medium_machinegun_weapon_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_mortar_weapon_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.30000001192092896,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_autocannon_weapon_team",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_atgm_weapon_team",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_officer_squad",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.10000000149011612,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_sniper_team_jaeger",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.6000000238418579,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_storm_troopers",
+        "Weight": 25,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_laser_walker",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.4000000059604645,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_autocannon_walker",
+        "Weight": 30,
+        "WeightMultAfterPick": 0.5,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_heavy_tank",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 57
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_mercenary_medium_walker",
+        "Weight": 15,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 57
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_battle_tank",
+        "Weight": 20,
+        "WeightMultAfterPick": 0.20000000298023224,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.rogue_army_list_general_mid_game_reinforcements",
+    "FactionType": 9,
+    "ReqCampaignProgress": {
+      "x": 30,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.rogue_army_list_general_mid_game_reinforcements",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.rogue_army",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.rogue_army_conscripts",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 12
+      },
+      {
+        "Template": "enemy.rogue_army_infantry",
+        "Weight": 30,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_heavy_infantry_in_light_carrier",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_medium_machinegun_weapon_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_mortar_weapon_team",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_autocannon_weapon_team",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_atgm_weapon_team",
+        "Weight": 15,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_officer_squad",
+        "Weight": 0,
+        "WeightMultAfterPick": 0.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_sniper_team_jaeger",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.rogue_army_storm_troopers",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_laser_walker",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_auto_autocannon_walker",
+        "Weight": 20,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_heavy_tank",
+        "Weight": 6,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 57
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_mercenary_medium_walker",
+        "Weight": 3,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 57
+      },
+      {
+        "Template": "enemy.vehicle_rogue_army_battle_tank",
+        "Weight": 4,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  },
+  {
+    "name": "army.rogue_test",
+    "FactionType": 9,
+    "ReqCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "army.rogue_test",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "FactionTemplate": "faction.rogue_army",
+    "PossibleUnits": [
+      {
+        "Template": "enemy.rogue_army_infantry",
+        "Weight": 10,
+        "WeightMultAfterPick": 1.0,
+        "MaxConcurrentPctOfArmyPoints": 100
+      }
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "name": "wind.calm",
+    "m_windTurbulence": 1.0,
+    "m_windStrength": 10.7,
+    "m_windSpeed": 10.0,
+    "m_windTiling": 1.0,
+    "m_direction": {
+      "r": 1.0,
+      "g": 0.7764033,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "m_windDirection": {
+      "x": 0.7263852,
+      "y": 0.0,
+      "z": -0.68728787
+    }
+  }
+]

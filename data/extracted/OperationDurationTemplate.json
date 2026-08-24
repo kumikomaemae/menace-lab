@@ -1,0 +1,348 @@
+[
+  {
+    "name": "operation_duration.long",
+    "RequiredCampaignProgress": {
+      "x": 35,
+      "y": 100
+    },
+    "OperationRewardChoices": {
+      "x": 4,
+      "y": 4
+    },
+    "OperationRewardRarityIncreasePctPerStar": 0.1,
+    "TotalMissionOptions": {
+      "x": 8,
+      "y": 13
+    },
+    "EnemyAssets": {
+      "x": 2,
+      "y": 2
+    },
+    "ClientTrustChange": {
+      "OnOperationStart": 0,
+      "OnOperationSuccess1Star": 14,
+      "OnOperationSuccess2Stars": 16,
+      "OnOperationSuccess3Stars": 18,
+      "OnOperationSuccess4Stars": 20,
+      "OnOperationSuccess5Stars": 22,
+      "OnOperationFailure": -5,
+      "OnOperationAbort": -12,
+      "OnOperationTimeout": -10
+    },
+    "EnemyTrustChange": {
+      "OnOperationStart": -5,
+      "OnOperationSuccess1Star": -5,
+      "OnOperationSuccess2Stars": -5,
+      "OnOperationSuccess3Stars": -5,
+      "OnOperationSuccess4Stars": -5,
+      "OnOperationSuccess5Stars": -5,
+      "OnOperationFailure": 0,
+      "OnOperationAbort": 0,
+      "OnOperationTimeout": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation_duration.long",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Long",
+    "Layers": [
+      {
+        "MissionOptions": {
+          "m_X": 1,
+          "m_Y": 3
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 1,
+          "m_Y": 3
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 1,
+          "m_Y": 1
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 2097261,
+          "m_Y": 7274596
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 807825984,
+          "m_Y": 476
+        }
+      }
+    ],
+    "StrategyVarChanges": [
+      {
+        "StrategyVar": 20,
+        "OnOperationStart": 20,
+        "OnOperationSuccess1Star": 20,
+        "OnOperationSuccess2Stars": 0,
+        "OnOperationSuccess3Stars": -20,
+        "OnOperationSuccess4Stars": 0,
+        "OnOperationSuccess5Stars": 8126496,
+        "OnOperationFailure": 4522016,
+        "OnOperationAbort": 976399792,
+        "OnOperationTimeout": 476
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Long"
+    ]
+  },
+  {
+    "name": "operation_duration.medium",
+    "RequiredCampaignProgress": {
+      "x": 10,
+      "y": 100
+    },
+    "OperationRewardChoices": {
+      "x": 3,
+      "y": 3
+    },
+    "OperationRewardRarityIncreasePctPerStar": 0.05,
+    "TotalMissionOptions": {
+      "x": 6,
+      "y": 10
+    },
+    "EnemyAssets": {
+      "x": 1,
+      "y": 1
+    },
+    "ClientTrustChange": {
+      "OnOperationStart": 0,
+      "OnOperationSuccess1Star": 10,
+      "OnOperationSuccess2Stars": 12,
+      "OnOperationSuccess3Stars": 14,
+      "OnOperationSuccess4Stars": 16,
+      "OnOperationSuccess5Stars": 18,
+      "OnOperationFailure": -4,
+      "OnOperationAbort": -10,
+      "OnOperationTimeout": -8
+    },
+    "EnemyTrustChange": {
+      "OnOperationStart": -3,
+      "OnOperationSuccess1Star": -3,
+      "OnOperationSuccess2Stars": -3,
+      "OnOperationSuccess3Stars": -3,
+      "OnOperationSuccess4Stars": -3,
+      "OnOperationSuccess5Stars": -3,
+      "OnOperationFailure": 0,
+      "OnOperationAbort": 0,
+      "OnOperationTimeout": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation_duration.medium",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Medium",
+    "Layers": [
+      {
+        "MissionOptions": {
+          "m_X": 1,
+          "m_Y": 3
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 1,
+          "m_Y": 1
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 3342388,
+          "m_Y": 2883618
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 5505058,
+          "m_Y": 7864421
+        }
+      }
+    ],
+    "StrategyVarChanges": [
+      {
+        "StrategyVar": 15,
+        "OnOperationStart": 15,
+        "OnOperationSuccess1Star": 15,
+        "OnOperationSuccess2Stars": 0,
+        "OnOperationSuccess3Stars": -15,
+        "OnOperationSuccess4Stars": 0,
+        "OnOperationSuccess5Stars": 6357058,
+        "OnOperationFailure": 7012466,
+        "OnOperationAbort": 976399792,
+        "OnOperationTimeout": 476
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Medium"
+    ]
+  },
+  {
+    "name": "operation_duration.short",
+    "RequiredCampaignProgress": {
+      "x": 0,
+      "y": 20
+    },
+    "OperationRewardChoices": {
+      "x": 2,
+      "y": 2
+    },
+    "OperationRewardRarityIncreasePctPerStar": 0.0,
+    "TotalMissionOptions": {
+      "x": 4,
+      "y": 6
+    },
+    "EnemyAssets": {
+      "x": 0,
+      "y": 0
+    },
+    "ClientTrustChange": {
+      "OnOperationStart": 2,
+      "OnOperationSuccess1Star": 6,
+      "OnOperationSuccess2Stars": 8,
+      "OnOperationSuccess3Stars": 10,
+      "OnOperationSuccess4Stars": 12,
+      "OnOperationSuccess5Stars": 14,
+      "OnOperationFailure": -3,
+      "OnOperationAbort": -8,
+      "OnOperationTimeout": -5
+    },
+    "EnemyTrustChange": {
+      "OnOperationStart": -2,
+      "OnOperationSuccess1Star": -2,
+      "OnOperationSuccess2Stars": -2,
+      "OnOperationSuccess3Stars": -2,
+      "OnOperationSuccess4Stars": -2,
+      "OnOperationSuccess5Stars": -2,
+      "OnOperationFailure": 0,
+      "OnOperationAbort": 0,
+      "OnOperationTimeout": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation_duration.short",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Short",
+    "Layers": [
+      {
+        "MissionOptions": {
+          "m_X": 1,
+          "m_Y": 1
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 0,
+          "m_Y": 0
+        }
+      },
+      {
+        "MissionOptions": {
+          "m_X": 807825984,
+          "m_Y": 476
+        }
+      }
+    ],
+    "StrategyVarChanges": [
+      {
+        "StrategyVar": 10,
+        "OnOperationStart": 10,
+        "OnOperationSuccess1Star": 10,
+        "OnOperationSuccess2Stars": 0,
+        "OnOperationSuccess3Stars": -10,
+        "OnOperationSuccess4Stars": 0,
+        "OnOperationSuccess5Stars": 7733345,
+        "OnOperationFailure": 2883618,
+        "OnOperationAbort": 979945344,
+        "OnOperationTimeout": 476
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Short"
+    ]
+  },
+  {
+    "name": "operation_duration.single_story",
+    "RequiredCampaignProgress": {
+      "x": 0,
+      "y": 100
+    },
+    "OperationRewardChoices": {
+      "x": 0,
+      "y": 0
+    },
+    "OperationRewardRarityIncreasePctPerStar": 0.0,
+    "TotalMissionOptions": {
+      "x": 1,
+      "y": 1
+    },
+    "EnemyAssets": {
+      "x": 0,
+      "y": 0
+    },
+    "ClientTrustChange": {
+      "OnOperationStart": 0,
+      "OnOperationSuccess1Star": 2,
+      "OnOperationSuccess2Stars": 4,
+      "OnOperationSuccess3Stars": 6,
+      "OnOperationSuccess4Stars": 8,
+      "OnOperationSuccess5Stars": 10,
+      "OnOperationFailure": -3,
+      "OnOperationAbort": -3,
+      "OnOperationTimeout": -3
+    },
+    "EnemyTrustChange": {
+      "OnOperationStart": -2,
+      "OnOperationSuccess1Star": -2,
+      "OnOperationSuccess2Stars": -2,
+      "OnOperationSuccess3Stars": -2,
+      "OnOperationSuccess4Stars": -2,
+      "OnOperationSuccess5Stars": -2,
+      "OnOperationFailure": 0,
+      "OnOperationAbort": 0,
+      "OnOperationTimeout": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation_duration.single_story",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Story",
+    "Layers": [
+      {
+        "MissionOptions": {
+          "m_X": 807825984,
+          "m_Y": 476
+        }
+      }
+    ],
+    "StrategyVarChanges": [
+      {
+        "StrategyVar": 5,
+        "OnOperationStart": 5,
+        "OnOperationSuccess1Star": 5,
+        "OnOperationSuccess2Stars": 0,
+        "OnOperationSuccess3Stars": 0,
+        "OnOperationSuccess4Stars": 0,
+        "OnOperationSuccess5Stars": 7274578,
+        "OnOperationFailure": 6619244,
+        "OnOperationAbort": 979945344,
+        "OnOperationTimeout": 476
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Story"
+    ]
+  }
+]

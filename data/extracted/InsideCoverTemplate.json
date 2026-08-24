@@ -1,0 +1,37 @@
+[
+  {
+    "name": "cover_inside_bunker",
+    "AccuracyMult": 0.3,
+    "DamageMult": 0.4,
+    "SuppressionMult": 0.5,
+    "Concealment": 3
+  },
+  {
+    "name": "cover_inside_forest",
+    "AccuracyMult": 0.75,
+    "DamageMult": 0.75,
+    "SuppressionMult": 0.8,
+    "Concealment": 3
+  },
+  {
+    "name": "cover_inside_vehicle_closed",
+    "AccuracyMult": 0.0,
+    "DamageMult": 0.0,
+    "SuppressionMult": 0.0,
+    "Concealment": 20
+  },
+  {
+    "name": "cover_inside_vehicle_open",
+    "AccuracyMult": 0.6,
+    "DamageMult": 0.6,
+    "SuppressionMult": 0.7,
+    "Concealment": 0
+  },
+  {
+    "name": "cover_inside_watchtower_heavy",
+    "AccuracyMult": 0.5,
+    "DamageMult": 0.5,
+    "SuppressionMult": 0.7,
+    "Concealment": -2
+  }
+]

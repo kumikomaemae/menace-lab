@@ -1,0 +1,104 @@
+[
+  {
+    "name": "half_cover_default",
+    "IsBlockingMovement": false,
+    "IsBlockingSight": false,
+    "IsVaultedOver": true,
+    "IsDestroyedOnContactWithVehicles": true,
+    "IsProvidingCover": true,
+    "CoverClass": 2,
+    "OnDeathAnimationSpeed": 0.5,
+    "OnDeathYOffset": 0.0,
+    "SoundOnDeath": {
+      "bankId": 3,
+      "itemId": 329111715
+    },
+    "EffectOnDeath": "cover_collapse_sand_01",
+    "EffectOnDeathOverrides": "death.half_cover"
+  },
+  {
+    "name": "half_cover_desert_walls_tall",
+    "IsBlockingMovement": true,
+    "IsBlockingSight": false,
+    "IsVaultedOver": false,
+    "IsDestroyedOnContactWithVehicles": true,
+    "IsProvidingCover": true,
+    "CoverClass": 2,
+    "OnDeathAnimationSpeed": 0.55,
+    "OnDeathYOffset": 1.6,
+    "SoundOnDeath": {
+      "bankId": 3,
+      "itemId": 1982526815
+    },
+    "EffectOnDeath": "cover_collapse_sand_01",
+    "EffectOnDeathOverrides": "death.half_cover"
+  },
+  {
+    "name": "half_cover_fence",
+    "IsBlockingMovement": true,
+    "IsBlockingSight": false,
+    "IsVaultedOver": false,
+    "IsDestroyedOnContactWithVehicles": true,
+    "IsProvidingCover": false,
+    "CoverClass": 1,
+    "OnDeathAnimationSpeed": 1.0,
+    "OnDeathYOffset": 2.0,
+    "SoundOnDeath": {
+      "bankId": 3,
+      "itemId": 329111715
+    },
+    "EffectOnDeath": "cover_collapse_sand_01",
+    "EffectOnDeathOverrides": "death.half_cover"
+  },
+  {
+    "name": "half_cover_heavy_walls",
+    "IsBlockingMovement": false,
+    "IsBlockingSight": false,
+    "IsVaultedOver": true,
+    "IsDestroyedOnContactWithVehicles": true,
+    "IsProvidingCover": true,
+    "CoverClass": 3,
+    "OnDeathAnimationSpeed": 0.5,
+    "OnDeathYOffset": 0.0,
+    "SoundOnDeath": {
+      "bankId": 3,
+      "itemId": 1982526815
+    },
+    "EffectOnDeath": "cover_collapse_sand_01",
+    "EffectOnDeathOverrides": "death.half_cover"
+  },
+  {
+    "name": "half_cover_ruined_walls",
+    "IsBlockingMovement": false,
+    "IsBlockingSight": false,
+    "IsVaultedOver": true,
+    "IsDestroyedOnContactWithVehicles": true,
+    "IsProvidingCover": true,
+    "CoverClass": 2,
+    "OnDeathAnimationSpeed": 0.5,
+    "OnDeathYOffset": 0.0,
+    "SoundOnDeath": {
+      "bankId": 3,
+      "itemId": 1982526815
+    },
+    "EffectOnDeath": "cover_collapse_sand_01",
+    "EffectOnDeathOverrides": "death.half_cover"
+  },
+  {
+    "name": "half_cover_tall_walls",
+    "IsBlockingMovement": true,
+    "IsBlockingSight": true,
+    "IsVaultedOver": false,
+    "IsDestroyedOnContactWithVehicles": true,
+    "IsProvidingCover": true,
+    "CoverClass": 2,
+    "OnDeathAnimationSpeed": 1.5,
+    "OnDeathYOffset": 4.0,
+    "SoundOnDeath": {
+      "bankId": 3,
+      "itemId": 1982526815
+    },
+    "EffectOnDeath": "cover_collapse_sand_01",
+    "EffectOnDeathOverrides": "death.half_cover"
+  }
+]

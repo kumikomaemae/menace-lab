@@ -1,0 +1,42 @@
+[
+  {
+    "name": "blueprint_voucher.tier1",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 120,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "blueprint_voucher.tier1",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_UnlockedBlueprints": [
+      "blueprint.squad_weapon_electro_magnetic_enhanced_assault_rifle",
+      "blueprint.special_weapon_stun_bomb_launcher",
+      "blueprint.special_weapon_he_rocket_launcher",
+      "blueprint.accessory_plasma_grenade",
+      "blueprint.accessory_thermal_imaging_device",
+      "blueprint.accessory_resolve_device_ward",
+      "blueprint.accessory_advanced_armor_plates"
+    ],
+    "RedeemDialogTitle": "Blueprint Unlocked",
+    "RedeemDialogDescription": "Basic Blueprint Unlocked: {0}",
+    "m_LocalizedStrings": [
+      "Basic Research",
+      "",
+      "Spend resources and materials on researching construct technology on a basic level and how it can be used to improve existing equipment and technology.\n\nUnlocks a Basic Blueprint.",
+      "Blueprint Unlocked",
+      "Basic Blueprint Unlocked: {0}"
+    ],
+    "Title": "Basic Research",
+    "DisplayTitle": "Basic Research",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "Spend resources and materials on researching construct technology on a basic level and how it can be used to improve existing equipment and technology.\n\nUnlocks a Basic Blueprint.",
+    "DisplayDescription": "Spend resources and materials on researching construct technology on a basic level and how it can be used to improve existing equipment and technology.\n\nUnlocks a Basic Blueprint.",
+    "HasIcon": true,
+    "IconAssetName": "blueprint_1_144x144",
+    "Tags": [],
+    "Icon": null
+  }
+]

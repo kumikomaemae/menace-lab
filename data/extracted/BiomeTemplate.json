@@ -1,0 +1,263 @@
+[
+  {
+    "name": "biome.backbone_riparianforest",
+    "BiomeType": 1,
+    "HasGrass": true,
+    "KeepInfillPoints": 50,
+    "NoiseSizeChunkTerrainLayer": 0.25,
+    "ConcreteFadeDistance": 0.25,
+    "ConcreteFadeNoiseScale": 0.2,
+    "ShowInCheatMenu": true,
+    "ElevationBlockLoS": 1.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "biome.backbone_riparianforest",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Backbone - Riparian Forest",
+    "StampCollection": "stampcollection.backbone_riparianforest",
+    "SurfaceTypesLookup": [],
+    "TerrainAssetLibrary": "terrainassetlibrary.backbone_riparianforest",
+    "GeometryMaterialMappings": [
+      {
+        "Landform": "Pond",
+        "Material": "m.backbone_rollinghills_pond_00",
+        "SharedMaterial": 1
+      }
+    ],
+    "Material": "m.backbone_riparianforest",
+    "TerrainLayers": [
+      "soil",
+      "grass",
+      "forestfloor",
+      "gravel",
+      "sand",
+      "wetsand",
+      "concrete"
+    ],
+    "ChunkTerrainLayers": [
+      "soil",
+      "grass"
+    ],
+    "RoadTerrainLayers": "soil",
+    "PropData": "m.backbone_riparianforest_propdata",
+    "TextureArray": "MicroSplatConfig",
+    "PhysicMaterial": "desert_canyon",
+    "WindZone": "StrongBreeze",
+    "LightConditions": {
+      "Chances": {
+        "DawnWeight": 0,
+        "DayWeight": 6,
+        "DuskWeight": 0,
+        "NightWeight": 1
+      }
+    },
+    "WeatherChances": [
+      {
+        "Weather": "weather.temperate_partly_cloudy",
+        "Weight": 1
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Backbone - Riparian Forest"
+    ]
+  },
+  {
+    "name": "biome.dice_icehell",
+    "BiomeType": 2,
+    "HasGrass": true,
+    "KeepInfillPoints": 75,
+    "NoiseSizeChunkTerrainLayer": 0.125,
+    "ConcreteFadeDistance": 0.25,
+    "ConcreteFadeNoiseScale": 0.2,
+    "ShowInCheatMenu": true,
+    "ElevationBlockLoS": 0.8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "biome.dice_icehell",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Dice - Ice Hell",
+    "StampCollection": "stampcollection.dice_icehell",
+    "SurfaceTypesLookup": [],
+    "TerrainAssetLibrary": "terrainassetlibrary.dice_icehell",
+    "GeometryMaterialMappings": [
+      {
+        "Landform": "Outcrops",
+        "Material": "m.dice_icehell_outcrops_00",
+        "SharedMaterial": 0
+      }
+    ],
+    "Material": "m.dice_icehell_terrain",
+    "TerrainLayers": [
+      "plainsnow",
+      "windsweptsnow",
+      "crumbledsnow",
+      "flatrock",
+      "steeprock",
+      "frozenlake",
+      "mud",
+      "grass",
+      "concrete"
+    ],
+    "ChunkTerrainLayers": [
+      "crumbledsnow",
+      "flatrock"
+    ],
+    "RoadTerrainLayers": "plainsnow",
+    "PropData": "m.dice_icehell_terrain_propdata",
+    "TextureArray": "MicroSplatConfig",
+    "PhysicMaterial": "desert_canyon",
+    "WindZone": "StrongBreeze",
+    "LightConditions": {
+      "Chances": {
+        "DawnWeight": 0,
+        "DayWeight": 6,
+        "DuskWeight": 0,
+        "NightWeight": 1
+      }
+    },
+    "WeatherChances": [
+      {
+        "Weather": "weather.snow_clear",
+        "Weight": 14
+      },
+      {
+        "Weather": "weather.snow_light_snowfall",
+        "Weight": 6
+      },
+      {
+        "Weather": "weather.snow_snowstorm",
+        "Weight": 1
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Dice - Ice Hell"
+    ]
+  },
+  {
+    "name": "biome.fira_barrenwitness",
+    "BiomeType": 3,
+    "HasGrass": true,
+    "KeepInfillPoints": 50,
+    "NoiseSizeChunkTerrainLayer": 0.125,
+    "ConcreteFadeDistance": 0.25,
+    "ConcreteFadeNoiseScale": 0.2,
+    "ShowInCheatMenu": true,
+    "ElevationBlockLoS": 0.8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "biome.fira_barrenwitness",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Fira - Barren Witness",
+    "StampCollection": "stampcollection.fira_barrenwitness",
+    "SurfaceTypesLookup": [],
+    "TerrainAssetLibrary": "terrainassetlibrary.fira_barrenwitness",
+    "GeometryMaterialMappings": [],
+    "Material": "m.dice_icehell_terrain",
+    "TerrainLayers": [],
+    "ChunkTerrainLayers": [],
+    "RoadTerrainLayers": "plainsnow",
+    "PropData": "m.dice_icehell_terrain_propdata",
+    "TextureArray": "MicroSplatConfig",
+    "PhysicMaterial": "desert_canyon",
+    "WindZone": "StrongBreeze",
+    "LightConditions": {
+      "Chances": {
+        "DawnWeight": 0,
+        "DayWeight": 6,
+        "DuskWeight": 0,
+        "NightWeight": 1
+      }
+    },
+    "WeatherChances": [
+      {
+        "Weather": "weather.snow_clear",
+        "Weight": 14
+      },
+      {
+        "Weather": "weather.snow_light_snowfall",
+        "Weight": 6
+      },
+      {
+        "Weather": "weather.snow_snowstorm",
+        "Weight": 1
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Fira - Barren Witness"
+    ]
+  },
+  {
+    "name": "biome.mock_rockydesert",
+    "BiomeType": 0,
+    "HasGrass": true,
+    "KeepInfillPoints": 75,
+    "NoiseSizeChunkTerrainLayer": 0.125,
+    "ConcreteFadeDistance": 0.25,
+    "ConcreteFadeNoiseScale": 0.2,
+    "ShowInCheatMenu": true,
+    "ElevationBlockLoS": 1.0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "biome.mock_rockydesert",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mock - Rocky Desert",
+    "StampCollection": "stampcollection.mock_rockydesert",
+    "SurfaceTypesLookup": [],
+    "TerrainAssetLibrary": "terrainassetlibrary.mock_rockydesert",
+    "GeometryMaterialMappings": [
+      {
+        "Landform": "RuggedRock",
+        "Material": "m.mock_rockydesert_boulder_00",
+        "SharedMaterial": 0
+      }
+    ],
+    "Material": "m.mock_rockydesert_terrain",
+    "TerrainLayers": [
+      "softsand",
+      "wavysand",
+      "gravel",
+      "crackedmud",
+      "scree",
+      "grass",
+      "concrete"
+    ],
+    "ChunkTerrainLayers": [
+      "softsand",
+      "wavysand"
+    ],
+    "RoadTerrainLayers": "softsand",
+    "PropData": "m.mock_rockydesert_terrain_propdata",
+    "TextureArray": "MicroSplatConfig",
+    "PhysicMaterial": "desert_canyon",
+    "WindZone": "StrongBreeze",
+    "LightConditions": {
+      "Chances": {
+        "DawnWeight": 0,
+        "DayWeight": 6,
+        "DuskWeight": 0,
+        "NightWeight": 1
+      }
+    },
+    "WeatherChances": [
+      {
+        "Weather": "weather.desert_clear",
+        "Weight": 14
+      },
+      {
+        "Weather": "weather.desert_overcast",
+        "Weight": 6
+      },
+      {
+        "Weather": "weather.desert_sandstorm",
+        "Weight": 1
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Mock - Rocky Desert"
+    ]
+  }
+]

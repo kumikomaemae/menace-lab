@@ -1,0 +1,1022 @@
+[
+  {
+    "name": "property.accuracy",
+    "Type": 2,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 100.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.05,
+      "g": 0.348,
+      "b": 0.05,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.048282295,
+      "g": 0.2924528,
+      "b": 0.048282295,
+      "a": 1.0
+    },
+    "TooltipLinkId": "accuracy",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.accuracy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Accuracy",
+    "HasIcon": true,
+    "IconAssetName": "icon_accuracy",
+    "ProgressBarSectionLabels": "Poor Accuracy\nLow Accuracy\nMedium Accuracy\nGood Accuracy\nExcellent Accuracy",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Accuracy",
+      "Poor Accuracy\nLow Accuracy\nMedium Accuracy\nGood Accuracy\nExcellent Accuracy"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.accuracy_modifier",
+    "Type": 20,
+    "DefaultValue": 0.0,
+    "MinValue": -20.0,
+    "MaxValue": 20.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.05,
+      "g": 0.348,
+      "b": 0.05,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.048282295,
+      "g": 0.2924528,
+      "b": 0.048282295,
+      "a": 1.0
+    },
+    "TooltipLinkId": "accuracy_modifier",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.accuracy_modifier",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Accuracy Modifier",
+    "HasIcon": true,
+    "IconAssetName": "icon_accuracy",
+    "ProgressBarSectionLabels": "Poor Accuracy\nLow Accuracy\nMedium Accuracy\nGood Accuracy\nExcellent Accuracy",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Accuracy Modifier",
+      "Poor Accuracy\nLow Accuracy\nMedium Accuracy\nGood Accuracy\nExcellent Accuracy"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.action_points",
+    "Type": 23,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 1000.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.05,
+      "g": 0.348,
+      "b": 0.05,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.048282295,
+      "g": 0.2924528,
+      "b": 0.048282295,
+      "a": 1.0
+    },
+    "TooltipLinkId": "action_points",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.action_points",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Action Points",
+    "Icon": null,
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Action Points",
+      ""
+    ]
+  },
+  {
+    "name": "property.armor",
+    "Type": 0,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 100.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 0,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.4528302,
+      "g": 0.4528302,
+      "b": 0.4528302,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.3490566,
+      "g": 0.3490566,
+      "b": 0.3490566,
+      "a": 1.0
+    },
+    "TooltipLinkId": "armor",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Armor",
+    "HasIcon": true,
+    "IconAssetName": "icon_armor",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Armor",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.armor_durability",
+    "Type": 19,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 100.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 0,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.4528302,
+      "g": 0.4528302,
+      "b": 0.4528302,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.3490566,
+      "g": 0.3490566,
+      "b": 0.3490566,
+      "a": 1.0
+    },
+    "TooltipLinkId": "armor_durability",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.armor_durability",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Armor Durability",
+    "HasIcon": true,
+    "IconAssetName": "icon_armor_durability",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Armor Durability",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.armor_penetration",
+    "Type": 8,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 50.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.24652198,
+      "g": 0.16820933,
+      "b": 0.5660378,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.19347338,
+      "g": 0.13176396,
+      "b": 0.4433962,
+      "a": 1.0
+    },
+    "TooltipLinkId": "armor_penetration",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.armor_penetration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Armor Penetration",
+    "HasIcon": true,
+    "IconAssetName": "icon_armor_penetration",
+    "ProgressBarSectionLabels": "No Armor Penetration\nLow Armor Penetration\nMedium Armor Penetration\nHigh Armor Penetration\nFull Armor Penetration",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Armor Penetration",
+      "No Armor Penetration\nLow Armor Penetration\nMedium Armor Penetration\nHigh Armor Penetration\nFull Armor Penetration"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.concealment",
+    "Type": 5,
+    "DefaultValue": 0.0,
+    "MinValue": -2.0,
+    "MaxValue": 5.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 7,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.3301887,
+      "g": 0.3301887,
+      "b": 0.3301887,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.24528301,
+      "g": 0.24528301,
+      "b": 0.24528301,
+      "a": 1.0
+    },
+    "TooltipLinkId": "concealment",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.concealment",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Concealment",
+    "HasIcon": true,
+    "IconAssetName": "icon_concealment",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Concealment",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.critical_chance",
+    "Type": 25,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 1000.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.05,
+      "g": 0.348,
+      "b": 0.05,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.048282295,
+      "g": 0.2924528,
+      "b": 0.048282295,
+      "a": 1.0
+    },
+    "TooltipLinkId": "critical_chance",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.critical_chance",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Critical Chance",
+    "HasIcon": true,
+    "IconAssetName": "icon_accuracy",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Critical Chance",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.damage_reduction",
+    "Type": 24,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 1000.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.05,
+      "g": 0.348,
+      "b": 0.05,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.048282295,
+      "g": 0.2924528,
+      "b": 0.048282295,
+      "a": 1.0
+    },
+    "TooltipLinkId": "damage_reduction",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.damage_reduction",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Damage Reduction",
+    "Icon": null,
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Damage Reduction",
+      ""
+    ]
+  },
+  {
+    "name": "property.damage_to_armor_durability",
+    "Type": 21,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 50.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.5754717,
+      "g": 0.3013083,
+      "b": 0.3013083,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4433962,
+      "g": 0.21960661,
+      "b": 0.21960661,
+      "a": 1.0
+    },
+    "TooltipLinkId": "armor_damage",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.damage_to_armor_durability",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Armor Damage",
+    "HasIcon": true,
+    "IconAssetName": "icon_damage_to_armor_durability",
+    "ProgressBarSectionLabels": "Ineffective\nLow Effectiveness\nMedium Effectiveness\nGood Effectivenes\nHighly Effective",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Armor Damage",
+      "Ineffective\nLow Effectiveness\nMedium Effectiveness\nGood Effectivenes\nHighly Effective"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.damage_to_hitpoints",
+    "Type": 7,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 50.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.5754717,
+      "g": 0.3013083,
+      "b": 0.3013083,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4433962,
+      "g": 0.21960661,
+      "b": 0.21960661,
+      "a": 1.0
+    },
+    "TooltipLinkId": "hitpoint_damage",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.damage_to_hitpoints",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hitpoint Damage",
+    "HasIcon": true,
+    "IconAssetName": "icon_damage_to_hitpoints",
+    "ProgressBarSectionLabels": "Ineffective\nLow Effectiveness\nMedium Effectiveness\nGood Effectivenes\nHighly Effective",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Hitpoint Damage",
+      "Ineffective\nLow Effectiveness\nMedium Effectiveness\nGood Effectivenes\nHighly Effective"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.defense",
+    "Type": 26,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 1000.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.05,
+      "g": 0.348,
+      "b": 0.05,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.048282295,
+      "g": 0.2924528,
+      "b": 0.048282295,
+      "a": 1.0
+    },
+    "TooltipLinkId": "defense",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.defense",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Defense",
+    "Icon": null,
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Defense",
+      ""
+    ]
+  },
+  {
+    "name": "property.detection",
+    "Type": 13,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 15.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.3301887,
+      "g": 0.3301887,
+      "b": 0.3301887,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.24528301,
+      "g": 0.24528301,
+      "b": 0.24528301,
+      "a": 1.0
+    },
+    "TooltipLinkId": "detection",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.detection",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Detection",
+    "HasIcon": true,
+    "IconAssetName": "icon_detection",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Detection",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.discipline",
+    "Type": 3,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 100.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.2903122,
+      "g": 0.2924528,
+      "b": 0.10622106,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.22354485,
+      "g": 0.2264151,
+      "b": 0.08864364,
+      "a": 1.0
+    },
+    "TooltipLinkId": "discipline",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.discipline",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Discipline",
+    "HasIcon": true,
+    "IconAssetName": "icon_discipline",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Discipline",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.elements_hit",
+    "Type": 11,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 9.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.6431373,
+      "g": 0.11372549,
+      "b": 0.11372549,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4716981,
+      "g": 0.09567462,
+      "b": 0.09567462,
+      "a": 1.0
+    },
+    "TooltipLinkId": "elements_hit",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.elements_hit",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Elements Hit",
+    "HasIcon": true,
+    "IconAssetName": "icon_elements_hit",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Elements Hit",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.hitpoints",
+    "Type": 6,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 300.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.41960788,
+      "g": 0.50980395,
+      "b": 0.3019608,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.7294118,
+      "g": 0.8862745,
+      "b": 0.41568628,
+      "a": 1.0
+    },
+    "TooltipLinkId": "hitpoints",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.hitpoints",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hitpoints",
+    "HasIcon": true,
+    "IconAssetName": "icon_hitpoints",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Hitpoints",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.range",
+    "Type": 10,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 16.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.020425411,
+      "g": 0.4811321,
+      "b": 0.020425411,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.008232466,
+      "g": 0.3490566,
+      "b": 0.008232466,
+      "a": 1.0
+    },
+    "TooltipLinkId": "range",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.range",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Range",
+    "HasIcon": true,
+    "IconAssetName": "icon_range",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Range",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.rate_of_fire",
+    "Type": 14,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 20.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 5,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.6431373,
+      "g": 0.11372549,
+      "b": 0.11372549,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4716981,
+      "g": 0.09567462,
+      "b": 0.09567462,
+      "a": 1.0
+    },
+    "TooltipLinkId": "rate_of_fire",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.rate_of_fire",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rate of Fire",
+    "HasIcon": true,
+    "IconAssetName": "icon_rate_of_fire",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Rate of Fire",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.supplies",
+    "Type": 17,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 300.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 6,
+    "IsBiggerBetter": false,
+    "ProgressBarFillColor": {
+      "r": 0.5849056,
+      "g": 0.39925185,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4433962,
+      "g": 0.303533,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "TooltipLinkId": "supply_cost",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.supplies",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Supply Costs",
+    "HasIcon": true,
+    "IconAssetName": "icon_supplies",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Supply Costs",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.suppressed",
+    "Type": 12,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 100.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 3,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.8039216,
+      "g": 0.7176471,
+      "b": 0.41960785,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.953,
+      "g": 0.85072684,
+      "b": 0.49741954,
+      "a": 1.0
+    },
+    "TooltipLinkId": "suppression",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.suppressed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Suppression",
+    "HasIcon": true,
+    "IconAssetName": "icon_suppression",
+    "ProgressBarSectionLabels": "Unaffected\nSuppressed\nPinned Down",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Suppression",
+      "Unaffected\nSuppressed\nPinned Down"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.suppressed_constructs",
+    "Type": 22,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 100.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 2,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.7075472,
+      "g": 0.15018693,
+      "b": 0.65135676,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.84099996,
+      "g": 0.25482303,
+      "b": 0.783208,
+      "a": 1.0
+    },
+    "TooltipLinkId": "suppression",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.suppressed_constructs",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Suppression",
+    "HasIcon": true,
+    "IconAssetName": "icon_suppression",
+    "ProgressBarSectionLabels": "Unaffected\nOverloaded",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Suppression",
+      "Unaffected\nOverloaded"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.suppression",
+    "Type": 9,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 100.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 4,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.764151,
+      "g": 0.44286025,
+      "b": 0.19103774,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.49411765,
+      "g": 0.28235295,
+      "b": 0.12156863,
+      "a": 1.0
+    },
+    "TooltipLinkId": "suppression",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.suppression",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Suppression",
+    "HasIcon": true,
+    "IconAssetName": "icon_suppression",
+    "ProgressBarSectionLabels": "Poor Suppression\nLow Suppression\nMedium Suppression\nGood Suppression\nExcellent Suppression",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Suppression",
+      "Poor Suppression\nLow Suppression\nMedium Suppression\nGood Suppression\nExcellent Suppression"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.trade_value",
+    "Type": 18,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 200.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 6,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.5849056,
+      "g": 0.39925185,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4433962,
+      "g": 0.303533,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "TooltipLinkId": "trade_value",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.trade_value",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Trade Value",
+    "HasIcon": true,
+    "IconAssetName": "icon_trade_value",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Trade Value",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.unit_concealment",
+    "Type": 16,
+    "DefaultValue": 0.0,
+    "MinValue": -2.0,
+    "MaxValue": 16.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 9,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.3301887,
+      "g": 0.3301887,
+      "b": 0.3301887,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.24528301,
+      "g": 0.24528301,
+      "b": 0.24528301,
+      "a": 1.0
+    },
+    "TooltipLinkId": "concealment",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.unit_concealment",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Concealment",
+    "HasIcon": true,
+    "IconAssetName": "icon_concealment",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Concealment",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.unit_size",
+    "Type": 1,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 9.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 9,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.3301887,
+      "g": 0.3301887,
+      "b": 0.3301887,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.24528301,
+      "g": 0.24528301,
+      "b": 0.24528301,
+      "a": 1.0
+    },
+    "TooltipLinkId": "unit_size",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.unit_size",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Unit Size",
+    "HasIcon": true,
+    "IconAssetName": "icon_unit_size",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Unit Size",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.unit_vision",
+    "Type": 15,
+    "DefaultValue": 0.0,
+    "MinValue": 0.0,
+    "MaxValue": 15.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 10,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.5849056,
+      "g": 0.39925185,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4433962,
+      "g": 0.303533,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "TooltipLinkId": "vision",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.unit_vision",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Vision",
+    "HasIcon": true,
+    "IconAssetName": "icon_vision",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Vision",
+      ""
+    ],
+    "Icon": null
+  },
+  {
+    "name": "property.vision",
+    "Type": 4,
+    "DefaultValue": 0.0,
+    "MinValue": -1.0,
+    "MaxValue": 3.0,
+    "DecimalPlaces": 0,
+    "ProgressBarSections": 4,
+    "IsBiggerBetter": true,
+    "ProgressBarFillColor": {
+      "r": 0.5849056,
+      "g": 0.39925185,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "ProgressBarPreviewFillColor": {
+      "r": 0.4433962,
+      "g": 0.303533,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "TooltipLinkId": "vision",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "property.vision",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Vision",
+    "HasIcon": true,
+    "IconAssetName": "icon_vision",
+    "ProgressBarSectionLabels": "",
+    "m_TranslatedSectionLabels": null,
+    "m_LocalizedStrings": [
+      "Vision",
+      ""
+    ],
+    "Icon": null
+  }
+]

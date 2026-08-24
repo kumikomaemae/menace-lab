@@ -1,0 +1,275 @@
+[
+  {
+    "name": "ce.event_story_honorguard_backbone",
+    "m_GameDesignComment": "Weiwu is now available for hire.",
+    "m_LocaState": 2,
+    "m_ID": "ce.event_story_honorguard_backbone",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Weiwu is now available for hire.",
+    "DisplayDescription": "Weiwu is now available for hire.",
+    "m_LocalizedStrings": [
+      "Weiwu is now available for hire."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "ce.event_story_honorguard_dice",
+    "m_GameDesignComment": "Harlan Corlain is now available for hire",
+    "m_LocaState": 2,
+    "m_ID": "ce.event_story_honorguard_dice",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Harlan Corlain is now available for hire.",
+    "DisplayDescription": "Harlan Corlain is now available for hire.",
+    "m_LocalizedStrings": [
+      "Harlan Corlain is now available for hire."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "ce.event_story_honorguard_mock",
+    "m_GameDesignComment": "Roisin Murdock is now available for hire.",
+    "m_LocaState": 2,
+    "m_ID": "ce.event_story_honorguard_mock",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Roisin Murdock is now available for hire.",
+    "DisplayDescription": "Roisin Murdock is now available for hire.",
+    "m_LocalizedStrings": [
+      "Roisin Murdock is now available for hire."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "ce_gain_cheap_item",
+    "m_GameDesignComment": "Gain a generic item.",
+    "m_LocaState": 2,
+    "m_ID": "ce_gain_cheap_item",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain 1 Item.",
+    "DisplayDescription": "Gain 1 Item.",
+    "m_LocalizedStrings": [
+      "Gain 1 Item."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "ce_test_stuff_events_1",
+    "m_GameDesignComment": "Gain 1 Squaddie.",
+    "m_LocaState": 2,
+    "m_ID": "ce_test_stuff_events_1",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain 1 Squaddie.",
+    "DisplayDescription": "Gain 1 Squaddie.",
+    "m_LocalizedStrings": [
+      "Gain 1 Squaddie."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "cheap_items_valued_10_to_40",
+    "m_GameDesignComment": "Gain a generic item.",
+    "m_LocaState": 2,
+    "m_ID": "cheap_items_valued_10_to_40",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain 1 Item.",
+    "DisplayDescription": "Gain 1 Item.",
+    "m_LocalizedStrings": [
+      "Gain 1 Item."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "conv_effect_event_add_1_squaddies",
+    "m_GameDesignComment": "Gain 1 Squaddie.",
+    "m_LocaState": 2,
+    "m_ID": "conv_effect_event_add_1_squaddies",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain $1 <link=\"squaddies\">Squaddie</link>.",
+    "DisplayDescription": "Gain $1 <link=\"squaddies\">Squaddie</link>.",
+    "m_LocalizedStrings": [
+      "Gain $1 <link=\"squaddies\">Squaddie</link>."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "conv_effect_event_add_2_squaddies",
+    "m_GameDesignComment": "Gain 2 Squaddie.",
+    "m_LocaState": 2,
+    "m_ID": "conv_effect_event_add_2_squaddies",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain $1 <link=\"squaddies\">Squaddies</link>.",
+    "DisplayDescription": "Gain $1 <link=\"squaddies\">Squaddies</link>.",
+    "m_LocalizedStrings": [
+      "Gain $1 <link=\"squaddies\">Squaddies</link>."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "conv_effect_event_add_3_squaddies",
+    "m_GameDesignComment": "Gain 3 Squaddies.",
+    "m_LocaState": 2,
+    "m_ID": "conv_effect_event_add_3_squaddies",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain $1 <link=\"squaddies\">Squaddies</link>.",
+    "DisplayDescription": "Gain $1 <link=\"squaddies\">Squaddies</link>.",
+    "m_LocalizedStrings": [
+      "Gain $1 <link=\"squaddies\">Squaddies</link>."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "emotion_pike_cheer_up",
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotion_pike_cheer_up",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Removes all negative emotions from Pike and apply an eager emotion.",
+    "DisplayDescription": "Removes all negative emotions from Pike and apply an eager emotion.",
+    "m_LocalizedStrings": [
+      "Removes all negative emotions from Pike and apply an eager emotion."
+    ],
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "event_002_gain_high_value_item",
+    "m_GameDesignComment": "A random Item (weapon, armor or accessory) with rarity 30+",
+    "m_LocaState": 2,
+    "m_ID": "event_002_gain_high_value_item",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain an armor, accessory or weapon with high rarity.",
+    "DisplayDescription": "Gain an armor, accessory or weapon with high rarity.",
+    "m_LocalizedStrings": [
+      "Gain an armor, accessory or weapon with high rarity."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "event_002_gain_low_value_item",
+    "m_GameDesignComment": "A random Item (weapon, armor or accessory) with rarity lower than 30",
+    "m_LocaState": 2,
+    "m_ID": "event_002_gain_low_value_item",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain an armor, accessory or weapon with low rarity.",
+    "DisplayDescription": "Gain an armor, accessory or weapon with low rarity.",
+    "m_LocalizedStrings": [
+      "Gain an armor, accessory or weapon with low rarity."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "event_013_gain_high_value_item",
+    "m_GameDesignComment": "Gain a random item with rarity 30+",
+    "m_LocaState": 2,
+    "m_ID": "event_013_gain_high_value_item",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain a random item with high rarity.",
+    "DisplayDescription": "Gain a random item with high rarity.",
+    "m_LocalizedStrings": [
+      "Gain a random item with high rarity."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "event_014_gain_item",
+    "m_GameDesignComment": "Gain an accessory or weapon with rarity 30+",
+    "m_LocaState": 2,
+    "m_ID": "event_014_gain_item",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain an accessory or weapon: rarity $1+",
+    "DisplayDescription": "Gain an accessory or weapon: rarity $1+",
+    "m_LocalizedStrings": [
+      "Gain an accessory or weapon: rarity $1+"
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "event_014a_gain_item",
+    "m_GameDesignComment": "Gain a weapon of various rarities. First option: Rarity: 25 , Trade Value 40 Second option: Rarity 50, TV 65 Third op: Rare 70 , TV 110 Fourth op: Rare 28, TV 55 Fifth op: Rare 25, TV 40",
+    "m_LocaState": 2,
+    "m_ID": "event_014a_gain_item",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain a weapon with a <link=\"trade_value\">trade value</link> between $1 and $2.",
+    "DisplayDescription": "Gain a weapon with a <link=\"trade_value\">trade value</link> between $1 and $2.",
+    "m_LocalizedStrings": [
+      "Gain a weapon with a <link=\"trade_value\">trade value</link> between $1 and $2."
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "event_060_mock_test_event",
+    "m_GameDesignComment": "Gain a random item with rarity 30+",
+    "m_LocaState": 2,
+    "m_ID": "event_060_mock_test_event",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain a random item with rarity $1+",
+    "DisplayDescription": "Gain a random item with rarity $1+",
+    "m_LocalizedStrings": [
+      "Gain a random item with rarity $1+"
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  },
+  {
+    "name": "event_071_gain_weapon",
+    "m_GameDesignComment": "Gain random weapon: rarity 30-40 (has to be worth)",
+    "m_LocaState": 2,
+    "m_ID": "event_071_gain_weapon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Description": "Gain random weapon: rarity $1-$2",
+    "DisplayDescription": "Gain random weapon: rarity $1-$2",
+    "m_LocalizedStrings": [
+      "Gain random weapon: rarity $1-$2"
+    ],
+    "Effects": [
+      "(BaseGameEffect)"
+    ]
+  }
+]

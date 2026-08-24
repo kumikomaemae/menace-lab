@@ -1,0 +1,220 @@
+[
+  {
+    "name": "eft.dead_trees_1x1_test_02",
+    "TileFlag": 0,
+    "ClearGrass": false,
+    "Concealment": 3,
+    "Cover": 1,
+    "IsDestroyedByVehicle": false,
+    "HalfCoverClass": 0,
+    "DestroySound": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "eft.dead_trees_1x1_test_02",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Dead Trees",
+    "DisplayTitle": "Dead Trees",
+    "Description": "Provides: Light Cover, +$1 Concealment",
+    "DisplayDescription": "Provides: Light Cover, +$1 Concealment",
+    "Prefabs": [
+      "forest_1x1Tile"
+    ],
+    "Details": [],
+    "DestroyEffect": null,
+    "ReplaceSurfaceOnDestroy": null,
+    "SpawnOnDestroy": null,
+    "m_LocalizedStrings": [
+      "Dead Trees",
+      "Provides: Light Cover, +$1 Concealment"
+    ]
+  },
+  {
+    "name": "eft.fc_veggies_field_1x1_temperate",
+    "TileFlag": 32768,
+    "ClearGrass": true,
+    "Concealment": 0,
+    "Cover": 0,
+    "IsDestroyedByVehicle": false,
+    "HalfCoverClass": 0,
+    "DestroySound": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "eft.fc_veggies_field_1x1_temperate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Crops",
+    "DisplayTitle": "Crops",
+    "Description": "",
+    "DisplayDescription": "",
+    "Prefabs": [
+      "field_crop_a",
+      "field_crop_b",
+      "field_crop_c",
+      "field_crop_d",
+      "field_crop_e"
+    ],
+    "Details": [],
+    "DestroyEffect": null,
+    "ReplaceSurfaceOnDestroy": null,
+    "SpawnOnDestroy": null,
+    "m_LocalizedStrings": [
+      "Crops",
+      ""
+    ]
+  },
+  {
+    "name": "eft.fc_wheat_field_1x1_temperate",
+    "TileFlag": 32768,
+    "ClearGrass": true,
+    "Concealment": 4,
+    "Cover": 1,
+    "IsDestroyedByVehicle": false,
+    "HalfCoverClass": 0,
+    "DestroySound": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "eft.fc_wheat_field_1x1_temperate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Wheat Field",
+    "DisplayTitle": "Wheat Field",
+    "Description": "Provides: Light Cover, +$1 Concealment",
+    "DisplayDescription": "Provides: Light Cover, +$1 Concealment",
+    "Prefabs": [
+      "field_wheat_a",
+      "field_wheat_b",
+      "field_wheat_c"
+    ],
+    "Details": [],
+    "DestroyEffect": null,
+    "ReplaceSurfaceOnDestroy": null,
+    "SpawnOnDestroy": null,
+    "m_LocalizedStrings": [
+      "Wheat Field",
+      "Provides: Light Cover, +$1 Concealment"
+    ]
+  },
+  {
+    "name": "eft.light_forest_1x1_temperate",
+    "TileFlag": 65536,
+    "ClearGrass": false,
+    "Concealment": 4,
+    "Cover": 1,
+    "IsDestroyedByVehicle": true,
+    "HalfCoverClass": 3,
+    "DestroySound": {
+      "bankId": 3,
+      "itemId": 1674047980
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "eft.light_forest_1x1_temperate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Sparse Forest",
+    "DisplayTitle": "Sparse Forest",
+    "Description": "Sparse forest that can be entered. Provides light cover and +$1 concealment.",
+    "DisplayDescription": "Sparse forest that can be entered. Provides light cover and +$1 concealment.",
+    "Prefabs": [
+      "temperate_nature_light_mix_trees_1",
+      "temperate_nature_light_mix_trees_0",
+      "temperate_nature_light_mix_trees_2",
+      "temperate_nature_light_mix_trees_3",
+      "temperate_nature_light_mix_trees_4",
+      "temperate_nature_light_mix_trees_5",
+      "temperate_nature_light_mix_trees_6",
+      "temperate_nature_light_mix_trees_7"
+    ],
+    "Details": [
+      "tree_fir_2_anim",
+      "tree_fir_3_anim",
+      "P_Spruce_01_Anim",
+      "P_Spruce_00_Anim"
+    ],
+    "DestroyEffect": "building_destroy_forest_temperate_01",
+    "ReplaceSurfaceOnDestroy": null,
+    "SpawnOnDestroy": null,
+    "m_LocalizedStrings": [
+      "Sparse Forest",
+      "Sparse forest that can be entered. Provides light cover and +$1 concealment."
+    ]
+  },
+  {
+    "name": "eft.sparse_forest_1x1_rockydesert",
+    "TileFlag": 65536,
+    "ClearGrass": false,
+    "Concealment": 4,
+    "Cover": 1,
+    "IsDestroyedByVehicle": true,
+    "HalfCoverClass": 3,
+    "DestroySound": {
+      "bankId": 3,
+      "itemId": 1674047980
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "eft.sparse_forest_1x1_rockydesert",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Sparse Forest",
+    "DisplayTitle": "Sparse Forest",
+    "Description": "Sparse forest that can be entered. Provides light cover and +$1 concealment.",
+    "DisplayDescription": "Sparse forest that can be entered. Provides light cover and +$1 concealment.",
+    "Prefabs": [
+      "forest_sparse_deadtree_mix_00",
+      "forest_sparse_deadtree_mix_01",
+      "forest_sparse_deadtree_mix_02"
+    ],
+    "Details": [],
+    "DestroyEffect": "building_destroy_forest_temperate_01",
+    "ReplaceSurfaceOnDestroy": null,
+    "SpawnOnDestroy": null,
+    "m_LocalizedStrings": [
+      "Sparse Forest",
+      "Sparse forest that can be entered. Provides light cover and +$1 concealment."
+    ]
+  },
+  {
+    "name": "eft.temperate_tall_grass",
+    "TileFlag": 32768,
+    "ClearGrass": false,
+    "Concealment": 3,
+    "Cover": 1,
+    "IsDestroyedByVehicle": false,
+    "HalfCoverClass": 2,
+    "DestroySound": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "eft.temperate_tall_grass",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Tall Grass",
+    "DisplayTitle": "Tall Grass",
+    "Description": "Provides: Light Cover, +$1 Concealment",
+    "DisplayDescription": "Provides: Light Cover, +$1 Concealment",
+    "Prefabs": [
+      "p.tallgrass_00"
+    ],
+    "Details": [],
+    "DestroyEffect": null,
+    "ReplaceSurfaceOnDestroy": null,
+    "SpawnOnDestroy": null,
+    "m_LocalizedStrings": [
+      "Tall Grass",
+      "Provides: Light Cover, +$1 Concealment"
+    ]
+  }
+]

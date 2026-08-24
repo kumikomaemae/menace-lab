@@ -1,0 +1,1516 @@
+[
+  {
+    "name": "accessory",
+    "TagType": 56,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "accessory",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Accessory",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Accessory"
+    ]
+  },
+  {
+    "name": "accurate",
+    "TagType": 10,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "accurate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Accurate",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Accurate"
+    ]
+  },
+  {
+    "name": "airpower",
+    "TagType": 76,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "airpower",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Air Power",
+    "Description": "Airpower OCIs utilize attack craft employing nap-of-the-terra tactics to stay clear of enemy anti-air. Once called upon, they can emerge and fly right to the hostile combat zone for quick reaction fire.\n\nProcedure: this asset must be called upon without selecting a target. The craft will take a while to arrive and then nestle into the terrain, hiding from enemies. However, it cannot loiter for long so after it has arrived it is best to use its assets as soon as possible before enemy presence drives it from the zone and the ability is wasted.\n\nHaving the same Airpower OCI installed multiple times allows it to be called in simultaneously multiple times.",
+    "DisplayDescription": "Airpower OCIs utilize attack craft employing nap-of-the-terra tactics to stay clear of enemy anti-air. Once called upon, they can emerge and fly right to the hostile combat zone for quick reaction fire.\n\nProcedure: this asset must be called upon without selecting a target. The craft will take a while to arrive and then nestle into the terrain, hiding from enemies. However, it cannot loiter for long so after it has arrived it is best to use its assets as soon as possible before enemy presence drives it from the zone and the ability is wasted.\n\nHaving the same Airpower OCI installed multiple times allows it to be called in simultaneously multiple times.",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Air Power"
+    ]
+  },
+  {
+    "name": "anti_infantry",
+    "TagType": 52,
+    "IsVisible": false,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "anti_infantry",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Infantry",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "infantry"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Anti-Infantry"
+    ]
+  },
+  {
+    "name": "anti_structure",
+    "TagType": 22,
+    "IsVisible": true,
+    "Value": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "anti_structure",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Structure",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "structure"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Anti-Structure"
+    ]
+  },
+  {
+    "name": "anti_vehicle",
+    "TagType": 25,
+    "IsVisible": true,
+    "Value": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "anti_vehicle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Vehicle",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "vehicle"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Anti-Vehicle"
+    ]
+  },
+  {
+    "name": "area_of_effect",
+    "TagType": 20,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "area_of_effect",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Area of Effect",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Area of Effect"
+    ]
+  },
+  {
+    "name": "armor_damaging",
+    "TagType": 32,
+    "IsVisible": true,
+    "Value": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor_damaging",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Armor Damaging",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "heavy_armor"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Armor Damaging"
+    ]
+  },
+  {
+    "name": "armor_piercing",
+    "TagType": 4,
+    "IsVisible": true,
+    "Value": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "armor_piercing",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Armor Piercing",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "heavy_armor"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Armor Piercing"
+    ]
+  },
+  {
+    "name": "assault_rifle",
+    "TagType": 34,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "assault_rifle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Assault Rifle",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Assault Rifle"
+    ]
+  },
+  {
+    "name": "battle_rifle",
+    "TagType": 35,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "battle_rifle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Battle Rifle",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Battle Rifle"
+    ]
+  },
+  {
+    "name": "camouflage",
+    "TagType": 37,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "camouflage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camouflage",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Camouflage"
+    ]
+  },
+  {
+    "name": "commodity",
+    "TagType": 53,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "commodity",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Commodity",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Commodity"
+    ]
+  },
+  {
+    "name": "crafting_material",
+    "TagType": 73,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "crafting_material",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Crafting Material",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Crafting Material"
+    ]
+  },
+  {
+    "name": "demoralizing",
+    "TagType": 11,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "demoralizing",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Demoralizing",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Demoralizing"
+    ]
+  },
+  {
+    "name": "deploy",
+    "TagType": 9,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "deploy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Deploy",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Deploy"
+    ]
+  },
+  {
+    "name": "deployable",
+    "TagType": 40,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "deployable",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Deployable",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Deployable"
+    ]
+  },
+  {
+    "name": "destructible",
+    "TagType": 57,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "destructible",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Destructible",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Destructible"
+    ]
+  },
+  {
+    "name": "disabling",
+    "TagType": 39,
+    "IsVisible": false,
+    "Value": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "disabling",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Disabling",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Disabling"
+    ]
+  },
+  {
+    "name": "drug",
+    "TagType": 67,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "drug",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Drug",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Drug"
+    ]
+  },
+  {
+    "name": "emp",
+    "TagType": 27,
+    "IsVisible": true,
+    "Value": 4,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emp",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "EMP",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "machine"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "EMP"
+    ]
+  },
+  {
+    "name": "energy",
+    "TagType": 30,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "energy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Energy",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Energy"
+    ]
+  },
+  {
+    "name": "flexible",
+    "TagType": 26,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "flexible",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Flexible",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Flexible"
+    ]
+  },
+  {
+    "name": "grenade",
+    "TagType": 41,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "grenade",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Grenade",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Grenade"
+    ]
+  },
+  {
+    "name": "hazardous",
+    "TagType": 18,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hazardous",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hazardous",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Hazardous"
+    ]
+  },
+  {
+    "name": "heavy_armor",
+    "TagType": 0,
+    "IsVisible": true,
+    "Value": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "heavy_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Heavy Armor",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "low_penetration"
+    ],
+    "BadAgainst": [
+      "armor_piercing",
+      "armor_damaging"
+    ],
+    "m_LocalizedStrings": [
+      "Heavy Armor"
+    ]
+  },
+  {
+    "name": "high_rate_of_fire",
+    "TagType": 15,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "high_rate_of_fire",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "High Rate of Fire",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "High Rate of Fire"
+    ]
+  },
+  {
+    "name": "horde",
+    "TagType": 1,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "horde",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Horde",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Horde"
+    ]
+  },
+  {
+    "name": "hovering",
+    "TagType": 69,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hovering",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hovering",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Hovering"
+    ]
+  },
+  {
+    "name": "ignores_cover",
+    "TagType": 3,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "ignores_cover",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Ignores Cover",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Ignores Cover"
+    ]
+  },
+  {
+    "name": "inaccurate",
+    "TagType": 19,
+    "IsVisible": true,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "inaccurate",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Inaccurate",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "long_range"
+    ],
+    "m_LocalizedStrings": [
+      "Inaccurate"
+    ]
+  },
+  {
+    "name": "incendiary",
+    "TagType": 21,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "incendiary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Incendiary",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Incendiary"
+    ]
+  },
+  {
+    "name": "indirect_fire",
+    "TagType": 24,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "indirect_fire",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Indirect Fire",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Indirect Fire"
+    ]
+  },
+  {
+    "name": "infantry",
+    "TagType": 8,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "infantry",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Infantry",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "anti_infantry"
+    ],
+    "m_LocalizedStrings": [
+      "Infantry"
+    ]
+  },
+  {
+    "name": "jam",
+    "TagType": 46,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "jam",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Jam",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Jam"
+    ]
+  },
+  {
+    "name": "jetpack",
+    "TagType": 72,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "jetpack",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Jetpack",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Jetpack"
+    ]
+  },
+  {
+    "name": "large",
+    "TagType": 65,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "large",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Large",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Large"
+    ]
+  },
+  {
+    "name": "light_armor",
+    "TagType": 38,
+    "IsVisible": false,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "light_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Light Armor",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Light Armor"
+    ]
+  },
+  {
+    "name": "limited_ammo",
+    "TagType": 16,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "limited_ammo",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Limited Ammo",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Limited Ammo"
+    ]
+  },
+  {
+    "name": "long_range",
+    "TagType": 7,
+    "IsVisible": true,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "long_range",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Long Range",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "short_range",
+      "inaccurate"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Long Range"
+    ]
+  },
+  {
+    "name": "low_penetration",
+    "TagType": 14,
+    "IsVisible": true,
+    "Value": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "low_penetration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Low Penetration",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "heavy_armor"
+    ],
+    "m_LocalizedStrings": [
+      "Low Penetration"
+    ]
+  },
+  {
+    "name": "low_quality",
+    "TagType": 17,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "low_quality",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Low Quality",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Low Quality"
+    ]
+  },
+  {
+    "name": "machine",
+    "TagType": 31,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "machine",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Machine",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "emp"
+    ],
+    "m_LocalizedStrings": [
+      "Machine"
+    ]
+  },
+  {
+    "name": "many_accessories",
+    "TagType": 36,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "many_accessories",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Many Accessories",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Many Accessories"
+    ]
+  },
+  {
+    "name": "massive_explosion",
+    "TagType": 64,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "massive_explosion",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Massive Explosion",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Massive Explosion"
+    ]
+  },
+  {
+    "name": "medium_armor",
+    "TagType": 74,
+    "IsVisible": false,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "medium_armor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Medium Armor",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Medium Armor"
+    ]
+  },
+  {
+    "name": "mine",
+    "TagType": 63,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mine",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mine",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Mine"
+    ]
+  },
+  {
+    "name": "mini_boss",
+    "TagType": 61,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mini_boss",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mini-Boss",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Mini-Boss"
+    ]
+  },
+  {
+    "name": "minimum_range",
+    "TagType": 13,
+    "IsVisible": true,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "minimum_range",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Minimum Range",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "short_range"
+    ],
+    "m_LocalizedStrings": [
+      "Minimum Range"
+    ]
+  },
+  {
+    "name": "mobile",
+    "TagType": 42,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mobile",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mobile",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Mobile"
+    ]
+  },
+  {
+    "name": "motorized_infantry",
+    "TagType": 68,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "motorized_infantry",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mounted",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Mounted"
+    ]
+  },
+  {
+    "name": "orbital",
+    "TagType": 75,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "orbital",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Orbital",
+    "Description": "The Impetus can be positioned for low orbit fire support. After a target is selected, the weapon will be fired from the ship. Expect a delay while using such weapons.\n\nNote: having the same Orbital OCI installed multiple times means they can be used simultaneously.",
+    "DisplayDescription": "The Impetus can be positioned for low orbit fire support. After a target is selected, the weapon will be fired from the ship. Expect a delay while using such weapons.\n\nNote: having the same Orbital OCI installed multiple times means they can be used simultaneously.",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Orbital"
+    ]
+  },
+  {
+    "name": "projectile",
+    "TagType": 29,
+    "IsVisible": true,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "projectile",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Projectile",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Projectile"
+    ]
+  },
+  {
+    "name": "rocket",
+    "TagType": 60,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "rocket",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rocket",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Rocket"
+    ]
+  },
+  {
+    "name": "scanner",
+    "TagType": 50,
+    "IsVisible": false,
+    "Value": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "scanner",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Scanner",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "stealth",
+      "camouflage"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Scanner"
+    ]
+  },
+  {
+    "name": "scatter",
+    "TagType": 12,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "scatter",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Scatter",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Scatter"
+    ]
+  },
+  {
+    "name": "short_range",
+    "TagType": 6,
+    "IsVisible": true,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "short_range",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Short Range",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "minimum_range"
+    ],
+    "BadAgainst": [
+      "long_range"
+    ],
+    "m_LocalizedStrings": [
+      "Short Range"
+    ]
+  },
+  {
+    "name": "shotgun",
+    "TagType": 51,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "shotgun",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Shotgun",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Shotgun"
+    ]
+  },
+  {
+    "name": "smg",
+    "TagType": 33,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "smg",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "SMG",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "SMG"
+    ]
+  },
+  {
+    "name": "smoke",
+    "TagType": 2,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "smoke",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Smoke",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Smoke"
+    ]
+  },
+  {
+    "name": "sniper",
+    "TagType": 28,
+    "IsVisible": true,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "sniper",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Sniper",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "weapons_team"
+    ],
+    "BadAgainst": [
+      "horde"
+    ],
+    "m_LocalizedStrings": [
+      "Sniper"
+    ]
+  },
+  {
+    "name": "special_weapon",
+    "TagType": -1,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "special_weapon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Special Weapon",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Special Weapon"
+    ]
+  },
+  {
+    "name": "squad_weapon",
+    "TagType": 58,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "squad_weapon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Squad Weapon",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Squad Weapon"
+    ]
+  },
+  {
+    "name": "stance",
+    "TagType": 59,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stance",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Stance",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Stance"
+    ]
+  },
+  {
+    "name": "stealth",
+    "TagType": 49,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "stealth",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Stealth",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "scanner"
+    ],
+    "m_LocalizedStrings": [
+      "Stealth"
+    ]
+  },
+  {
+    "name": "structure",
+    "TagType": 48,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "structure",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Structure",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "anti_structure"
+    ],
+    "m_LocalizedStrings": [
+      "Structure"
+    ]
+  },
+  {
+    "name": "suppressive",
+    "TagType": 5,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "suppressive",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Suppressive",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Suppressive"
+    ]
+  },
+  {
+    "name": "tank",
+    "TagType": 54,
+    "IsVisible": false,
+    "Value": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "tank",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Tank",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [
+      "low_penetration"
+    ],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Tank"
+    ]
+  },
+  {
+    "name": "unique",
+    "TagType": 45,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "unique",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Unique",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Unique"
+    ]
+  },
+  {
+    "name": "utility",
+    "TagType": 43,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "utility",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Utility",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Utility"
+    ]
+  },
+  {
+    "name": "vehicle",
+    "TagType": 47,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "vehicle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Vehicle",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "anti_vehicle"
+    ],
+    "m_LocalizedStrings": [
+      "Vehicle"
+    ]
+  },
+  {
+    "name": "vehicle_weapon",
+    "TagType": 23,
+    "IsVisible": true,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "vehicle_weapon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Vehicle Weapon",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Vehicle Weapon"
+    ]
+  },
+  {
+    "name": "vip",
+    "TagType": 71,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "vip",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "VIP",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "VIP"
+    ]
+  },
+  {
+    "name": "walker",
+    "TagType": 55,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "walker",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Walker",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Walker"
+    ]
+  },
+  {
+    "name": "weapon",
+    "TagType": 44,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weapon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Weapon",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Weapon"
+    ]
+  },
+  {
+    "name": "weapons_team",
+    "TagType": 62,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "weapons_team",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Weapons Team",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [
+      "sniper"
+    ],
+    "m_LocalizedStrings": [
+      "Weapons Team"
+    ]
+  },
+  {
+    "name": "xeno",
+    "TagType": 70,
+    "IsVisible": false,
+    "Value": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "xeno",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Xeno",
+    "Description": "",
+    "DisplayDescription": "",
+    "GoodAgainst": [],
+    "BadAgainst": [],
+    "m_LocalizedStrings": [
+      "Xeno"
+    ]
+  }
+]

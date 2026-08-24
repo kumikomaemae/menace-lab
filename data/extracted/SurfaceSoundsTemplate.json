@@ -1,0 +1,316 @@
+[
+  {
+    "name": "construct_soldier_movement_sounds",
+    "ConcreteSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "MetalSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SandSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "EarthSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SnowSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "WaterSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "RuinsSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SandStoneSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "MudSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "GrassSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "GlassSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "ForestSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "RockSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ]
+  },
+  {
+    "name": "human_steps_heavy_movement_sounds",
+    "ConcreteSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "MetalSounds": [
+      {
+        "bankId": 1954047316,
+        "itemId": 1394748450
+      }
+    ],
+    "SandSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "EarthSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SnowSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "WaterSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "RuinsSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SandStoneSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "MudSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "GrassSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "GlassSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "ForestSounds": [],
+    "RockSounds": []
+  },
+  {
+    "name": "human_steps_movement_sounds",
+    "ConcreteSounds": [
+      {
+        "bankId": 902099328,
+        "itemId": 476
+      }
+    ],
+    "MetalSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SandSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "EarthSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SnowSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "WaterSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "RuinsSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "SandStoneSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "MudSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "GrassSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "GlassSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "ForestSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ],
+    "RockSounds": [
+      {
+        "bankId": 883172872,
+        "itemId": 476
+      }
+    ]
+  },
+  {
+    "name": "walker_movement_sounds",
+    "ConcreteSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "MetalSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "SandSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "EarthSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "SnowSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "WaterSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "RuinsSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "SandStoneSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "MudSounds": [
+      {
+        "bankId": 807825984,
+        "itemId": 476
+      }
+    ],
+    "GrassSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "GlassSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "ForestSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ],
+    "RockSounds": [
+      {
+        "bankId": 885598936,
+        "itemId": 476
+      }
+    ]
+  }
+]

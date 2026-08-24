@@ -1,0 +1,36 @@
+{
+  "manifestVersion": 2,
+  "name": "SquadScale-Test",
+  "version": "1.0.0",
+  "author": "Maemae",
+  "loadOrder": 100,
+  "patches": {
+    "EntityTemplate": {
+      "enemy.rogue_army_infantry": {
+        "ElementsMin": 15,
+        "ElementsMax": 15,
+        "Properties.MaxElements": 15
+      },
+      "enemy.rogue_army_conscripts": {
+        "ElementsMin": 15,
+        "ElementsMax": 15,
+        "Properties.MaxElements": 15
+      }
+    }
+  },
+  "templates": {
+    "EntityTemplate": {
+      "enemy.rogue_army_infantry": {
+        "ElementsMin": 15,
+        "ElementsMax": 15,
+        "Properties.MaxElements": 15
+      },
+      "enemy.rogue_army_conscripts": {
+        "ElementsMin": 15,
+        "ElementsMax": 15,
+        "Properties.MaxElements": 15
+      }
+    }
+  },
+  "assets": {}
+}

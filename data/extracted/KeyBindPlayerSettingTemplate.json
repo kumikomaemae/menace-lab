@@ -1,0 +1,835 @@
+[
+  {
+    "name": "dev_key_bind_cam_load_position",
+    "Type": 32,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_load_position",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Load Camera Position",
+    "m_LocalizedStrings": [
+      "Load Camera Position"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_move_down",
+    "Type": 8,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_move_down",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Move Down",
+    "m_LocalizedStrings": [
+      "Camera Move Down"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_move_up",
+    "Type": 9,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_move_up",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Move Up",
+    "m_LocalizedStrings": [
+      "Camera Move Up"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_pitch_down",
+    "Type": 13,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_pitch_down",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Pitch Down",
+    "m_LocalizedStrings": [
+      "Camera Pitch Down"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_pitch_up",
+    "Type": 12,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_pitch_up",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Pitch Up",
+    "m_LocalizedStrings": [
+      "Camera Pitch Up"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_roll_left",
+    "Type": 14,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_roll_left",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Roll Left",
+    "m_LocalizedStrings": [
+      "Camera Roll Left"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_roll_right",
+    "Type": 15,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_roll_right",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Roll Right",
+    "m_LocalizedStrings": [
+      "Camera Roll Right"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_save_position",
+    "Type": 31,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_save_position",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Save Camera Position",
+    "m_LocalizedStrings": [
+      "Save Camera Position"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_yaw_left",
+    "Type": 10,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_yaw_left",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Yaw Left",
+    "m_LocalizedStrings": [
+      "Camera Yaw Left"
+    ]
+  },
+  {
+    "name": "dev_key_bind_cam_yaw_right",
+    "Type": 11,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_cam_yaw_right",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Camera Yaw Right",
+    "m_LocalizedStrings": [
+      "Camera Yaw Right"
+    ]
+  },
+  {
+    "name": "dev_key_bind_log_debug_infos",
+    "Type": 3,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_log_debug_infos",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Log Debug Infos",
+    "m_LocalizedStrings": [
+      "Log Debug Infos"
+    ]
+  },
+  {
+    "name": "dev_key_bind_reload_loca",
+    "Type": 46,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_reload_loca",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Reload Loca",
+    "m_LocalizedStrings": [
+      "Reload Loca"
+    ]
+  },
+  {
+    "name": "dev_key_bind_toggle_cheat_menu",
+    "Type": 35,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_toggle_cheat_menu",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toggle Cheat Menu",
+    "m_LocalizedStrings": [
+      "Toggle Cheat Menu"
+    ]
+  },
+  {
+    "name": "dev_key_bind_toggle_cursor",
+    "Type": 34,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_toggle_cursor",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toggle Cursor",
+    "m_LocalizedStrings": [
+      "Toggle Cursor"
+    ]
+  },
+  {
+    "name": "dev_key_bind_toggle_fps",
+    "Type": 2,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_toggle_fps",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toggle FPS",
+    "m_LocalizedStrings": [
+      "Toggle FPS"
+    ]
+  },
+  {
+    "name": "dev_key_bind_toggle_pause_game",
+    "Type": 36,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_toggle_pause_game",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toggle Pause Game",
+    "m_LocalizedStrings": [
+      "Toggle Pause Game"
+    ]
+  },
+  {
+    "name": "dev_key_bind_toggle_slow_cam_pan",
+    "Type": 37,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_key_bind_toggle_slow_cam_pan",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toggle Slow Camera Pan",
+    "m_LocalizedStrings": [
+      "Toggle Slow Camera Pan"
+    ]
+  },
+  {
+    "name": "key_bind_back",
+    "Type": 44,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_back",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Back / Menu",
+    "m_LocalizedStrings": [
+      "Back / Menu"
+    ]
+  },
+  {
+    "name": "key_bind_cam_pan_down",
+    "Type": 4,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_pan_down",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pan Camera Down",
+    "m_LocalizedStrings": [
+      "Pan Camera Down"
+    ]
+  },
+  {
+    "name": "key_bind_cam_pan_left",
+    "Type": 5,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_pan_left",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pan Camera Left",
+    "m_LocalizedStrings": [
+      "Pan Camera Left"
+    ]
+  },
+  {
+    "name": "key_bind_cam_pan_right",
+    "Type": 6,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_pan_right",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pan Camera Right",
+    "m_LocalizedStrings": [
+      "Pan Camera Right"
+    ]
+  },
+  {
+    "name": "key_bind_cam_pan_up",
+    "Type": 7,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_pan_up",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pan Camera Up",
+    "m_LocalizedStrings": [
+      "Pan Camera Up"
+    ]
+  },
+  {
+    "name": "key_bind_cam_rotate_left",
+    "Type": 16,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_rotate_left",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rotate Camera Left",
+    "m_LocalizedStrings": [
+      "Rotate Camera Left"
+    ]
+  },
+  {
+    "name": "key_bind_cam_rotate_right",
+    "Type": 17,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_rotate_right",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rotate Camera Right",
+    "m_LocalizedStrings": [
+      "Rotate Camera Right"
+    ]
+  },
+  {
+    "name": "key_bind_cam_zoom_in",
+    "Type": 18,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_zoom_in",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Zoom In",
+    "m_LocalizedStrings": [
+      "Zoom In"
+    ]
+  },
+  {
+    "name": "key_bind_cam_zoom_out",
+    "Type": 19,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_cam_zoom_out",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Zoom Out",
+    "m_LocalizedStrings": [
+      "Zoom Out"
+    ]
+  },
+  {
+    "name": "key_bind_end_turn",
+    "Type": 43,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_end_turn",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "End Turn",
+    "m_LocalizedStrings": [
+      "End Turn"
+    ]
+  },
+  {
+    "name": "key_bind_pin_tooltip",
+    "Type": 48,
+    "Default": {
+      "CanBeBoundToMouseButtons": true,
+      "IsBoundToMouseButton": true
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_pin_tooltip",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pin Tooltip",
+    "m_LocalizedStrings": [
+      "Pin Tooltip"
+    ]
+  },
+  {
+    "name": "key_bind_quick_load",
+    "Type": 0,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_quick_load",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Quick Load",
+    "m_LocalizedStrings": [
+      "Quick Load"
+    ]
+  },
+  {
+    "name": "key_bind_quick_save",
+    "Type": 1,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_quick_save",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Quick Save",
+    "m_LocalizedStrings": [
+      "Quick Save"
+    ]
+  },
+  {
+    "name": "key_bind_select_enter_skill",
+    "Type": 24,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_enter_skill",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Enter Skill",
+    "m_LocalizedStrings": [
+      "Select Enter Skill"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill1",
+    "Type": 25,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill1",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 1",
+    "m_LocalizedStrings": [
+      "Select Item Skill 1"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill10",
+    "Type": 42,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill10",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 10",
+    "m_LocalizedStrings": [
+      "Select Item Skill 10"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill2",
+    "Type": 26,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill2",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 2",
+    "m_LocalizedStrings": [
+      "Select Item Skill 2"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill3",
+    "Type": 27,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill3",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 3",
+    "m_LocalizedStrings": [
+      "Select Item Skill 3"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill4",
+    "Type": 28,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill4",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 4",
+    "m_LocalizedStrings": [
+      "Select Item Skill 4"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill5",
+    "Type": 29,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill5",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 5",
+    "m_LocalizedStrings": [
+      "Select Item Skill 5"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill6",
+    "Type": 30,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill6",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 6",
+    "m_LocalizedStrings": [
+      "Select Item Skill 6"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill7",
+    "Type": 39,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill7",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 7",
+    "m_LocalizedStrings": [
+      "Select Item Skill 7"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill8",
+    "Type": 40,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill8",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 8",
+    "m_LocalizedStrings": [
+      "Select Item Skill 8"
+    ]
+  },
+  {
+    "name": "key_bind_select_item_skill9",
+    "Type": 41,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_item_skill9",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Item Skill 9",
+    "m_LocalizedStrings": [
+      "Select Item Skill 9"
+    ]
+  },
+  {
+    "name": "key_bind_select_next_unit",
+    "Type": 20,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_next_unit",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Next Unit",
+    "m_LocalizedStrings": [
+      "Select Next Unit"
+    ]
+  },
+  {
+    "name": "key_bind_select_previous_unit",
+    "Type": 21,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_previous_unit",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Previous Unit",
+    "m_LocalizedStrings": [
+      "Select Previous Unit"
+    ]
+  },
+  {
+    "name": "key_bind_select_rotate_skill",
+    "Type": 38,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_rotate_skill",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Rotate Skill",
+    "m_LocalizedStrings": [
+      "Select Rotate Skill"
+    ]
+  },
+  {
+    "name": "key_bind_select_stance_skill",
+    "Type": 23,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_select_stance_skill",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Select Stance Skill",
+    "m_LocalizedStrings": [
+      "Select Stance Skill"
+    ]
+  },
+  {
+    "name": "key_bind_show_line_of_sight",
+    "Type": 45,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_show_line_of_sight",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Show Line Of Sight",
+    "m_LocalizedStrings": [
+      "Show Line Of Sight"
+    ]
+  },
+  {
+    "name": "key_bind_toggle_bug_reporter",
+    "Type": 47,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_toggle_bug_reporter",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Show Bug Reporter",
+    "m_LocalizedStrings": [
+      "Show Bug Reporter"
+    ]
+  },
+  {
+    "name": "key_bind_toggle_objective_areas",
+    "Type": 22,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_toggle_objective_areas",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Show Objective Areas",
+    "m_LocalizedStrings": [
+      "Show Objective Areas"
+    ]
+  },
+  {
+    "name": "key_bind_toggle_ui",
+    "Type": 33,
+    "Default": {
+      "CanBeBoundToMouseButtons": false,
+      "IsBoundToMouseButton": false
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "key_bind_toggle_ui",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toggle UI",
+    "m_LocalizedStrings": [
+      "Toggle UI"
+    ]
+  }
+]

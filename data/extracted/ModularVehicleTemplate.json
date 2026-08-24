@@ -1,0 +1,202 @@
+[
+  {
+    "name": "modular_vehicle_atv",
+    "Type": 1,
+    "NeverBlockLightSlot": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_atv",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 1,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_battle_tank",
+    "Type": 7,
+    "NeverBlockLightSlot": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_battle_tank",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 2,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      },
+      {
+        "SlotType": 0,
+        "TransformName": "turret_mount_03",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "UseRelativeAimAnchor": 1
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_carrier",
+    "Type": 0,
+    "NeverBlockLightSlot": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_carrier",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 2,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 1,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      },
+      {
+        "SlotType": 0,
+        "TransformName": "chassis_mount_02",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_heavy_tank",
+    "Type": 8,
+    "NeverBlockLightSlot": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_heavy_tank",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 0,
+        "TransformName": "chassis_mount_02",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_heavy_walker",
+    "Type": 5,
+    "NeverBlockLightSlot": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_heavy_walker",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 2,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      },
+      {
+        "SlotType": 2,
+        "TransformName": "chassis_mount_02",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_ifv",
+    "Type": 2,
+    "NeverBlockLightSlot": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_ifv",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 2,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 1,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      },
+      {
+        "SlotType": 0,
+        "TransformName": "chassis_mount_02",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_light_walker",
+    "Type": 4,
+    "NeverBlockLightSlot": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_light_walker",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 1,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_medium_walker",
+    "Type": 5,
+    "NeverBlockLightSlot": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_medium_walker",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 1,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      },
+      {
+        "SlotType": 1,
+        "TransformName": "chassis_mount_02",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  },
+  {
+    "name": "modular_vehicle_pirate_truck",
+    "Type": 3,
+    "NeverBlockLightSlot": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "modular_vehicle_pirate_truck",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Slots": [
+      {
+        "SlotType": 1,
+        "TransformName": "chassis_mount_01",
+        "AllowsLightWeaponToBeIntegrated": 0,
+        "SecondTransformName": "turret_mount_02",
+        "UseRelativeAimAnchor": 0
+      }
+    ]
+  }
+]

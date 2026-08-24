@@ -1,0 +1,61 @@
+[
+  {
+    "name": "item_list.initial_pack_placeholder",
+    "m_GameDesignComment": "Placeholder for future reference",
+    "m_LocaState": 1,
+    "m_ID": "item_list.initial_pack_placeholder",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Assault",
+    "DisplayTitle": "Assault",
+    "Items": [
+      {
+        "Title": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Name",
+          "m_DefaultTranslation": "AT Grenade",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "ShortName": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "ShortName",
+          "m_DefaultTranslation": "AT Gren",
+          "m_AllowPlaceholders": 0,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Description": {
+          "m_Category": 7,
+          "m_Id": "",
+          "m_CategoryName": "Items",
+          "m_FieldName": "Desc",
+          "m_DefaultTranslation": "A specialized anti-tank grenade that can make short work of most light and medium vehicles. The main drawback is the close distance needed to employ the grenade against a mobile target.",
+          "m_AllowPlaceholders": 1,
+          "m_Placeholders": [],
+          "m_SetParentDirty": 0
+        },
+        "Icon": "accessory_07_186x186",
+        "Tags": [],
+        "Rarity": 20,
+        "MinCampaignProgress": 0,
+        "TradeValue": 40,
+        "BlackMarketMaxQuantity": 1,
+        "m_GameDesignComment": "",
+        "m_LocaState": 2,
+        "m_ID": "accessory.anti_tank_grenade_tier2",
+        "m_IsGarbage": 0,
+        "m_IsInitialized": 0,
+        "name": "accessory.anti_tank_grenade_tier2"
+      }
+    ],
+    "m_LocalizedStrings": [
+      "Assault"
+    ]
+  }
+]

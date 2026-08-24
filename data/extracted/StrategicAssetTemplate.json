@@ -1,0 +1,1783 @@
+[
+  {
+    "name": "crippled_infrastructure",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "crippled_infrastructure",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Crippled Infrastructure",
+    "Description": "The severing of key migration routes has resulted in significant degradation of the swarm's infrastructure.\n\n- Upon completion, alien  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation.",
+    "DisplayDescription": "The severing of key migration routes has resulted in significant degradation of the swarm's infrastructure.\n\n- Upon completion, alien  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Crippled Infrastructure",
+      "The severing of key migration routes has resulted in significant degradation of the swarm's infrastructure.\n\n- Upon completion, alien  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "denied_advantage",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "denied_advantage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Denied Advantage",
+    "Description": "Repelling this large-scale offensive in an exemplary display of combat readiness has significantly degraded enemy morale. Local scouts had observed the vast swarm advancing toward the city and have already reported your actions in halting the assault to their command structure. \n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%.",
+    "DisplayDescription": "Repelling this large-scale offensive in an exemplary display of combat readiness has significantly degraded enemy morale. Local scouts had observed the vast swarm advancing toward the city and have already reported your actions in halting the assault to their command structure. \n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%.",
+    "m_LocalizedStrings": [
+      "Denied Advantage",
+      "Repelling this large-scale offensive in an exemplary display of combat readiness has significantly degraded enemy morale. Local scouts had observed the vast swarm advancing toward the city and have already reported your actions in halting the assault to their command structure. \n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_18_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "engineering_experts",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "engineering_experts",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Expert Engineers",
+    "Description": "The local engineering guild is very grateful for how we handled this mission and grants us support from some of their most experiences engineers. \n\n- Reduce Vehicle <link=\"supply_cost\">Supply Costs</link> by $1% for this operation.",
+    "DisplayDescription": "The local engineering guild is very grateful for how we handled this mission and grants us support from some of their most experiences engineers. \n\n- Reduce Vehicle <link=\"supply_cost\">Supply Costs</link> by $1% for this operation.",
+    "m_LocalizedStrings": [
+      "Expert Engineers",
+      "The local engineering guild is very grateful for how we handled this mission and grants us support from some of their most experiences engineers. \n\n- Reduce Vehicle <link=\"supply_cost\">Supply Costs</link> by $1% for this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_15_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "forward_outpost",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "forward_outpost",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Forward Outpost",
+    "Description": "Securing forward outposts along the frontline enabled the establishment of a robust resupply and maintenance network.\n\n- Upon completion, increase  <link=\"supply_cost\">supplies</link> by $1%.",
+    "DisplayDescription": "Securing forward outposts along the frontline enabled the establishment of a robust resupply and maintenance network.\n\n- Upon completion, increase  <link=\"supply_cost\">supplies</link> by $1%.",
+    "m_LocalizedStrings": [
+      "Forward Outpost",
+      "Securing forward outposts along the frontline enabled the establishment of a robust resupply and maintenance network.\n\n- Upon completion, increase  <link=\"supply_cost\">supplies</link> by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_02_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hardware_reward",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hardware_reward",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Equipment Reward",
+    "Description": "The local settlers express their gratitude and hand over this piece of equipment.\n\n- Gain a random Local Forces item.",
+    "DisplayDescription": "The local settlers express their gratitude and hand over this piece of equipment.\n\n- Gain a random Local Forces item.",
+    "m_LocalizedStrings": [
+      "Equipment Reward",
+      "The local settlers express their gratitude and hand over this piece of equipment.\n\n- Gain a random Local Forces item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hardware_reward_hard",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hardware_reward_hard",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Ceremonial Handover",
+    "Description": "The local settlers express their utmost gratitude and solemnly hand over this special piece of equipment.\n\n- Gain a random rare Local Forces item.",
+    "DisplayDescription": "The local settlers express their utmost gratitude and solemnly hand over this special piece of equipment.\n\n- Gain a random rare Local Forces item.",
+    "m_LocalizedStrings": [
+      "Ceremonial Handover",
+      "The local settlers express their utmost gratitude and solemnly hand over this special piece of equipment.\n\n- Gain a random rare Local Forces item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hive_mind_confused",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hive_mind_confused",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Xeno Swarm In Disarray",
+    "Description": "The xenos sustained significant damage from the last mission, resulting in severe disruption of network integrity and communication capabilities.\n\n- Upon completion, Alien Units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation.",
+    "DisplayDescription": "The xenos sustained significant damage from the last mission, resulting in severe disruption of network integrity and communication capabilities.\n\n- Upon completion, Alien Units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Xeno Swarm In Disarray",
+      "The xenos sustained significant damage from the last mission, resulting in severe disruption of network integrity and communication capabilities.\n\n- Upon completion, Alien Units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_30_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "pinpointed_resupply_routes",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "pinpointed_resupply_routes",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pinpointed Resupply Routes",
+    "Description": "By pinpointing the opponent’s resupply routes, we gained a much better understanding of enemy movements and positioning\n\n- Upon completion, gain $1 Intelligence.",
+    "DisplayDescription": "By pinpointing the opponent’s resupply routes, we gained a much better understanding of enemy movements and positioning\n\n- Upon completion, gain $1 Intelligence.",
+    "m_LocalizedStrings": [
+      "Pinpointed Resupply Routes",
+      "By pinpointing the opponent’s resupply routes, we gained a much better understanding of enemy movements and positioning\n\n- Upon completion, gain $1 Intelligence."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_29_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "show_of_force",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "show_of_force",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Show Of Force",
+    "Description": "The raid into enemy territory and the crippling of the swarm's infrastructure has left the xenos in disarray. Also, an operation performed with such audacity warrants additional promotions.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%.",
+    "DisplayDescription": "The raid into enemy territory and the crippling of the swarm's infrastructure has left the xenos in disarray. Also, an operation performed with such audacity warrants additional promotions.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%.",
+    "m_LocalizedStrings": [
+      "Show Of Force",
+      "The raid into enemy territory and the crippling of the swarm's infrastructure has left the xenos in disarray. Also, an operation performed with such audacity warrants additional promotions.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_05_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "backlines_secured",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "backlines_secured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Long Sightlines",
+    "Description": "Securing the hinterlands allows our scouting complement to efficiently do their jobs. With the wide open landscapes under watch, one can have an easier time spotting alien emergences.\n\n- Upon completion, gain $1 Intelligence.",
+    "DisplayDescription": "Securing the hinterlands allows our scouting complement to efficiently do their jobs. With the wide open landscapes under watch, one can have an easier time spotting alien emergences.\n\n- Upon completion, gain $1 Intelligence.",
+    "m_LocalizedStrings": [
+      "Long Sightlines",
+      "Securing the hinterlands allows our scouting complement to efficiently do their jobs. With the wide open landscapes under watch, one can have an easier time spotting alien emergences.\n\n- Upon completion, gain $1 Intelligence."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_29_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "biological_agent_acquired",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "biological_agent_acquired",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Biological Sampling",
+    "Description": "In the Wayback, each xeno colony is different from the next. However, securing samples from this particular 'tribe' can help SAGE develop methods to better defeat them.\n\n- Upon completion, increase damage of all weapons against aliens by $1% for the rest of this operation.",
+    "DisplayDescription": "In the Wayback, each xeno colony is different from the next. However, securing samples from this particular 'tribe' can help SAGE develop methods to better defeat them.\n\n- Upon completion, increase damage of all weapons against aliens by $1% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Biological Sampling",
+      "In the Wayback, each xeno colony is different from the next. However, securing samples from this particular 'tribe' can help SAGE develop methods to better defeat them.\n\n- Upon completion, increase damage of all weapons against aliens by $1% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_23_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "colonists_saved_from_aliens",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "colonists_saved_from_aliens",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Wayward Colonial Labor",
+    "Description": "A planet's colonists, even those further afield of the more urban areas, are the lifeblood of any given faction. These miners, farmers, and refiners might not look like much, but saving their hides can have momentous value down the road. \n\n- Upon completion, gain $1 Trust with the Local Faction.",
+    "DisplayDescription": "A planet's colonists, even those further afield of the more urban areas, are the lifeblood of any given faction. These miners, farmers, and refiners might not look like much, but saving their hides can have momentous value down the road. \n\n- Upon completion, gain $1 Trust with the Local Faction.",
+    "m_LocalizedStrings": [
+      "Wayward Colonial Labor",
+      "A planet's colonists, even those further afield of the more urban areas, are the lifeblood of any given faction. These miners, farmers, and refiners might not look like much, but saving their hides can have momentous value down the road. \n\n- Upon completion, gain $1 Trust with the Local Faction."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_05_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "curiosities",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "curiosities",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Xeno Delicatessens",
+    "Description": "If forced to move above ground, alien migrations will bring their children with them – albeit in the ‘safe’ form of unhatched eggs. Collecting these could fetch quite a premium on the black market. Apparently, they are quite the delicatessen to those who can afford them.\n\n- Upon completion, gain Alien Eggs trading goods.",
+    "DisplayDescription": "If forced to move above ground, alien migrations will bring their children with them – albeit in the ‘safe’ form of unhatched eggs. Collecting these could fetch quite a premium on the black market. Apparently, they are quite the delicatessen to those who can afford them.\n\n- Upon completion, gain Alien Eggs trading goods.",
+    "m_LocalizedStrings": [
+      "Xeno Delicatessens",
+      "If forced to move above ground, alien migrations will bring their children with them – albeit in the ‘safe’ form of unhatched eggs. Collecting these could fetch quite a premium on the black market. Apparently, they are quite the delicatessen to those who can afford them.\n\n- Upon completion, gain Alien Eggs trading goods."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_16_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "field_kitchen",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "field_kitchen",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Eating on the Wing",
+    "Description": "Many abandoned colonies litter the Wayback’s planets. However, abandoned does not mean unusable. Securing such sites can open throughputs for our adhoc space wharfs, providing easier touch-and-go’s for our inventory teams.\n\n- Reduce Infantry Unit <link=\"supply_cost\">Supply Costs</link> by $1% for this operation.",
+    "DisplayDescription": "Many abandoned colonies litter the Wayback’s planets. However, abandoned does not mean unusable. Securing such sites can open throughputs for our adhoc space wharfs, providing easier touch-and-go’s for our inventory teams.\n\n- Reduce Infantry Unit <link=\"supply_cost\">Supply Costs</link> by $1% for this operation.",
+    "m_LocalizedStrings": [
+      "Eating on the Wing",
+      "Many abandoned colonies litter the Wayback’s planets. However, abandoned does not mean unusable. Securing such sites can open throughputs for our adhoc space wharfs, providing easier touch-and-go’s for our inventory teams.\n\n- Reduce Infantry Unit <link=\"supply_cost\">Supply Costs</link> by $1% for this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_23_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hunters_lodge",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hunters_lodge",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hunting Lodge",
+    "Description": "Rural parts of planets are often littered with hunting lodges. While they typically spend their days subsisting off local fauna, your own presence suggests the xeno problem has completely dwarfed the capabilities of a simple game hunt. Doing well by such a place might bring these local hunters out to help with wildlife conservation – so long as they get to haul back what’s edible, of course.\n\n- Upon completion, gain $1 \"Hunter\" squads for the final mission of the operation.",
+    "DisplayDescription": "Rural parts of planets are often littered with hunting lodges. While they typically spend their days subsisting off local fauna, your own presence suggests the xeno problem has completely dwarfed the capabilities of a simple game hunt. Doing well by such a place might bring these local hunters out to help with wildlife conservation – so long as they get to haul back what’s edible, of course.\n\n- Upon completion, gain $1 \"Hunter\" squads for the final mission of the operation.",
+    "m_LocalizedStrings": [
+      "Hunting Lodge",
+      "Rural parts of planets are often littered with hunting lodges. While they typically spend their days subsisting off local fauna, your own presence suggests the xeno problem has completely dwarfed the capabilities of a simple game hunt. Doing well by such a place might bring these local hunters out to help with wildlife conservation – so long as they get to haul back what’s edible, of course.\n\n- Upon completion, gain $1 \"Hunter\" squads for the final mission of the operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "manpower_retained",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "manpower_retained",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Battlefield of the Spectacle",
+    "Description": "If spared some time, SAGE can review every second of a combat outing – provided it is a successful one, of course. TCR regulations prevent us from maintaining defeats on tape. Fearing the defeatism that harangued many Reunification Campaigns, the concept of \"win or learn\" did not penetrate the higher echelons of TCR thinktanks.\r\n\r\n- Upon completion, +$1% <link=\"promotion_points\">Promotion Points</link> for the rest of this operation.",
+    "DisplayDescription": "If spared some time, SAGE can review every second of a combat outing – provided it is a successful one, of course. TCR regulations prevent us from maintaining defeats on tape. Fearing the defeatism that harangued many Reunification Campaigns, the concept of \"win or learn\" did not penetrate the higher echelons of TCR thinktanks.\r\n\r\n- Upon completion, +$1% <link=\"promotion_points\">Promotion Points</link> for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Battlefield of the Spectacle",
+      "If spared some time, SAGE can review every second of a combat outing – provided it is a successful one, of course. TCR regulations prevent us from maintaining defeats on tape. Fearing the defeatism that harangued many Reunification Campaigns, the concept of \"win or learn\" did not penetrate the higher echelons of TCR thinktanks.\r\n\r\n- Upon completion, +$1% <link=\"promotion_points\">Promotion Points</link> for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_05_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "meager_supplies",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "meager_supplies",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Country Code",
+    "Description": "Colonists who live in the boondocks often have little to their name – and yet their generosity is such that one would think them drunk off cobra wine. Earning their trust and respect will produce its own rewards, but also some material gain as thanks.\n\n- Upon completion, gain a Supply Crate commodity.",
+    "DisplayDescription": "Colonists who live in the boondocks often have little to their name – and yet their generosity is such that one would think them drunk off cobra wine. Earning their trust and respect will produce its own rewards, but also some material gain as thanks.\n\n- Upon completion, gain a Supply Crate commodity.",
+    "m_LocalizedStrings": [
+      "Country Code",
+      "Colonists who live in the boondocks often have little to their name – and yet their generosity is such that one would think them drunk off cobra wine. Earning their trust and respect will produce its own rewards, but also some material gain as thanks.\n\n- Upon completion, gain a Supply Crate commodity."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_16_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "medal_awarded",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "medal_awarded",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Protector of the Wayback",
+    "Description": "Earning the respect of local Waybackers can manifest itself in curious ways, such as dedicated songs or TV commercials featuring one’s heroics. However, one especially poignant manner is the public recognition of being a Protector of the Wayback. It might sound childish, but it is also a good reminder why the TCR Impetus is in the Wayback to begin with.\n\n- Upon completion, gain $1 <link=\"authority\">Authority</link>.",
+    "DisplayDescription": "Earning the respect of local Waybackers can manifest itself in curious ways, such as dedicated songs or TV commercials featuring one’s heroics. However, one especially poignant manner is the public recognition of being a Protector of the Wayback. It might sound childish, but it is also a good reminder why the TCR Impetus is in the Wayback to begin with.\n\n- Upon completion, gain $1 <link=\"authority\">Authority</link>.",
+    "m_LocalizedStrings": [
+      "Protector of the Wayback",
+      "Earning the respect of local Waybackers can manifest itself in curious ways, such as dedicated songs or TV commercials featuring one’s heroics. However, one especially poignant manner is the public recognition of being a Protector of the Wayback. It might sound childish, but it is also a good reminder why the TCR Impetus is in the Wayback to begin with.\n\n- Upon completion, gain $1 <link=\"authority\">Authority</link>."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_03_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "nests_burned",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "nests_burned",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Bug Holes",
+    "Description": "Much of the local fauna operate underground and move in and out via surface nests, colloquially known as bug holes or nests. It is difficult to survey just how deep and industrious these creatures are, but bombing their doorways should be sufficient scientific inquiry for our purposes.\n\n- Upon completion, alien supplies are reduced by $1% for the rest of this operation.",
+    "DisplayDescription": "Much of the local fauna operate underground and move in and out via surface nests, colloquially known as bug holes or nests. It is difficult to survey just how deep and industrious these creatures are, but bombing their doorways should be sufficient scientific inquiry for our purposes.\n\n- Upon completion, alien supplies are reduced by $1% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Bug Holes",
+      "Much of the local fauna operate underground and move in and out via surface nests, colloquially known as bug holes or nests. It is difficult to survey just how deep and industrious these creatures are, but bombing their doorways should be sufficient scientific inquiry for our purposes.\n\n- Upon completion, alien supplies are reduced by $1% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "settlement_reclaimed",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "settlement_reclaimed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Settlement Reclamation Projects",
+    "Description": "Many abandoned colonies litter the Wayback’s planets. However, abandoned does not mean unusable. Securing such sites can open throughputs for our adhoc space wharfs, providing easier touch-and-go’s for our inventory teams.\n\n- Upon completion, gain $1% more <link=\"oci_components\">OCI Points</link> for this operation.",
+    "DisplayDescription": "Many abandoned colonies litter the Wayback’s planets. However, abandoned does not mean unusable. Securing such sites can open throughputs for our adhoc space wharfs, providing easier touch-and-go’s for our inventory teams.\n\n- Upon completion, gain $1% more <link=\"oci_components\">OCI Points</link> for this operation.",
+    "m_LocalizedStrings": [
+      "Settlement Reclamation Projects",
+      "Many abandoned colonies litter the Wayback’s planets. However, abandoned does not mean unusable. Securing such sites can open throughputs for our adhoc space wharfs, providing easier touch-and-go’s for our inventory teams.\n\n- Upon completion, gain $1% more <link=\"oci_components\">OCI Points</link> for this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_26_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "civilians_saved_from_constructs",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "civilians_saved_from_constructs",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Civilians Saved",
+    "Description": "The Menace grows larger off the literal backs of captured civilians. It is a horrific method, and so saving such persons from this fate can earn us great credibility with local leaders.\n\n- Upon completion, gain $1 Trust with the Local Faction.",
+    "DisplayDescription": "The Menace grows larger off the literal backs of captured civilians. It is a horrific method, and so saving such persons from this fate can earn us great credibility with local leaders.\n\n- Upon completion, gain $1 Trust with the Local Faction.",
+    "m_LocalizedStrings": [
+      "Civilians Saved",
+      "The Menace grows larger off the literal backs of captured civilians. It is a horrific method, and so saving such persons from this fate can earn us great credibility with local leaders.\n\n- Upon completion, gain $1 Trust with the Local Faction."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_05_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "comms_interrupted",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "comms_interrupted",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Adhoc-Construct Communication Towers",
+    "Description": "The Menace’s units appear to communicate through a variety of means, some of which we do not yet understand. However, one thing its Constructs prefer to do is capture local comms towers and repurpose them for faster linking. Disabling said towers could, for a time at least, help interrupt the Constructs’ capabilities on this planet.\n\n- Upon completion, Construct Units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation.",
+    "DisplayDescription": "The Menace’s units appear to communicate through a variety of means, some of which we do not yet understand. However, one thing its Constructs prefer to do is capture local comms towers and repurpose them for faster linking. Disabling said towers could, for a time at least, help interrupt the Constructs’ capabilities on this planet.\n\n- Upon completion, Construct Units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Adhoc-Construct Communication Towers",
+      "The Menace’s units appear to communicate through a variety of means, some of which we do not yet understand. However, one thing its Constructs prefer to do is capture local comms towers and repurpose them for faster linking. Disabling said towers could, for a time at least, help interrupt the Constructs’ capabilities on this planet.\n\n- Upon completion, Construct Units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_30_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "construct_analysis",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "construct_analysis",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Construct Adaptations",
+    "Description": "Repeatedly engaging the Menace can give us briefly valuable battlefield data to better counter its Constructs. Emphasis on “briefly”, as any value-gain made against the Menace is inevitably counteracted by its constantly iterative designs.\n\n- Upon completion, gain $1% increased damage against Constructs for the rest of this operation.",
+    "DisplayDescription": "Repeatedly engaging the Menace can give us briefly valuable battlefield data to better counter its Constructs. Emphasis on “briefly”, as any value-gain made against the Menace is inevitably counteracted by its constantly iterative designs.\n\n- Upon completion, gain $1% increased damage against Constructs for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Anti-Construct Adaptations",
+      "Repeatedly engaging the Menace can give us briefly valuable battlefield data to better counter its Constructs. Emphasis on “briefly”, as any value-gain made against the Menace is inevitably counteracted by its constantly iterative designs.\n\n- Upon completion, gain $1% increased damage against Constructs for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_23_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "established_bridgehead",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "established_bridgehead",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Bridgeheads",
+    "Description": "We can’t fly everything everywhere – the use of land hardware to move supplies is essential to any fighting force, and so the capture of bridgeheads is crucial to our operations. \n\n- Upon completion, gain additional $1% Supply Points for the rest of this operation.",
+    "DisplayDescription": "We can’t fly everything everywhere – the use of land hardware to move supplies is essential to any fighting force, and so the capture of bridgeheads is crucial to our operations. \n\n- Upon completion, gain additional $1% Supply Points for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Bridgeheads",
+      "We can’t fly everything everywhere – the use of land hardware to move supplies is essential to any fighting force, and so the capture of bridgeheads is crucial to our operations. \n\n- Upon completion, gain additional $1% Supply Points for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_26_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hearts_and_minds",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hearts_and_minds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hearts and Minds",
+    "Description": "Whenever our friendly Marines complete a task, the first thing they should ask of the liberated locals: do you wish to know more? One would be surprised how often these first impressions lead to natives joining our cause.\n\n- Upon completion, gain $1 <link=\"squaddies\">Squaddies</link>.",
+    "DisplayDescription": "Whenever our friendly Marines complete a task, the first thing they should ask of the liberated locals: do you wish to know more? One would be surprised how often these first impressions lead to natives joining our cause.\n\n- Upon completion, gain $1 <link=\"squaddies\">Squaddies</link>.",
+    "m_LocalizedStrings": [
+      "Hearts and Minds",
+      "Whenever our friendly Marines complete a task, the first thing they should ask of the liberated locals: do you wish to know more? One would be surprised how often these first impressions lead to natives joining our cause.\n\n- Upon completion, gain $1 <link=\"squaddies\">Squaddies</link>."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_24_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "items_retrieved",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "items_retrieved",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Checkpoint Stockpiles",
+    "Description": "Local Forces tend to stockpile goods around their intra-state checkpoints. Helping defend – or perhaps even conquer – such spots could allow us to ‘tactically acquire’ some gear from the natives.\n\n- Upon completion, gain a Local Forces item.",
+    "DisplayDescription": "Local Forces tend to stockpile goods around their intra-state checkpoints. Helping defend – or perhaps even conquer – such spots could allow us to ‘tactically acquire’ some gear from the natives.\n\n- Upon completion, gain a Local Forces item.",
+    "m_LocalizedStrings": [
+      "Checkpoint Stockpiles",
+      "Local Forces tend to stockpile goods around their intra-state checkpoints. Helping defend – or perhaps even conquer – such spots could allow us to ‘tactically acquire’ some gear from the natives.\n\n- Upon completion, gain a Local Forces item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "lucky_find",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "lucky_find",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Lucky Finds",
+    "Description": "The Menace is constantly salvaging and repurposing resources. Destroying Constructs should be quickly followed by scouring their bodies for items. You never know where the Menace’s forces have been and what gear they have refactored from elsewhere.\r\n\r\n- Upon completion, gain a random item.",
+    "DisplayDescription": "The Menace is constantly salvaging and repurposing resources. Destroying Constructs should be quickly followed by scouring their bodies for items. You never know where the Menace’s forces have been and what gear they have refactored from elsewhere.\r\n\r\n- Upon completion, gain a random item.",
+    "m_LocalizedStrings": [
+      "Lucky Finds",
+      "The Menace is constantly salvaging and repurposing resources. Destroying Constructs should be quickly followed by scouring their bodies for items. You never know where the Menace’s forces have been and what gear they have refactored from elsewhere.\r\n\r\n- Upon completion, gain a random item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_20_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "lucky_finds",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "lucky_finds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Lucky Finds",
+    "Description": "Thanks to their marauding and ravaging, even the most pathetic and worthless of pirates will have something valuable on their person. Killing pirates is, therefore, like playing the lottery – you never know what you’re gonna get (off a corpse).\n\n- Upon completion, gain a random Pirate Item reward.",
+    "DisplayDescription": "Thanks to their marauding and ravaging, even the most pathetic and worthless of pirates will have something valuable on their person. Killing pirates is, therefore, like playing the lottery – you never know what you’re gonna get (off a corpse).\n\n- Upon completion, gain a random Pirate Item reward.",
+    "m_LocalizedStrings": [
+      "Lucky Finds",
+      "Thanks to their marauding and ravaging, even the most pathetic and worthless of pirates will have something valuable on their person. Killing pirates is, therefore, like playing the lottery – you never know what you’re gonna get (off a corpse).\n\n- Upon completion, gain a random Pirate Item reward."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_20_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "setback",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "setback",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Menace Stratagems",
+    "Description": "Constant combat with the Menace can give us new methods with which to counteract them. Notably, we can figure out pressure points and insert small infiltration teams to deal damage to their “manufacturing” capabilities. It is unlikely this will work more than once, as the Menace is a fast-learner, but developing such stratagems can be worthwhile all the same.\n\n- Upon completion, Menace presence on this planet is reduced by $1. ",
+    "DisplayDescription": "Constant combat with the Menace can give us new methods with which to counteract them. Notably, we can figure out pressure points and insert small infiltration teams to deal damage to their “manufacturing” capabilities. It is unlikely this will work more than once, as the Menace is a fast-learner, but developing such stratagems can be worthwhile all the same.\n\n- Upon completion, Menace presence on this planet is reduced by $1. ",
+    "m_LocalizedStrings": [
+      "Anti-Menace Stratagems",
+      "Constant combat with the Menace can give us new methods with which to counteract them. Notably, we can figure out pressure points and insert small infiltration teams to deal damage to their “manufacturing” capabilities. It is unlikely this will work more than once, as the Menace is a fast-learner, but developing such stratagems can be worthwhile all the same.\n\n- Upon completion, Menace presence on this planet is reduced by $1. "
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_30_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "threat_assessment",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "threat_assessment",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Construct Threat Profiling",
+    "Description": "The Menace can never be allowed to gain advantages over us, especially when it can be avoided. Field patrols can always net invaluable intel on our enemies and that goes double for identifying new Constructs and profiling them for future engagements.\n\n- Upon completion, gain $1 Intelligence.",
+    "DisplayDescription": "The Menace can never be allowed to gain advantages over us, especially when it can be avoided. Field patrols can always net invaluable intel on our enemies and that goes double for identifying new Constructs and profiling them for future engagements.\n\n- Upon completion, gain $1 Intelligence.",
+    "m_LocalizedStrings": [
+      "Construct Threat Profiling",
+      "The Menace can never be allowed to gain advantages over us, especially when it can be avoided. Field patrols can always net invaluable intel on our enemies and that goes double for identifying new Constructs and profiling them for future engagements.\n\n- Upon completion, gain $1 Intelligence."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_29_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "colony_secured",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "colony_secured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Colony Secured",
+    "Description": "By halting the Construct's massive offensive and securing the colony, we've dealt a severe blow to the enemy's operational strength while earning the respect of the local population. The task force has earned official commendation for its outstanding performance.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.",
+    "DisplayDescription": "By halting the Construct's massive offensive and securing the colony, we've dealt a severe blow to the enemy's operational strength while earning the respect of the local population. The task force has earned official commendation for its outstanding performance.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.",
+    "m_LocalizedStrings": [
+      "Colony Secured",
+      "By halting the Construct's massive offensive and securing the colony, we've dealt a severe blow to the enemy's operational strength while earning the respect of the local population. The task force has earned official commendation for its outstanding performance.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_05_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "fully_charged",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "fully_charged",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Fully Charged",
+    "Description": "The salvaged energy rods are fully charged and exceed our quality specifications. Once integrated into the TCRN Impetus' power grid, they will significantly strengthen our operational capabilities.\n\n- Upon completion, gain $1% more <link=\"oci_components\">OCI Points</link>, and 1 addtional use on all Impetus Armaments (for this Operation)",
+    "DisplayDescription": "The salvaged energy rods are fully charged and exceed our quality specifications. Once integrated into the TCRN Impetus' power grid, they will significantly strengthen our operational capabilities.\n\n- Upon completion, gain $1% more <link=\"oci_components\">OCI Points</link>, and 1 addtional use on all Impetus Armaments (for this Operation)",
+    "m_LocalizedStrings": [
+      "Fully Charged",
+      "The salvaged energy rods are fully charged and exceed our quality specifications. Once integrated into the TCRN Impetus' power grid, they will significantly strengthen our operational capabilities.\n\n- Upon completion, gain $1% more <link=\"oci_components\">OCI Points</link>, and 1 addtional use on all Impetus Armaments (for this Operation)"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "halted_human_product",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "halted_human_product",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Halted Humanoid Production",
+    "Description": "By putting an end to the horrors involved in the Constructs reproductive processes and returning the captives to their homes we gained trust with the locals. \n\n- Upon completion, gain $1 Trust with the Local Faction.",
+    "DisplayDescription": "By putting an end to the horrors involved in the Constructs reproductive processes and returning the captives to their homes we gained trust with the locals. \n\n- Upon completion, gain $1 Trust with the Local Faction.",
+    "m_LocalizedStrings": [
+      "Halted Humanoid Production",
+      "By putting an end to the horrors involved in the Constructs reproductive processes and returning the captives to their homes we gained trust with the locals. \n\n- Upon completion, gain $1 Trust with the Local Faction."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hold_strategic_points",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hold_strategic_points",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Holding Strategic Points",
+    "Description": "By preventing the enemy convoy from reaching its designated target positions, we successfully held and secured critical strategic points along the sector borders.\nAs a result, logistics support and maintenance capacity for our mechanized forces will be significantly enhanced.\n\n- Reduce Vehicle <link=\"supply_cost\">Supply Costs</link> by $1% for this operation.",
+    "DisplayDescription": "By preventing the enemy convoy from reaching its designated target positions, we successfully held and secured critical strategic points along the sector borders.\nAs a result, logistics support and maintenance capacity for our mechanized forces will be significantly enhanced.\n\n- Reduce Vehicle <link=\"supply_cost\">Supply Costs</link> by $1% for this operation.",
+    "m_LocalizedStrings": [
+      "Holding Strategic Points",
+      "By preventing the enemy convoy from reaching its designated target positions, we successfully held and secured critical strategic points along the sector borders.\nAs a result, logistics support and maintenance capacity for our mechanized forces will be significantly enhanced.\n\n- Reduce Vehicle <link=\"supply_cost\">Supply Costs</link> by $1% for this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "intercepted_comms",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "intercepted_comms",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Intercepted Communication",
+    "Description": "Intercepted communications analysis has provided actionable intelligence, significantly improving our operational effectiveness against this Construct invasion.\n\n- Upon completion, gain $1 Intelligence.",
+    "DisplayDescription": "Intercepted communications analysis has provided actionable intelligence, significantly improving our operational effectiveness against this Construct invasion.\n\n- Upon completion, gain $1 Intelligence.",
+    "m_LocalizedStrings": [
+      "Intercepted Communication",
+      "Intercepted communications analysis has provided actionable intelligence, significantly improving our operational effectiveness against this Construct invasion.\n\n- Upon completion, gain $1 Intelligence."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_29_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "menace_anatomy",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "menace_anatomy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Menace Anatomy Studied",
+    "Description": "Analysis of recovered Construct components and mutated tissue samples has yielded critical insight into enemy anatomy, allowing us to optimize our weapon systems for this operation.\n\n- Upon completion, increase damage of all weapons against Constructs by $1% for the rest of this operation.",
+    "DisplayDescription": "Analysis of recovered Construct components and mutated tissue samples has yielded critical insight into enemy anatomy, allowing us to optimize our weapon systems for this operation.\n\n- Upon completion, increase damage of all weapons against Constructs by $1% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Menace Anatomy Studied",
+      "Analysis of recovered Construct components and mutated tissue samples has yielded critical insight into enemy anatomy, allowing us to optimize our weapon systems for this operation.\n\n- Upon completion, increase damage of all weapons against Constructs by $1% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_23_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "misinformed_menace",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "misinformed_menace",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Misinformed Menace",
+    "Description": "By splicing into the Menace-controlled communications towers and installing our own transmitters, we've successfully injected false intelligence into the enemy's communications network, disrupting coordination and effectively blinding their forces.\n\n- Upon completion, Menace units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation.",
+    "DisplayDescription": "By splicing into the Menace-controlled communications towers and installing our own transmitters, we've successfully injected false intelligence into the enemy's communications network, disrupting coordination and effectively blinding their forces.\n\n- Upon completion, Menace units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Misinformed Menace",
+      "By splicing into the Menace-controlled communications towers and installing our own transmitters, we've successfully injected false intelligence into the enemy's communications network, disrupting coordination and effectively blinding their forces.\n\n- Upon completion, Menace units suffer -$1 Vision and -$2 <link=\"detection\">Detection</link> for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_30_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "prevented_factory_repurpose",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "prevented_factory_repurpose",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Prevented Factory Repurpose",
+    "Description": "We successfully prevented the repurposed factories from reaching full production capacity, significantly degrading the Constructs operational capabilities in the process.\n\n- Upon completion, Menace  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation and you gain $2 <link=\"authority\">Authority</link>.",
+    "DisplayDescription": "We successfully prevented the repurposed factories from reaching full production capacity, significantly degrading the Constructs operational capabilities in the process.\n\n- Upon completion, Menace  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation and you gain $2 <link=\"authority\">Authority</link>.",
+    "m_LocalizedStrings": [
+      "Prevented Factory Repurpose",
+      "We successfully prevented the repurposed factories from reaching full production capacity, significantly degrading the Constructs operational capabilities in the process.\n\n- Upon completion, Menace  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation and you gain $2 <link=\"authority\">Authority</link>."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "secured_infrastruct",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "secured_infrastruct",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Secured Resupply Infrastructure",
+    "Description": "The relieved local force outpost provides a critical logistical advantage, serving as a staging node for planetary resupply routes throughout the remainder of the operation.\n\n- Upon completion, increases  <link=\"supply_cost\">supplies</link> by $1%. and increases the rescue chance for <link=\"squaddies\">Squaddies</link> by $2% for the rest of this operation.",
+    "DisplayDescription": "The relieved local force outpost provides a critical logistical advantage, serving as a staging node for planetary resupply routes throughout the remainder of the operation.\n\n- Upon completion, increases  <link=\"supply_cost\">supplies</link> by $1%. and increases the rescue chance for <link=\"squaddies\">Squaddies</link> by $2% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Secured Resupply Infrastructure",
+      "The relieved local force outpost provides a critical logistical advantage, serving as a staging node for planetary resupply routes throughout the remainder of the operation.\n\n- Upon completion, increases  <link=\"supply_cost\">supplies</link> by $1%. and increases the rescue chance for <link=\"squaddies\">Squaddies</link> by $2% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_25_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "tipped_balance",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "tipped_balance",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Tipped The Balance",
+    "Description": "With this successful offensive, we've reduced the Menace presence in the sector to a level where enemy Construct production can be effectively contained\n\n- Upon completion, Menace  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation.",
+    "DisplayDescription": "With this successful offensive, we've reduced the Menace presence in the sector to a level where enemy Construct production can be effectively contained\n\n- Upon completion, Menace  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Tipped The Balance",
+      "With this successful offensive, we've reduced the Menace presence in the sector to a level where enemy Construct production can be effectively contained\n\n- Upon completion, Menace  <link=\"supply_cost\">supplies</link> are reduced by $1% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "assets_procured",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "assets_procured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rogue Army Depots",
+    "Description": "Like most conventional fighting forces, the Rogue Army stores most of its munitions and armaments inside depots. Capturing one of these could provide us with useful equipment.\n\n- Upon completion, gain Rogue Army Item or Vehicle.",
+    "DisplayDescription": "Like most conventional fighting forces, the Rogue Army stores most of its munitions and armaments inside depots. Capturing one of these could provide us with useful equipment.\n\n- Upon completion, gain Rogue Army Item or Vehicle.",
+    "m_LocalizedStrings": [
+      "Rogue Army Depots",
+      "Like most conventional fighting forces, the Rogue Army stores most of its munitions and armaments inside depots. Capturing one of these could provide us with useful equipment.\n\n- Upon completion, gain Rogue Army Item or Vehicle."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_07_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "caches_looted_normal",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "caches_looted_normal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Bossman Den",
+    "Description": "Pirate leaders tend to hole up in caves or abandoned buildings. Locating one of these haunts after rooting out their forces will likely be bountiful – and no need to go hunting down x’s on dirty maps, either.\n\n- Upon completion, gain random Pirate Faction Item.",
+    "DisplayDescription": "Pirate leaders tend to hole up in caves or abandoned buildings. Locating one of these haunts after rooting out their forces will likely be bountiful – and no need to go hunting down x’s on dirty maps, either.\n\n- Upon completion, gain random Pirate Faction Item.",
+    "m_LocalizedStrings": [
+      "Bossman Den",
+      "Pirate leaders tend to hole up in caves or abandoned buildings. Locating one of these haunts after rooting out their forces will likely be bountiful – and no need to go hunting down x’s on dirty maps, either.\n\n- Upon completion, gain random Pirate Faction Item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_08_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "caches_looted_rare",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "caches_looted_rare",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Bossman Den+",
+    "Description": "Pirate leaders tend to hole up in caves or abandoned buildings. Locating one of these haunts after rooting out their forces will likely be bountiful – and no need to go hunting down x’s on dirty maps, either.\n\n- Upon completion, gain random Pirate Faction Item.",
+    "DisplayDescription": "Pirate leaders tend to hole up in caves or abandoned buildings. Locating one of these haunts after rooting out their forces will likely be bountiful – and no need to go hunting down x’s on dirty maps, either.\n\n- Upon completion, gain random Pirate Faction Item.",
+    "m_LocalizedStrings": [
+      "Bossman Den+",
+      "Pirate leaders tend to hole up in caves or abandoned buildings. Locating one of these haunts after rooting out their forces will likely be bountiful – and no need to go hunting down x’s on dirty maps, either.\n\n- Upon completion, gain random Pirate Faction Item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_08_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "civilian_clinic",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "civilian_clinic",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Local Clinic",
+    "Description": "Local clinics aren’t exactly cutting edge health providers, but an on-spot MASH is vastly more efficient than achieving escape velocity to get back to the Imp.\n\n- Upon completion, increases the rescue chance for <link=\"squaddies\">Squaddies</link> by $1% for the rest of this operation.",
+    "DisplayDescription": "Local clinics aren’t exactly cutting edge health providers, but an on-spot MASH is vastly more efficient than achieving escape velocity to get back to the Imp.\n\n- Upon completion, increases the rescue chance for <link=\"squaddies\">Squaddies</link> by $1% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Local Clinic",
+      "Local clinics aren’t exactly cutting edge health providers, but an on-spot MASH is vastly more efficient than achieving escape velocity to get back to the Imp.\n\n- Upon completion, increases the rescue chance for <link=\"squaddies\">Squaddies</link> by $1% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_25_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "civilian_garage",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "civilian_garage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Local Workshop",
+    "Description": "A civilian garage is located in this settlement and can be turned into an improvised repair shop. Although it is very limited in its capabilities, the garage can offer spot maintenance for our combat vehicles. \n\n- Upon completion, restores $1% of Vehicle <link=\"hitpoints\">Hitpoints</link> and removes $2 Defect between missions for the rest of this operation.",
+    "DisplayDescription": "A civilian garage is located in this settlement and can be turned into an improvised repair shop. Although it is very limited in its capabilities, the garage can offer spot maintenance for our combat vehicles. \n\n- Upon completion, restores $1% of Vehicle <link=\"hitpoints\">Hitpoints</link> and removes $2 Defect between missions for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Local Workshop",
+      "A civilian garage is located in this settlement and can be turned into an improvised repair shop. Although it is very limited in its capabilities, the garage can offer spot maintenance for our combat vehicles. \n\n- Upon completion, restores $1% of Vehicle <link=\"hitpoints\">Hitpoints</link> and removes $2 Defect between missions for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_15_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "debt_earned",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "debt_earned",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "High Leverage",
+    "Description": "Rescuing highly placed authority figures is one thing. Managing to comb through their homes for compromising materials is another. Whether by gratitude or blackmail, certain sorts of leverage can help ‘improve’ our appeal to faction leaders, as well as help ‘certify’ just how effective we are and can be.\r\n\r\n- Upon completion, increase Faction Trust gained by $1%.\r",
+    "DisplayDescription": "Rescuing highly placed authority figures is one thing. Managing to comb through their homes for compromising materials is another. Whether by gratitude or blackmail, certain sorts of leverage can help ‘improve’ our appeal to faction leaders, as well as help ‘certify’ just how effective we are and can be.\r\n\r\n- Upon completion, increase Faction Trust gained by $1%.\r",
+    "m_LocalizedStrings": [
+      "High Leverage",
+      "Rescuing highly placed authority figures is one thing. Managing to comb through their homes for compromising materials is another. Whether by gratitude or blackmail, certain sorts of leverage can help ‘improve’ our appeal to faction leaders, as well as help ‘certify’ just how effective we are and can be.\r\n\r\n- Upon completion, increase Faction Trust gained by $1%.\r"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_08_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "explosive_ordnance_disposal_mines",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "explosive_ordnance_disposal_mines",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Explosive Ordnance Disposal",
+    "Description": "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. A few of these can be repurposed for our use or disassembled and spread into our supply chain.\n\n- Upon completion, gain Anti-Tank Mine.",
+    "DisplayDescription": "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. A few of these can be repurposed for our use or disassembled and spread into our supply chain.\n\n- Upon completion, gain Anti-Tank Mine.",
+    "m_LocalizedStrings": [
+      "Explosive Ordnance Disposal",
+      "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. A few of these can be repurposed for our use or disassembled and spread into our supply chain.\n\n- Upon completion, gain Anti-Tank Mine."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_27_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "explosives_secured",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "explosives_secured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Securing Ordnance",
+    "Description": "Battlefields are littered with munitions. EOD teams can not only help clear out dangers, but occasionally repurpose unexploded ordnance for our own use.\n\n- Upon completion, gain $1 random Explosive Item.",
+    "DisplayDescription": "Battlefields are littered with munitions. EOD teams can not only help clear out dangers, but occasionally repurpose unexploded ordnance for our own use.\n\n- Upon completion, gain $1 random Explosive Item.",
+    "m_LocalizedStrings": [
+      "Securing Ordnance",
+      "Battlefields are littered with munitions. EOD teams can not only help clear out dangers, but occasionally repurpose unexploded ordnance for our own use.\n\n- Upon completion, gain $1 random Explosive Item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_27_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "militia_conscripted",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "militia_conscripted",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Local Militias",
+    "Description": "Militias are not often able to fight bigger threats on their own, but what they lack in firepower they more than make up for in dedication to defending their homes. On the latter, our tasks can align.\n\n- Upon completion, gain $1 Militia Detachments to help out on the final mission.",
+    "DisplayDescription": "Militias are not often able to fight bigger threats on their own, but what they lack in firepower they more than make up for in dedication to defending their homes. On the latter, our tasks can align.\n\n- Upon completion, gain $1 Militia Detachments to help out on the final mission.",
+    "m_LocalizedStrings": [
+      "Local Militias",
+      "Militias are not often able to fight bigger threats on their own, but what they lack in firepower they more than make up for in dedication to defending their homes. On the latter, our tasks can align.\n\n- Upon completion, gain $1 Militia Detachments to help out on the final mission."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "order_restored",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "order_restored",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Tactical Acceleration",
+    "Description": "With the ‘finish line’ in sight, some military planners onboard the Imp prefer to move to maneuver warfare, rapidly hurrying our operation and overwhelming our enemies with speed.\n\n- Upon completion, increase player supply points by $1%.",
+    "DisplayDescription": "With the ‘finish line’ in sight, some military planners onboard the Imp prefer to move to maneuver warfare, rapidly hurrying our operation and overwhelming our enemies with speed.\n\n- Upon completion, increase player supply points by $1%.",
+    "m_LocalizedStrings": [
+      "Tactical Acceleration",
+      "With the ‘finish line’ in sight, some military planners onboard the Imp prefer to move to maneuver warfare, rapidly hurrying our operation and overwhelming our enemies with speed.\n\n- Upon completion, increase player supply points by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_08_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "patrol_base",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "patrol_base",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Patrol Base",
+    "Description": "Like most conventional fighting forces, the Rogue Army stores most of its munitions and armaments inside depots. Capturing one of these could provide us with useful equipment.\n\n- Upon completion, gain Rogue Army Item or Vehicle.",
+    "DisplayDescription": "Like most conventional fighting forces, the Rogue Army stores most of its munitions and armaments inside depots. Capturing one of these could provide us with useful equipment.\n\n- Upon completion, gain Rogue Army Item or Vehicle.",
+    "m_LocalizedStrings": [
+      "Patrol Base",
+      "Like most conventional fighting forces, the Rogue Army stores most of its munitions and armaments inside depots. Capturing one of these could provide us with useful equipment.\n\n- Upon completion, gain Rogue Army Item or Vehicle."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "secured_landingzone",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "secured_landingzone",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Expanded LZ",
+    "Description": "Securing landing zones will substantially increase our freedom of movement going forward. \n\n- Upon completion, the friendly deployment zone is increased by $1% for the rest of this operation.",
+    "DisplayDescription": "Securing landing zones will substantially increase our freedom of movement going forward. \n\n- Upon completion, the friendly deployment zone is increased by $1% for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Expanded LZ",
+      "Securing landing zones will substantially increase our freedom of movement going forward. \n\n- Upon completion, the friendly deployment zone is increased by $1% for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_29_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "settlement_saved",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "settlement_saved",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Civilian Trading Post",
+    "Description": "In the Wayback where resources are scarce and piracy common, civilian trading posts are worth infinitely more than their weight in zero-grav gold. Securing such a location would be most favored by both the locals as well as their leadership. \n\n- Upon completion, +$1 Trust with Local Faction & +$2 Civilian Trading Good.",
+    "DisplayDescription": "In the Wayback where resources are scarce and piracy common, civilian trading posts are worth infinitely more than their weight in zero-grav gold. Securing such a location would be most favored by both the locals as well as their leadership. \n\n- Upon completion, +$1 Trust with Local Faction & +$2 Civilian Trading Good.",
+    "m_LocalizedStrings": [
+      "Civilian Trading Post",
+      "In the Wayback where resources are scarce and piracy common, civilian trading posts are worth infinitely more than their weight in zero-grav gold. Securing such a location would be most favored by both the locals as well as their leadership. \n\n- Upon completion, +$1 Trust with Local Faction & +$2 Civilian Trading Good."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_26_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "supply_routes_secured",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "supply_routes_secured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Explosive Ordnance Disposal",
+    "Description": "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. A few of these can be repurposed for our use or disassembled and spread into our supply chain.\n\n- Upon completion, gain +$1% Supplies.",
+    "DisplayDescription": "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. A few of these can be repurposed for our use or disassembled and spread into our supply chain.\n\n- Upon completion, gain +$1% Supplies.",
+    "m_LocalizedStrings": [
+      "Explosive Ordnance Disposal",
+      "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. A few of these can be repurposed for our use or disassembled and spread into our supply chain.\n\n- Upon completion, gain +$1% Supplies."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_02_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "supply_routes_secured_easy",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "supply_routes_secured_easy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Explosive Ordnance Repurposing",
+    "Description": "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. Every so often, a live one can be repurposed for our own use.\n\n- Upon completion, gain Anti-Tank Mine.",
+    "DisplayDescription": "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. Every so often, a live one can be repurposed for our own use.\n\n- Upon completion, gain Anti-Tank Mine.",
+    "m_LocalizedStrings": [
+      "Explosive Ordnance Repurposing",
+      "Once the roads are cleared of threats, EOD teams can move in to disarm mines and IEDs. Every so often, a live one can be repurposed for our own use.\n\n- Upon completion, gain Anti-Tank Mine."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_02_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "well_established_bridgehead",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "well_established_bridgehead",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Bridgeheads+",
+    "Description": "We can’t fly everything everywhere – the use of land hardware to move supplies is essential to any fighting force, and so the capture of bridgeheads is crucial to our operations. \n\n- Upon completion, gain additional $1% Supply Points for the rest of this operation.",
+    "DisplayDescription": "We can’t fly everything everywhere – the use of land hardware to move supplies is essential to any fighting force, and so the capture of bridgeheads is crucial to our operations. \n\n- Upon completion, gain additional $1% Supply Points for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Bridgeheads+",
+      "We can’t fly everything everywhere – the use of land hardware to move supplies is essential to any fighting force, and so the capture of bridgeheads is crucial to our operations. \n\n- Upon completion, gain additional $1% Supply Points for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_02_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "air_defense_restored",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "air_defense_restored",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "GTAM Defense Network",
+    "Description": "GTAM Sites specialize in interdiction and can deal devastating blows to supply lines.\n\n- Enemy supply points reduced by $1%.",
+    "DisplayDescription": "GTAM Sites specialize in interdiction and can deal devastating blows to supply lines.\n\n- Enemy supply points reduced by $1%.",
+    "m_LocalizedStrings": [
+      "GTAM Defense Network",
+      "GTAM Sites specialize in interdiction and can deal devastating blows to supply lines.\n\n- Enemy supply points reduced by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_01_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "airspace_secured",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "airspace_secured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Airspace Security",
+    "Description": "Securing AA sites allows for blue air to roam free. \n\n- Additional supply drop on each mission for the rest of this operation.",
+    "DisplayDescription": "Securing AA sites allows for blue air to roam free. \n\n- Additional supply drop on each mission for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Airspace Security",
+      "Securing AA sites allows for blue air to roam free. \n\n- Additional supply drop on each mission for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_26_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "casevac_facilities",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "casevac_facilities",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "CASEVAC Facilities",
+    "Description": "CASEVAC Facilities provide a centralized collection point for wounded soldiers.\n\n- Gain $1 Medevac Offmap ability use.",
+    "DisplayDescription": "CASEVAC Facilities provide a centralized collection point for wounded soldiers.\n\n- Gain $1 Medevac Offmap ability use.",
+    "m_LocalizedStrings": [
+      "CASEVAC Facilities",
+      "CASEVAC Facilities provide a centralized collection point for wounded soldiers.\n\n- Gain $1 Medevac Offmap ability use."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_25_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "equipment_seized",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "equipment_seized",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Saboteur Stockpile",
+    "Description": "To repeatedly hit pressure points, clever saboteurs will squirrel away weapons into hidden stockpiles, adding just a pinch of static predictability to an otherwise unpredictable foe.\n\r\n- Gain a random Pirate Infantry item.\r",
+    "DisplayDescription": "To repeatedly hit pressure points, clever saboteurs will squirrel away weapons into hidden stockpiles, adding just a pinch of static predictability to an otherwise unpredictable foe.\n\r\n- Gain a random Pirate Infantry item.\r",
+    "m_LocalizedStrings": [
+      "Saboteur Stockpile",
+      "To repeatedly hit pressure points, clever saboteurs will squirrel away weapons into hidden stockpiles, adding just a pinch of static predictability to an otherwise unpredictable foe.\n\r\n- Gain a random Pirate Infantry item.\r"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "fuel_shortage",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "fuel_shortage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Fuel Depots",
+    "Description": "Fuel Depots provide the logistical means to get from A to Z. Without a proper POL replacement stream, one might find themselves limping into combat.\n\n- All pirate vehicles have their movement range reduced for the rest of this operation.",
+    "DisplayDescription": "Fuel Depots provide the logistical means to get from A to Z. Without a proper POL replacement stream, one might find themselves limping into combat.\n\n- All pirate vehicles have their movement range reduced for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Fuel Depots",
+      "Fuel Depots provide the logistical means to get from A to Z. Without a proper POL replacement stream, one might find themselves limping into combat.\n\n- All pirate vehicles have their movement range reduced for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_30_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hardware_secured",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hardware_secured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Cache of Looted Goods",
+    "Description": "Pirates often stockpile recently looted goods into one place – and not just trinkets, either.\n\n- Gain a random Local Forces item.",
+    "DisplayDescription": "Pirates often stockpile recently looted goods into one place – and not just trinkets, either.\n\n- Gain a random Local Forces item.",
+    "m_LocalizedStrings": [
+      "Cache of Looted Goods",
+      "Pirates often stockpile recently looted goods into one place – and not just trinkets, either.\n\n- Gain a random Local Forces item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "hardware_secured_hard",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "hardware_secured_hard",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Cache of Looted Goods",
+    "Description": "Pirates often stockpile recently looted goods into one place – and not just trinkets, either.\n\n- Gain a random Local Forces item.",
+    "DisplayDescription": "Pirates often stockpile recently looted goods into one place – and not just trinkets, either.\n\n- Gain a random Local Forces item.",
+    "m_LocalizedStrings": [
+      "Cache of Looted Goods",
+      "Pirates often stockpile recently looted goods into one place – and not just trinkets, either.\n\n- Gain a random Local Forces item."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_22_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "looted_convoy",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "looted_convoy",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pirate Convoys",
+    "Description": "What is not destroyed by interdiction is often abandoned. Sometimes they'll even leave the keys in the ignition for you.\n\n- Gain a random Pirate Vehicle or Vehicle Weapon",
+    "DisplayDescription": "What is not destroyed by interdiction is often abandoned. Sometimes they'll even leave the keys in the ignition for you.\n\n- Gain a random Pirate Vehicle or Vehicle Weapon",
+    "m_LocalizedStrings": [
+      "Pirate Convoys",
+      "What is not destroyed by interdiction is often abandoned. Sometimes they'll even leave the keys in the ignition for you.\n\n- Gain a random Pirate Vehicle or Vehicle Weapon"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_18_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "looted_convoy_hard",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "looted_convoy_hard",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pirate Convoys+",
+    "Description": "What is not destroyed by interdiction is often abandoned. Sometimes they'll even leave the keys in the ignition for you.\n\n- Gain a random Pirate Vehicle or Vehicle Weapon",
+    "DisplayDescription": "What is not destroyed by interdiction is often abandoned. Sometimes they'll even leave the keys in the ignition for you.\n\n- Gain a random Pirate Vehicle or Vehicle Weapon",
+    "m_LocalizedStrings": [
+      "Pirate Convoys+",
+      "What is not destroyed by interdiction is often abandoned. Sometimes they'll even leave the keys in the ignition for you.\n\n- Gain a random Pirate Vehicle or Vehicle Weapon"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_18_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "military_repair_depot",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "military_repair_depot",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Military Repair Depot",
+    "Description": "Cranes. Forklifts. Nuts, bolts, and even more nuts. A repair depot features everything short of proper TCR paperwork to get our hardware back in the fight as soon as possible.\n\n- Vehicles get repaired $1-$2% between missions and $3-$4 defects gets removed.",
+    "DisplayDescription": "Cranes. Forklifts. Nuts, bolts, and even more nuts. A repair depot features everything short of proper TCR paperwork to get our hardware back in the fight as soon as possible.\n\n- Vehicles get repaired $1-$2% between missions and $3-$4 defects gets removed.",
+    "m_LocalizedStrings": [
+      "Military Repair Depot",
+      "Cranes. Forklifts. Nuts, bolts, and even more nuts. A repair depot features everything short of proper TCR paperwork to get our hardware back in the fight as soon as possible.\n\n- Vehicles get repaired $1-$2% between missions and $3-$4 defects gets removed."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_15_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "plot_foiled",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "plot_foiled",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pirate Hopes and Dreams",
+    "Description": "Even pirates have plans – and plans can always be disrupted. No plans, no trinkets.\r\n\n- Pirate units will receive the \"Frustrated\" emotional state ($1% reduction in <link=\"discipline\">Discipline</link>).\r",
+    "DisplayDescription": "Even pirates have plans – and plans can always be disrupted. No plans, no trinkets.\r\n\n- Pirate units will receive the \"Frustrated\" emotional state ($1% reduction in <link=\"discipline\">Discipline</link>).\r",
+    "m_LocalizedStrings": [
+      "Pirate Hopes and Dreams",
+      "Even pirates have plans – and plans can always be disrupted. No plans, no trinkets.\r\n\n- Pirate units will receive the \"Frustrated\" emotional state ($1% reduction in <link=\"discipline\">Discipline</link>).\r"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_24_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "spaceport_access",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "spaceport_access",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Spaceport Access",
+    "Description": "Spaceports allow for higher levels of logistical flexibility, making it much easier to bypass interdiction.\n\n- Gain $1% more supplies for the rest of this operation.",
+    "DisplayDescription": "Spaceports allow for higher levels of logistical flexibility, making it much easier to bypass interdiction.\n\n- Gain $1% more supplies for the rest of this operation.",
+    "m_LocalizedStrings": [
+      "Spaceport Access",
+      "Spaceports allow for higher levels of logistical flexibility, making it much easier to bypass interdiction.\n\n- Gain $1% more supplies for the rest of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_26_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "troops_saved",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "troops_saved",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pirate Hostages",
+    "Description": "Pirates love to take hostages as hostages often lead to more trinkets. Hostages rescued from such piratical plights typically desire to get one over on their former captors.\r\n\r\n- Gain $1 Auxiliary Local Forces infantry squads for the final mission.\r",
+    "DisplayDescription": "Pirates love to take hostages as hostages often lead to more trinkets. Hostages rescued from such piratical plights typically desire to get one over on their former captors.\r\n\r\n- Gain $1 Auxiliary Local Forces infantry squads for the final mission.\r",
+    "m_LocalizedStrings": [
+      "Pirate Hostages",
+      "Pirates love to take hostages as hostages often lead to more trinkets. Hostages rescued from such piratical plights typically desire to get one over on their former captors.\r\n\r\n- Gain $1 Auxiliary Local Forces infantry squads for the final mission.\r"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_24_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "troops_saved_hard",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "troops_saved_hard",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pirate Hostages+",
+    "Description": "Pirates love to take hostages as hostages often lead to more trinkets. Hostages rescued from such piratical plights typically desire to get one over on their former captors.\n\n- Gain $1 Auxiliary Local Forces weapon teams for the final mission.",
+    "DisplayDescription": "Pirates love to take hostages as hostages often lead to more trinkets. Hostages rescued from such piratical plights typically desire to get one over on their former captors.\n\n- Gain $1 Auxiliary Local Forces weapon teams for the final mission.",
+    "m_LocalizedStrings": [
+      "Pirate Hostages+",
+      "Pirates love to take hostages as hostages often lead to more trinkets. Hostages rescued from such piratical plights typically desire to get one over on their former captors.\n\n- Gain $1 Auxiliary Local Forces weapon teams for the final mission."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_24_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "vehicle_commandeered",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "vehicle_commandeered",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "TCR Clause 9",
+    "Description": "Clause 9 of the EFA (Expeditionary Force Act) allows for any acting TCR commander to deputize, recruit, or commandeer hardware out of local forces. The legal language provides, but does not necessarily stipulate that this be done diplomatically.\r\n\r\n- Gain a Local Forces vehicle chassis.\r",
+    "DisplayDescription": "Clause 9 of the EFA (Expeditionary Force Act) allows for any acting TCR commander to deputize, recruit, or commandeer hardware out of local forces. The legal language provides, but does not necessarily stipulate that this be done diplomatically.\r\n\r\n- Gain a Local Forces vehicle chassis.\r",
+    "m_LocalizedStrings": [
+      "TCR Clause 9",
+      "Clause 9 of the EFA (Expeditionary Force Act) allows for any acting TCR commander to deputize, recruit, or commandeer hardware out of local forces. The legal language provides, but does not necessarily stipulate that this be done diplomatically.\r\n\r\n- Gain a Local Forces vehicle chassis.\r"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_06_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "daring_raid",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "daring_raid",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Daring Raid",
+    "Description": "The raid into enemy territory and the destruction of the command infrastructure left the enemy in disarray. Also, an operation performed with such audacity warrants additional promotions.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%.",
+    "DisplayDescription": "The raid into enemy territory and the destruction of the command infrastructure left the enemy in disarray. Also, an operation performed with such audacity warrants additional promotions.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%.",
+    "m_LocalizedStrings": [
+      "Daring Raid",
+      "The raid into enemy territory and the destruction of the command infrastructure left the enemy in disarray. Also, an operation performed with such audacity warrants additional promotions.\n\n- Gain $1 additional <link=\"promotion_points\">Promotion Points</link>.\n- Enemy forces have their <link=\"discipline\">Discipline</link> reduced by $2%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_24_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_delayed",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_delayed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Enemy Delayed",
+    "Description": "Fuel Depots provide the logistical means to get from A to Z. Without a proper POL replacement stream, one might find themselves limping into combat.\n\n- The enemy will have its supply points reduced by $1% for the rest of the operation.",
+    "DisplayDescription": "Fuel Depots provide the logistical means to get from A to Z. Without a proper POL replacement stream, one might find themselves limping into combat.\n\n- The enemy will have its supply points reduced by $1% for the rest of the operation.",
+    "m_LocalizedStrings": [
+      "Enemy Delayed",
+      "Fuel Depots provide the logistical means to get from A to Z. Without a proper POL replacement stream, one might find themselves limping into combat.\n\n- The enemy will have its supply points reduced by $1% for the rest of the operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "glocs_disrupted",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "glocs_disrupted",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "GLOCS Disrupted",
+    "Description": "With the enemy Ground Lines Of Communication disrupted they will be suffering from damaged hardware and will have a hard time keeping organization up.\n\n- Enemy vehicles and walkers will start battles damaged. \n- Enemy <link=\"discipline\">Discipline</link> is reduced by $1%",
+    "DisplayDescription": "With the enemy Ground Lines Of Communication disrupted they will be suffering from damaged hardware and will have a hard time keeping organization up.\n\n- Enemy vehicles and walkers will start battles damaged. \n- Enemy <link=\"discipline\">Discipline</link> is reduced by $1%",
+    "m_LocalizedStrings": [
+      "GLOCS Disrupted",
+      "With the enemy Ground Lines Of Communication disrupted they will be suffering from damaged hardware and will have a hard time keeping organization up.\n\n- Enemy vehicles and walkers will start battles damaged. \n- Enemy <link=\"discipline\">Discipline</link> is reduced by $1%"
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_12_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)",
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "new_recruits",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "new_recruits",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "New Recruits",
+    "Description": "The elements rescued from captivity offered to join our effort in the wayback. We welcome them on board!\n\n- Gain $1 additional <link=\"squaddies\">Squaddies</link>.",
+    "DisplayDescription": "The elements rescued from captivity offered to join our effort in the wayback. We welcome them on board!\n\n- Gain $1 additional <link=\"squaddies\">Squaddies</link>.",
+    "m_LocalizedStrings": [
+      "New Recruits",
+      "The elements rescued from captivity offered to join our effort in the wayback. We welcome them on board!\n\n- Gain $1 additional <link=\"squaddies\">Squaddies</link>."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_24_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "pilots_recovered",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "pilots_recovered",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pilots Recovered",
+    "Description": "With the pilots returned to duty more airpower to strafe enemy forces came available.\n\n- Gain $1 minigun strafing run offmap use in each mission of this operation.",
+    "DisplayDescription": "With the pilots returned to duty more airpower to strafe enemy forces came available.\n\n- Gain $1 minigun strafing run offmap use in each mission of this operation.",
+    "m_LocalizedStrings": [
+      "Pilots Recovered",
+      "With the pilots returned to duty more airpower to strafe enemy forces came available.\n\n- Gain $1 minigun strafing run offmap use in each mission of this operation."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_26_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "troops_rescued",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "troops_rescued",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Troops Rescued",
+    "Description": "The rescued POWs can now join the fight again and bolster friendly forces.\n\n- Gain $1 allied local forces infantry units for the final mission.",
+    "DisplayDescription": "The rescued POWs can now join the fight again and bolster friendly forces.\n\n- Gain $1 allied local forces infantry units for the final mission.",
+    "m_LocalizedStrings": [
+      "Troops Rescued",
+      "The rescued POWs can now join the fight again and bolster friendly forces.\n\n- Gain $1 allied local forces infantry units for the final mission."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "strategic_asset_24_116x116",
+    "IconBig": "strategic_asset_artwork_216x216",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  }
+]

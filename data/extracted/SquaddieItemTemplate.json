@@ -1,0 +1,70 @@
+[
+  {
+    "name": "squaddie.recruitment_effort_small",
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "squaddie.recruitment_effort_small",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Squaddies": [
+      {
+        "HomePlanet": 2,
+        "RandomGender": 1,
+        "Gender": 256,
+        "RandomSkinColor": 1,
+        "SkinColor": 0
+      },
+      {
+        "HomePlanet": 2,
+        "RandomGender": 1,
+        "Gender": 256,
+        "RandomSkinColor": 1,
+        "SkinColor": 0
+      },
+      {
+        "HomePlanet": 2,
+        "RandomGender": 1,
+        "Gender": 256,
+        "RandomSkinColor": 1,
+        "SkinColor": 0
+      },
+      {
+        "HomePlanet": 2,
+        "RandomGender": 1,
+        "Gender": 256,
+        "RandomSkinColor": 1,
+        "SkinColor": 0
+      },
+      {
+        "HomePlanet": 2,
+        "RandomGender": 1,
+        "Gender": 256,
+        "RandomSkinColor": 1,
+        "SkinColor": 0
+      }
+    ],
+    "SquaddieNames": "",
+    "SquaddieNicknames": "",
+    "m_LocalizedStrings": [
+      "Small Recruitment Effort",
+      "Recruit locals to join the fight aboard the Impetus.",
+      "Recruit locals to join the fight aboard the Impetus. Add $1 <link=\"squaddies\">Squaddies</link> to the manpower pool.",
+      "",
+      ""
+    ],
+    "Title": "Small Recruitment Effort",
+    "DisplayTitle": "Small Recruitment Effort",
+    "ShortName": "Recruit locals to join the fight aboard the Impetus.",
+    "DisplayShortName": "Recruit locals to join the fight aboard the Impetus.",
+    "Description": "Recruit locals to join the fight aboard the Impetus. Add $1 <link=\"squaddies\">Squaddies</link> to the manpower pool.",
+    "DisplayDescription": "Recruit locals to join the fight aboard the Impetus. Add $1 <link=\"squaddies\">Squaddies</link> to the manpower pool.",
+    "HasIcon": true,
+    "IconAssetName": "squaddies_blackmarket_144x144",
+    "Tags": [],
+    "Icon": null
+  }
+]

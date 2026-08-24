@@ -1,0 +1,534 @@
+[
+  {
+    "name": "emotional_state.determined",
+    "StateType": 2,
+    "IconTint": {
+      "r": 0.29803923,
+      "g": 0.79607844,
+      "b": 0.6156863,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 0,
+    "IsPositive": true,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.determined",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Determined",
+    "DisplayTitle": "Determined",
+    "TooltipTitle": "Determined",
+    "Description": "This character is determined to pull through any challenges put in front of them, they have their <link=\"discipline\">Discipline</link> increased by $1%.",
+    "DisplayDescription": "This character is determined to pull through any challenges put in front of them, they have their <link=\"discipline\">Discipline</link> increased by $1%.",
+    "Effect": "emotional.determined",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_03",
+    "IconBig": "emotional_state_03_114x114",
+    "SuperState": "emotional_state.euphoric",
+    "m_LocalizedStrings": [
+      "Determined",
+      "Determined",
+      "This character is determined to pull through any challenges put in front of them, they have their <link=\"discipline\">Discipline</link> increased by $1%."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state.disheartened",
+    "StateType": 8,
+    "IconTint": {
+      "r": 0.8745098,
+      "g": 0.83137256,
+      "b": 0.35686275,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 0,
+    "IsPositive": false,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.disheartened",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Disheartened",
+    "DisplayTitle": "Disheartened",
+    "TooltipTitle": "Disheartened",
+    "Description": "The slightest scare will make this character scream and run for the hills. They will flee instantly instead of being Wavering first.",
+    "DisplayDescription": "The slightest scare will make this character scream and run for the hills. They will flee instantly instead of being Wavering first.",
+    "Effect": "emotional.disheartened",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_04",
+    "IconBig": "emotional_state_04_114x114",
+    "SuperState": "emotional_state.miserable",
+    "m_LocalizedStrings": [
+      "Disheartened",
+      "Disheartened",
+      "The slightest scare will make this character scream and run for the hills. They will flee instantly instead of being Wavering first."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state.eager",
+    "StateType": 16,
+    "IconTint": {
+      "r": 0.29803923,
+      "g": 0.79607844,
+      "b": 0.6156863,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 0,
+    "IsPositive": true,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.eager",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Eager",
+    "DisplayTitle": "Eager",
+    "TooltipTitle": "Eager",
+    "Description": "Reduces movement costs by $1 per tile.",
+    "DisplayDescription": "Reduces movement costs by $1 per tile.",
+    "Effect": "emotional.eager",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_13",
+    "IconBig": "emotional_state_13_114x114",
+    "SuperState": "emotional_state.euphoric",
+    "m_LocalizedStrings": [
+      "Eager",
+      "Eager",
+      "Reduces movement costs by $1 per tile."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state.euphoric",
+    "StateType": 4096,
+    "IconTint": {
+      "r": 0.29803923,
+      "g": 0.79607844,
+      "b": 0.6156863,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 2,
+      "y": 2
+    },
+    "Category": 0,
+    "IsPositive": true,
+    "IsSuperState": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.euphoric",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Euphoric",
+    "DisplayTitle": "Euphoric",
+    "TooltipTitle": "Euphoric",
+    "Description": "Gaining two positive emotional states in a row this character is now Euphoric which greatly increases their combat effectiveness: +$1% <link=\"accuracy\">Accuracy</link>, <link=\"discipline\">Discipline</link>, Morale and <link=\"damage_reduction\">Damage Reduction</link>",
+    "DisplayDescription": "Gaining two positive emotional states in a row this character is now Euphoric which greatly increases their combat effectiveness: +$1% <link=\"accuracy\">Accuracy</link>, <link=\"discipline\">Discipline</link>, Morale and <link=\"damage_reduction\">Damage Reduction</link>",
+    "Effect": "emotional.euphoric",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_02",
+    "IconBig": "emotional_state_02_114x114",
+    "SuperState": null,
+    "m_LocalizedStrings": [
+      "Euphoric",
+      "Euphoric",
+      "Gaining two positive emotional states in a row this character is now Euphoric which greatly increases their combat effectiveness: +$1% <link=\"accuracy\">Accuracy</link>, <link=\"discipline\">Discipline</link>, Morale and <link=\"damage_reduction\">Damage Reduction</link>"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state.frustrated",
+    "StateType": 32,
+    "IconTint": {
+      "r": 0.8745098,
+      "g": 0.83137256,
+      "b": 0.35686275,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 0,
+    "IsPositive": false,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.frustrated",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Frustrated",
+    "DisplayTitle": "Frustrated",
+    "TooltipTitle": "Frustrated",
+    "Description": "Being frustrated severely reduces a characters combat effectiveness: -$1% <link=\"discipline\">Discipline</link> and -$2% <link=\"accuracy\">Accuracy</link>.",
+    "DisplayDescription": "Being frustrated severely reduces a characters combat effectiveness: -$1% <link=\"discipline\">Discipline</link> and -$2% <link=\"accuracy\">Accuracy</link>.",
+    "Effect": "emotional.frustrated",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_05",
+    "IconBig": "emotional_state_05_114x114",
+    "SuperState": "emotional_state.miserable",
+    "m_LocalizedStrings": [
+      "Frustrated",
+      "Frustrated",
+      "Being frustrated severely reduces a characters combat effectiveness: -$1% <link=\"discipline\">Discipline</link> and -$2% <link=\"accuracy\">Accuracy</link>."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state.hesitant",
+    "StateType": 256,
+    "IconTint": {
+      "r": 0.8745098,
+      "g": 0.83137256,
+      "b": 0.35686275,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 0,
+    "IsPositive": false,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.hesitant",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Hesitant",
+    "DisplayTitle": "Hesitant",
+    "TooltipTitle": "Hesitant",
+    "Description": "Increases movement costs by $1 per tile.",
+    "DisplayDescription": "Increases movement costs by $1 per tile.",
+    "Effect": "emotional.hesitant",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_11",
+    "IconBig": "emotional_state_11_114x114",
+    "SuperState": "emotional_state.miserable",
+    "m_LocalizedStrings": [
+      "Hesitant",
+      "Hesitant",
+      "Increases movement costs by $1 per tile."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state.miserable",
+    "StateType": 8192,
+    "IconTint": {
+      "r": 0.8745098,
+      "g": 0.83137256,
+      "b": 0.35686275,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 2,
+      "y": 2
+    },
+    "Category": 0,
+    "IsPositive": false,
+    "IsSuperState": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.miserable",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Miserable",
+    "DisplayTitle": "Miserable",
+    "TooltipTitle": "Miserable",
+    "Description": "The unit is always in wavering morale.",
+    "DisplayDescription": "The unit is always in wavering morale.",
+    "Effect": "emotional.miserable",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_06",
+    "IconBig": "emotional_state_06_114x114",
+    "SuperState": null,
+    "m_LocalizedStrings": [
+      "Miserable",
+      "Miserable",
+      "The unit is always in wavering morale."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state.overconfident",
+    "StateType": 512,
+    "IconTint": {
+      "r": 0.29803923,
+      "g": 0.79607844,
+      "b": 0.6156863,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 0,
+    "IsPositive": true,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state.overconfident",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Overconfident",
+    "DisplayTitle": "Overconfident",
+    "TooltipTitle": "Overconfident",
+    "Description": "Overconfidence leads to increased risk taking but can also be beneficient to combat performance: -$1% <link=\"defense\">Defense</link> and +$2% <link=\"accuracy\">Accuracy</link>.",
+    "DisplayDescription": "Overconfidence leads to increased risk taking but can also be beneficient to combat performance: -$1% <link=\"defense\">Defense</link> and +$2% <link=\"accuracy\">Accuracy</link>.",
+    "Effect": "emotional.overconfident",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_08",
+    "IconBig": "emotional_state_08_114x114",
+    "SuperState": "emotional_state.euphoric",
+    "m_LocalizedStrings": [
+      "Overconfident",
+      "Overconfident",
+      "Overconfidence leads to increased risk taking but can also be beneficient to combat performance: -$1% <link=\"defense\">Defense</link> and +$2% <link=\"accuracy\">Accuracy</link>."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state_exhaustion.exhausted",
+    "StateType": 64,
+    "IconTint": {
+      "r": 0.972549,
+      "g": 0.5019608,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 2,
+      "y": 2
+    },
+    "Category": 2,
+    "IsPositive": false,
+    "IsSuperState": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state_exhaustion.exhausted",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Exhausted",
+    "DisplayTitle": "Exhausted",
+    "TooltipTitle": "Exhausted",
+    "Description": "Without time to rest and refit this character went over their physical limits. Their combat effectiveness is severely reduced: -$1 <link=\"action_points\">Action Points</link>",
+    "DisplayDescription": "Without time to rest and refit this character went over their physical limits. Their combat effectiveness is severely reduced: -$1 <link=\"action_points\">Action Points</link>",
+    "Effect": "emotional.exhausted",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_07",
+    "IconBig": "emotional_state_07_114x114",
+    "SuperState": null,
+    "m_LocalizedStrings": [
+      "Exhausted",
+      "Exhausted",
+      "Without time to rest and refit this character went over their physical limits. Their combat effectiveness is severely reduced: -$1 <link=\"action_points\">Action Points</link>"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state_exhaustion.weary",
+    "StateType": 4,
+    "IconTint": {
+      "r": 0.972549,
+      "g": 0.5019608,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 1,
+      "y": 1
+    },
+    "Category": 2,
+    "IsPositive": false,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state_exhaustion.weary",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Weary",
+    "DisplayTitle": "Weary",
+    "TooltipTitle": "Weary",
+    "Description": "This character has been on too many consecutive missions and will get exhausted when deployed on another mission before recovering.",
+    "DisplayDescription": "This character has been on too many consecutive missions and will get exhausted when deployed on another mission before recovering.",
+    "Effect": null,
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_12",
+    "IconBig": "emotional_state_12_114x114",
+    "SuperState": "emotional_state_exhaustion.exhausted",
+    "m_LocalizedStrings": [
+      "Weary",
+      "Weary",
+      "This character has been on too many consecutive missions and will get exhausted when deployed on another mission before recovering."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state_injuries.bruised",
+    "StateType": 2048,
+    "IconTint": {
+      "r": 0.7019608,
+      "g": 0.19215688,
+      "b": 0.20000002,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 1,
+    "IsPositive": false,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state_injuries.bruised",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Bruised",
+    "DisplayTitle": "Bruised",
+    "TooltipTitle": "Bruised",
+    "Description": "This character suffered various minor injuries, usually from intense combat. They are not out of action but suffer from reduced effectiveness: -$1% <link=\"accuracy\">Accuracy</link> and -$2% <link=\"discipline\">Discipline</link>.",
+    "DisplayDescription": "This character suffered various minor injuries, usually from intense combat. They are not out of action but suffer from reduced effectiveness: -$1% <link=\"accuracy\">Accuracy</link> and -$2% <link=\"discipline\">Discipline</link>.",
+    "Effect": "emotional.bruised",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_09",
+    "IconBig": "emotional_state_09_114x114",
+    "SuperState": "emotional_state_injuries.injured",
+    "m_LocalizedStrings": [
+      "Bruised",
+      "Bruised",
+      "This character suffered various minor injuries, usually from intense combat. They are not out of action but suffer from reduced effectiveness: -$1% <link=\"accuracy\">Accuracy</link> and -$2% <link=\"discipline\">Discipline</link>."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state_injuries.injured",
+    "StateType": 1024,
+    "IconTint": {
+      "r": 0.70980394,
+      "g": 0.19607845,
+      "b": 0.20784315,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 2,
+      "y": 2
+    },
+    "Category": 1,
+    "IsPositive": false,
+    "IsSuperState": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state_injuries.injured",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Injured",
+    "DisplayTitle": "Injured",
+    "TooltipTitle": "Injured",
+    "Description": "The character suffers from injuries and has their combat effectiveness reduced: -$1% <link=\"accuracy\">Accuracy</link>, -$2% <link=\"discipline\">Discipline</link> and -$3 <link=\"action_points\">AP</link>.",
+    "DisplayDescription": "The character suffers from injuries and has their combat effectiveness reduced: -$1% <link=\"accuracy\">Accuracy</link>, -$2% <link=\"discipline\">Discipline</link> and -$3 <link=\"action_points\">AP</link>.",
+    "Effect": "emotional.injured",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_01",
+    "IconBig": "emotional_state_01_114x114",
+    "SuperState": null,
+    "m_LocalizedStrings": [
+      "Injured",
+      "Injured",
+      "The character suffers from injuries and has their combat effectiveness reduced: -$1% <link=\"accuracy\">Accuracy</link>, -$2% <link=\"discipline\">Discipline</link> and -$3 <link=\"action_points\">AP</link>."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state_relationship.animosity_towards",
+    "StateType": 1,
+    "IconTint": {
+      "r": 0.972549,
+      "g": 0.5019608,
+      "b": 0.0,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 3,
+    "IsPositive": false,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state_relationship.animosity_towards",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Animosity",
+    "DisplayTitle": "Animosity",
+    "TooltipTitle": "Animosity towards: {0}",
+    "Description": "{1} receives a malus when deployed together with {0}.",
+    "DisplayDescription": "{1} receives a malus when deployed together with {0}.",
+    "Effect": "emotional.animosity_towards",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_09",
+    "IconBig": "emotional_state_09_114x114",
+    "SuperState": null,
+    "m_LocalizedStrings": [
+      "Animosity",
+      "Animosity towards: {0}",
+      "{1} receives a malus when deployed together with {0}."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "emotional_state_relationship.goodwill_towards",
+    "StateType": 128,
+    "IconTint": {
+      "r": 0.4509804,
+      "g": 0.8901961,
+      "b": 0.91764706,
+      "a": 1.0
+    },
+    "DurationInMissions": {
+      "x": 5,
+      "y": 5
+    },
+    "Category": 3,
+    "IsPositive": true,
+    "IsSuperState": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "emotional_state_relationship.goodwill_towards",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Title": "Goodwill",
+    "DisplayTitle": "Goodwill",
+    "TooltipTitle": "Goodwill towards: {0}",
+    "Description": "{1} receives a bonus when deployed together with {0}.",
+    "DisplayDescription": "{1} receives a bonus when deployed together with {0}.",
+    "Effect": "emotional.goodwill_towards",
+    "HasIcon": true,
+    "IconAssetName": "emotional_state_10",
+    "IconBig": "emotional_state_10_114x114",
+    "SuperState": null,
+    "m_LocalizedStrings": [
+      "Goodwill",
+      "Goodwill towards: {0}",
+      "{1} receives a bonus when deployed together with {0}."
+    ],
+    "Icon": null
+  }
+]

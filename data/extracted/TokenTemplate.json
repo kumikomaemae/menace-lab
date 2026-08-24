@@ -1,0 +1,36 @@
+[
+  {
+    "name": "token.black_market_restock",
+    "Type": 0,
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "token.black_market_restock",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_TradeValues": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "Title": "Restock Black Market",
+    "DisplayTitle": "Restock Black Market",
+    "ShortName": "",
+    "DisplayShortName": "",
+    "Description": "For a neat sum Monitor the Fence can be convinced to scrounge for new items to offer. However, with each round, this will get more difficult and thus expensive. \nThe price will reset with each regular Black Market restock.",
+    "DisplayDescription": "For a neat sum Monitor the Fence can be convinced to scrounge for new items to offer. However, with each round, this will get more difficult and thus expensive. \nThe price will reset with each regular Black Market restock.",
+    "HasIcon": true,
+    "IconAssetName": "restock_blackmarket_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "Restock Black Market",
+      "",
+      "For a neat sum Monitor the Fence can be convinced to scrounge for new items to offer. However, with each round, this will get more difficult and thus expensive. \nThe price will reset with each regular Black Market restock."
+    ],
+    "Icon": null
+  }
+]

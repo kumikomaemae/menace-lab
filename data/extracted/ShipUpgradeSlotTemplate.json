@@ -1,0 +1,70 @@
+[
+  {
+    "name": "ship_upgrade_slot.armament",
+    "UpgradeType": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "ship_upgrade_slot.armament",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Armament",
+    "Slots": [
+      3,
+      4,
+      5,
+      6
+    ],
+    "BasicUpgrades": [
+      "oci.basic_main_battery",
+      "oci.basic_armed_dropship_machinegun_strafing",
+      "oci.basic_support_module_supply_drop"
+    ],
+    "m_LocalizedStrings": [
+      "Armament"
+    ]
+  },
+  {
+    "name": "ship_upgrade_slot.bridge",
+    "UpgradeType": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "ship_upgrade_slot.bridge",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Bridge",
+    "Slots": [
+      0,
+      1,
+      2
+    ],
+    "BasicUpgrades": [
+      "oci.basic_command_room",
+      "oci.basic_intelligence_center"
+    ],
+    "m_LocalizedStrings": [
+      "Bridge"
+    ]
+  },
+  {
+    "name": "ship_upgrade_slot.hull",
+    "UpgradeType": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "ship_upgrade_slot.hull",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hull",
+    "Slots": [
+      7,
+      8,
+      9
+    ],
+    "BasicUpgrades": [
+      "oci.basic_garage",
+      "oci.basic_quarters"
+    ],
+    "m_LocalizedStrings": [
+      "Hull"
+    ]
+  }
+]

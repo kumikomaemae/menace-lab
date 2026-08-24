@@ -1,0 +1,138 @@
+[
+  {
+    "name": "1_lance_corporal",
+    "RankType": 0,
+    "PromotionCost": 20,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "1_lance_corporal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Lance Corporal",
+    "HasIcon": true,
+    "IconAssetName": "rank_02",
+    "m_LocalizedStrings": [
+      "Lance Corporal"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "2_corporal",
+    "RankType": 1,
+    "PromotionCost": 35,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "2_corporal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Corporal",
+    "HasIcon": true,
+    "IconAssetName": "rank_03",
+    "m_LocalizedStrings": [
+      "Corporal"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "3_sergeant",
+    "RankType": 2,
+    "PromotionCost": 50,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "3_sergeant",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Sergeant",
+    "HasIcon": true,
+    "IconAssetName": "rank_04",
+    "m_LocalizedStrings": [
+      "Sergeant"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "4_staff_sergeant",
+    "RankType": 3,
+    "PromotionCost": 70,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "4_staff_sergeant",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Staff Sergeant",
+    "HasIcon": true,
+    "IconAssetName": "rank_05",
+    "m_LocalizedStrings": [
+      "Staff Sergeant"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "5_gunnery_sergeant",
+    "RankType": 4,
+    "PromotionCost": 95,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "5_gunnery_sergeant",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Gunnery Sergeant",
+    "HasIcon": true,
+    "IconAssetName": "rank_06",
+    "m_LocalizedStrings": [
+      "Gunnery Sergeant"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "6_master_sergeant",
+    "RankType": 5,
+    "PromotionCost": 125,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "6_master_sergeant",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Master Sergeant",
+    "HasIcon": true,
+    "IconAssetName": "rank_07",
+    "m_LocalizedStrings": [
+      "Master Sergeant"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "7_first_sergeant",
+    "RankType": 6,
+    "PromotionCost": 160,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "7_first_sergeant",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "First Sergeant",
+    "HasIcon": true,
+    "IconAssetName": "rank_08",
+    "m_LocalizedStrings": [
+      "First Sergeant"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "8_master_gunnery_sergeant",
+    "RankType": 7,
+    "PromotionCost": 200,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "8_master_gunnery_sergeant",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Master Gunnery Sergeant",
+    "HasIcon": true,
+    "IconAssetName": "rank_09",
+    "m_LocalizedStrings": [
+      "Master Gunnery Sergeant"
+    ],
+    "Icon": null
+  }
+]

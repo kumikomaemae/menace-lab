@@ -1,0 +1,272 @@
+[
+  {
+    "name": "planet.backbone",
+    "PlanetType": 5,
+    "ImageOverlayMargin": 50,
+    "MaxMenacePresence": 7,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "planet.backbone",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "The Backbone",
+    "TypeName": "EARTH LIKE",
+    "Tags": "TEMPERATE FOREST ROCKS CIVILIZED",
+    "Temperature": "Temperate",
+    "Description": "Temperate, hospitable, and resource-rich, this “Earth-like” planet drew the first colonists toward Way-9352.",
+    "DisplayDescription": "Temperate, hospitable, and resource-rich, this “Earth-like” planet drew the first colonists toward Way-9352.",
+    "MoodImage": "planet_mood_03",
+    "HasIcon": true,
+    "IconAssetName": "planet_02_108x108",
+    "MenaceDetectedEvent": "MenaceDetected/menace_detected_backbone",
+    "OperationSelectScenePrefab": "OperationSelectSceneBackbone",
+    "MissionSelectPrefab": "MissionSelectScene.Backbone",
+    "Neighbors": [
+      "planet.mock",
+      "planet.toliman",
+      "planet.fira"
+    ],
+    "Biomes": [
+      "biome.backbone_riparianforest"
+    ],
+    "Effects": [],
+    "LocalFaction": "story_faction.unbent",
+    "RegularEnemyFactions": [
+      "faction.pirates",
+      "faction.alien_wildlife",
+      "faction.rogue_army"
+    ],
+    "m_LocalizedStrings": [
+      "The Backbone",
+      "EARTH LIKE",
+      "TEMPERATE FOREST ROCKS CIVILIZED",
+      "Temperate, hospitable, and resource-rich, this “Earth-like” planet drew the first colonists toward Way-9352.",
+      "Temperate"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "planet.dice",
+    "PlanetType": 0,
+    "ImageOverlayMargin": 20,
+    "MaxMenacePresence": 8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "planet.dice",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Dice of the Gods",
+    "TypeName": "ICE PLANET",
+    "Tags": "TUNDRA ICE CASINOS",
+    "Temperature": "Ice",
+    "Description": "A massive, ice-covered planet rotating in opposition to the rest of the solar system. Completely inhospitable to humans in their natural state.",
+    "DisplayDescription": "A massive, ice-covered planet rotating in opposition to the rest of the solar system. Completely inhospitable to humans in their natural state.",
+    "MoodImage": "planet_mood_01",
+    "HasIcon": true,
+    "IconAssetName": "planet_01_108x108",
+    "MenaceDetectedEvent": "MenaceDetected/menace_detected_dice",
+    "OperationSelectScenePrefab": "OperationSelectSceneDice",
+    "MissionSelectPrefab": "MissionSelectScene.Dice",
+    "Neighbors": [
+      "planet.fira",
+      "planet.songlurch",
+      "planet.mock"
+    ],
+    "Biomes": [
+      "biome.dice_icehell"
+    ],
+    "Effects": [],
+    "LocalFaction": "story_faction.dice",
+    "RegularEnemyFactions": [
+      "faction.pirates",
+      "faction.alien_wildlife",
+      "faction.rogue_army"
+    ],
+    "m_LocalizedStrings": [
+      "Dice of the Gods",
+      "ICE PLANET",
+      "TUNDRA ICE CASINOS",
+      "A massive, ice-covered planet rotating in opposition to the rest of the solar system. Completely inhospitable to humans in their natural state.",
+      "Ice"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "planet.fira",
+    "PlanetType": 2,
+    "ImageOverlayMargin": 0,
+    "MaxMenacePresence": 8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "planet.fira",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Firan Reach",
+    "TypeName": "ENERGY-FIELDS",
+    "Tags": "ENERGY BARREN ROCKY PURPLE",
+    "Temperature": "Rocky",
+    "Description": "A planet “glazed” in the energy shunted from the Wayback’s exit-gate. Unpredictable packets of quanta-cataclysms are a threat to the uninitiated.",
+    "DisplayDescription": "A planet “glazed” in the energy shunted from the Wayback’s exit-gate. Unpredictable packets of quanta-cataclysms are a threat to the uninitiated.",
+    "MoodImage": "planet_mood_01",
+    "Icon": null,
+    "MenaceDetectedEvent": "MenaceDetected/menace_detected_fira",
+    "OperationSelectScenePrefab": null,
+    "MissionSelectPrefab": "MissionSelectScene.Mock",
+    "Neighbors": [
+      "planet.dice",
+      "planet.songlurch",
+      "planet.mock",
+      "planet.backbone"
+    ],
+    "Biomes": [
+      "biome.fira_barrenwitness"
+    ],
+    "Effects": [],
+    "LocalFaction": "story_faction.firan",
+    "RegularEnemyFactions": [
+      "faction.pirates",
+      "faction.alien_wildlife",
+      "faction.rogue_army"
+    ],
+    "m_LocalizedStrings": [
+      "Firan Reach",
+      "ENERGY-FIELDS",
+      "ENERGY BARREN ROCKY PURPLE",
+      "A planet “glazed” in the energy shunted from the Wayback’s exit-gate. Unpredictable packets of quanta-cataclysms are a threat to the uninitiated.",
+      "Rocky"
+    ]
+  },
+  {
+    "name": "planet.mock",
+    "PlanetType": 3,
+    "ImageOverlayMargin": 90,
+    "MaxMenacePresence": 4,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "planet.mock",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Mock",
+    "TypeName": "DESERT",
+    "Tags": "DESERT BARREN SCORCHED SAND",
+    "Temperature": "Desert",
+    "Description": "The Wayback’s smallest planet and nearest to its star. The intense heat formed a world of barren deserts, canyons, and mesas. Sand dunes shift across its surface, and sandstorms bury everything under dust in an instant.",
+    "DisplayDescription": "The Wayback’s smallest planet and nearest to its star. The intense heat formed a world of barren deserts, canyons, and mesas. Sand dunes shift across its surface, and sandstorms bury everything under dust in an instant.",
+    "MoodImage": "planet_mood_02",
+    "HasIcon": true,
+    "IconAssetName": "planet_03_108x108",
+    "MenaceDetectedEvent": "MenaceDetected/menace_detected_mock",
+    "OperationSelectScenePrefab": "OperationSelectSceneMock",
+    "MissionSelectPrefab": "MissionSelectScene.Mock",
+    "Neighbors": [
+      "planet.songlurch",
+      "planet.dice",
+      "planet.fira",
+      "planet.backbone"
+    ],
+    "Biomes": [
+      "biome.mock_rockydesert"
+    ],
+    "Effects": [],
+    "LocalFaction": "story_faction.zayn_beecher",
+    "RegularEnemyFactions": [
+      "faction.pirates",
+      "faction.alien_wildlife",
+      "faction.rogue_army"
+    ],
+    "m_LocalizedStrings": [
+      "Mock",
+      "DESERT",
+      "DESERT BARREN SCORCHED SAND",
+      "The Wayback’s smallest planet and nearest to its star. The intense heat formed a world of barren deserts, canyons, and mesas. Sand dunes shift across its surface, and sandstorms bury everything under dust in an instant.",
+      "Desert"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "planet.songlurch",
+    "PlanetType": 1,
+    "ImageOverlayMargin": 0,
+    "MaxMenacePresence": 8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "planet.songlurch",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Songlurch",
+    "TypeName": "JUNGLE",
+    "Tags": "JUNGLE GREEN TREES XENOS",
+    "Temperature": "Jungle Heat",
+    "Description": "Tropical conditions blanket Songlurch, making it a difficult spot for newcomers. Additionally, a mysterious hum permeates its surface, distracting some while providing a holy purpose for others.",
+    "DisplayDescription": "Tropical conditions blanket Songlurch, making it a difficult spot for newcomers. Additionally, a mysterious hum permeates its surface, distracting some while providing a holy purpose for others.",
+    "MoodImage": "planet_mood_01",
+    "Icon": null,
+    "MenaceDetectedEvent": "MenaceDetected/menace_detected_songlurch",
+    "OperationSelectScenePrefab": null,
+    "MissionSelectPrefab": "MissionSelectScene.Mock",
+    "Neighbors": [
+      "planet.mock",
+      "planet.dice",
+      "planet.fira",
+      "planet.toliman"
+    ],
+    "Biomes": [
+      null
+    ],
+    "Effects": [],
+    "LocalFaction": "story_faction.lurchen",
+    "RegularEnemyFactions": [
+      "faction.pirates",
+      "faction.alien_wildlife",
+      "faction.rogue_army"
+    ],
+    "m_LocalizedStrings": [
+      "Songlurch",
+      "JUNGLE",
+      "JUNGLE GREEN TREES XENOS",
+      "Tropical conditions blanket Songlurch, making it a difficult spot for newcomers. Additionally, a mysterious hum permeates its surface, distracting some while providing a holy purpose for others.",
+      "Jungle Heat"
+    ]
+  },
+  {
+    "name": "planet.toliman",
+    "PlanetType": 4,
+    "ImageOverlayMargin": 0,
+    "MaxMenacePresence": 8,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "planet.toliman",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Toliman's Remainder",
+    "TypeName": "WATER PLANET",
+    "Tags": "BEACHES WATER TEMPERATE EARTH-LIKE",
+    "Temperature": "Temperate",
+    "Description": "A water world, Toliman’s boundless oceans are a source of energy and mystery alike. Rumors about megafauna dwelling in the deep remain unverified.",
+    "DisplayDescription": "A water world, Toliman’s boundless oceans are a source of energy and mystery alike. Rumors about megafauna dwelling in the deep remain unverified.",
+    "MoodImage": "planet_mood_01",
+    "Icon": null,
+    "MenaceDetectedEvent": "MenaceDetected/menace_detected_toliman",
+    "OperationSelectScenePrefab": null,
+    "MissionSelectPrefab": "MissionSelectScene.Mock",
+    "Neighbors": [
+      "planet.songlurch",
+      "planet.backbone"
+    ],
+    "Biomes": [],
+    "Effects": [],
+    "LocalFaction": "story_faction.tolimen",
+    "RegularEnemyFactions": [
+      "faction.pirates",
+      "faction.alien_wildlife",
+      "faction.rogue_army"
+    ],
+    "m_LocalizedStrings": [
+      "Toliman's Remainder",
+      "WATER PLANET",
+      "BEACHES WATER TEMPERATE EARTH-LIKE",
+      "A water world, Toliman’s boundless oceans are a source of energy and mystery alike. Rumors about megafauna dwelling in the deep remain unverified.",
+      "Temperate"
+    ]
+  }
+]

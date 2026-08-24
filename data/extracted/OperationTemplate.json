@@ -1,0 +1,1265 @@
+[
+  {
+    "name": "operation.alien_outbreak_in_colony",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.alien_outbreak_in_colony",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Xenos in Colony $1",
+    "Goal": "Clear the xenos from Colony $1.",
+    "Description": "Xenos have entered one of the primary colonies on [PLANET]. The infestation overwhelmed local security elements within days and is escalating at an unsustainable rate. We are to initiate an urban assault operations immediately. Expect heavy resistance across all sectors.",
+    "DisplayDescription": "Xenos have entered one of the primary colonies on [PLANET]. The infestation overwhelmed local security elements within days and is escalating at an unsustainable rate. We are to initiate an urban assault operations immediately. Expect heavy resistance across all sectors.",
+    "VictoryDescription": "You cleared the xenos out of Colony $1",
+    "FailureDescription": "You failed to clear the xenos from Colony $1.",
+    "Condition": {
+      "ExpressionStr": "CAMPAIGN_PROGRESS >= 1",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.alien_city_enter_infested_city",
+        "Weight": 30
+      },
+      {
+        "Template": "mission.alien_city_rescue_civilians",
+        "Weight": 20
+      },
+      {
+        "Template": "mission.alien_city_clean_the_streets",
+        "Weight": 30
+      },
+      {
+        "Template": "mission.alien_city_assist_local_forces",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_mine_main_roads",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.alien_city_clean_the_streets",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_assist_local_forces",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_mine_main_roads",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_defend_outskirts",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_escort_convoy",
+        "Weight": 20
+      },
+      {
+        "Template": "mission.alien_city_hunt_bombadiers",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_recover_sample_eggs",
+        "Weight": 20
+      },
+      {
+        "Template": "mission.alien_city_restore_energy_supply",
+        "Weight": 10
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.alien_city_alter_egg_dna_final",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_smoke_out_nests_final",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Xenos in Colony $1",
+      "Clear the xenos from Colony $1.",
+      "Xenos have entered one of the primary colonies on [PLANET]. The infestation overwhelmed local security elements within days and is escalating at an unsustainable rate. We are to initiate an urban assault operations immediately. Expect heavy resistance across all sectors.",
+      "You cleared the xenos out of Colony $1",
+      "You failed to clear the xenos from Colony $1.",
+      ""
+    ]
+  },
+  {
+    "name": "operation.alien_wildlife_alien_infestation",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.alien_wildlife_alien_infestation",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Alien Infestation",
+    "Goal": "Clear the Alien Infestation",
+    "Description": "Local Wildlife has grown into a serious infestation. Head down to the planet and smoke them out but be warned, biosensors show large swarms roaming the surface.",
+    "DisplayDescription": "Local Wildlife has grown into a serious infestation. Head down to the planet and smoke them out but be warned, biosensors show large swarms roaming the surface.",
+    "VictoryDescription": "You cleared the infestation.",
+    "FailureDescription": "You failed to clear the infestation.",
+    "Condition": {
+      "ExpressionStr": "",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.alien_wildlife_reclaim_settlement",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_wildlife_clear_landing_zone",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_wildlife_rescue_settlers",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.alien_wildlife_protect_settlement_large_civ_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.alien_wildlife_protect_settlement_medium_civ_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.alien_wildlife_extermination",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_wildlife_contain_migration",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_wildlife_smoke_out_nests",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_wildlife_collect_samples",
+        "Weight": 10
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.alien_wildlife_hunt_hive_queen",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_wildlife_contaminate_brood_pools",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.alien_city_alter_egg_dna_earlyfinal",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Alien Infestation",
+      "Clear the Alien Infestation",
+      "Local Wildlife has grown into a serious infestation. Head down to the planet and smoke them out but be warned, biosensors show large swarms roaming the surface.",
+      "You cleared the infestation.",
+      "You failed to clear the infestation.",
+      ""
+    ]
+  },
+  {
+    "name": "operation.constructs_story1",
+    "Repeatable": false,
+    "CanTimeout": false,
+    "SkipOperationScreens": true,
+    "ShowStartConfirmationDialog": true,
+    "SystemMapIconIdx": 10,
+    "CanHaveFriendlyForce": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.constructs_story1",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Investigate Settlement",
+    "Goal": "Get in touch with the local administration.",
+    "Description": "Unusual distress signals are being sent from a local settlement's abandoned colonial center. If a large group of people need help, it may provide us with a significant pro-TCR propaganda victory to go down there and rescue them.",
+    "DisplayDescription": "Unusual distress signals are being sent from a local settlement's abandoned colonial center. If a large group of people need help, it may provide us with a significant pro-TCR propaganda victory to go down there and rescue them.",
+    "VictoryDescription": "You made it out alive!",
+    "FailureDescription": "Your endeavour came to an early end...",
+    "Condition": {
+      "ExpressionStr": "",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "Investigate now?",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.single_story"
+    ],
+    "MissionsFirstLayer": [],
+    "MissionsMiddleLayer": [],
+    "MissionsFinalLayer": [],
+    "StoryMissions": [
+      {
+        "Template": "mission.story_01_constructs_introduction",
+        "Weather": null,
+        "LightCondition": 3,
+        "DifficultyOverride": null,
+        "SeedOverwrite": 0,
+        "FixedSeedOverwrite": 1,
+        "CanBeLayer0": 1,
+        "CanBeLayer1": 0,
+        "CanBeLayer2": 0,
+        "CanBeLayer3": 0,
+        "CanBeFinalLayer": 0
+      }
+    ],
+    "VictoryEvent": "Story/event_story_constructs_01_aftermath_cutscene",
+    "FailureEvent": "Story/event_story_constructs_01_aftermath_cutscene",
+    "AbortEvent": "Story/event_story_constructs_01_aftermath_cutscene",
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Investigate Settlement",
+      "Get in touch with the local administration.",
+      "Unusual distress signals are being sent from a local settlement's abandoned colonial center. If a large group of people need help, it may provide us with a significant pro-TCR propaganda victory to go down there and rescue them.",
+      "You made it out alive!",
+      "Your endeavour came to an early end...",
+      "Investigate now?"
+    ]
+  },
+  {
+    "name": "operation.constructs_suspected_activity",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.constructs_suspected_activity",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Construct Activity",
+    "Goal": "Investigate reports and take action if needed.",
+    "Description": "Enough reports about disappearing civilians has made the situation impossible to ignore: the Menace is active here. We have to immediately search for any Constructs and take them out before they can establish production facilities and a lasting presence.",
+    "DisplayDescription": "Enough reports about disappearing civilians has made the situation impossible to ignore: the Menace is active here. We have to immediately search for any Constructs and take them out before they can establish production facilities and a lasting presence.",
+    "VictoryDescription": "The constructs have been found and dealt with.",
+    "FailureDescription": "The MENACE is spreading!",
+    "Condition": {
+      "ExpressionStr": "",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.construct_investigate_attack",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_recon_patrol",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_secure_landing_pad",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.construct_search_missing_civilians",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_deny_resources",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_gather_samples",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_destroy_comms_towers",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_contact_checkpoints",
+        "Weight": 10
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.construct_terror_attack",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_raid_holding_cells",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Construct Activity",
+      "Investigate reports and take action if needed.",
+      "Enough reports about disappearing civilians has made the situation impossible to ignore: the Menace is active here. We have to immediately search for any Constructs and take them out before they can establish production facilities and a lasting presence.",
+      "The constructs have been found and dealt with.",
+      "The MENACE is spreading!",
+      ""
+    ]
+  },
+  {
+    "name": "operation.constructs_war_against_menace",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "operation.constructs_war_against_menace",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Reclamation Campaign",
+    "Goal": "Defeat the constructs on [PLANET]",
+    "Description": "The Menace has conquered significant portions of [PLANET]. While we cannot defeat the Menace in detail, reclaiming territory should inflict enough strategic issues to buy us time to find a more permanent solution.",
+    "DisplayDescription": "The Menace has conquered significant portions of [PLANET]. While we cannot defeat the Menace in detail, reclaiming territory should inflict enough strategic issues to buy us time to find a more permanent solution.",
+    "VictoryDescription": "You reduced the Menace's presence on [PLANET].",
+    "FailureDescription": "You failed to slow the Menace's presence on [PLANET].",
+    "Condition": {
+      "ExpressionStr": "OPS_FINISHED_VS_CONSTRUCTS >= 2 & CAMPAIGN_PROGRESS < -2",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.constructs_breakthrough_relief",
+        "Weight": 20
+      },
+      {
+        "Template": "mission.construct_sweep_district_x",
+        "Weight": 30
+      },
+      {
+        "Template": "mission.constructs_collect_data",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.constructs_escort_clear_roadblock",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.constructs_ambush_convoy",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.constructs_escort_clear_roadblock",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.constructs_ambush_convoy",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.constructs_jam_comm_towers",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_recover_energy_rods",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_prevent_factory_repurpose",
+        "Weight": 20
+      },
+      {
+        "Template": "mission.construct_deny_human_resources",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.constructs_defend_city_borders",
+        "Weight": 20
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.constructs_transfer_captured_tanks",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.construct_recapture_colony",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Reclamation Campaign",
+      "Defeat the constructs on [PLANET]",
+      "The Menace has conquered significant portions of [PLANET]. While we cannot defeat the Menace in detail, reclaiming territory should inflict enough strategic issues to buy us time to find a more permanent solution.",
+      "You reduced the Menace's presence on [PLANET].",
+      "You failed to slow the Menace's presence on [PLANET].",
+      ""
+    ]
+  },
+  {
+    "name": "operation.pirates_counterinsurgency",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.pirates_counterinsurgency",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Counterinsurgency",
+    "Goal": "Stop the Pirates ever growing threat to local stability.",
+    "Description": "An aggressive warband of Pirates made an unexpected planetfall and have spread over a concerningly large area. Local Forces have been outmatched by the pirates' audacious tactics. The TCR needs to insert, secure the area, and ultimately find and destroy the pirates' base of operations.",
+    "DisplayDescription": "An aggressive warband of Pirates made an unexpected planetfall and have spread over a concerningly large area. Local Forces have been outmatched by the pirates' audacious tactics. The TCR needs to insert, secure the area, and ultimately find and destroy the pirates' base of operations.",
+    "VictoryDescription": "The pirates have been beaten and dispersed.",
+    "FailureDescription": "The pirates keep spreading!",
+    "Condition": {
+      "ExpressionStr": "",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.pirates_secure_perimeter",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_establish_COP",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_stop_extortion",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.pirates_search_weapon_caches",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_clear_IEDs",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_protect_settlement_01_large_civ_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_protect_settlement_02_medium_civ_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_take_out_bombmaker",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_rescue_authorities_one_medium_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_rescue_authorities_two_small_pirate_bases",
+        "Weight": 5
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.pirate_lions_den_large_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirate_lions_den_medium_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_repel_counterattack_cop_large_military_base_01",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Counterinsurgency",
+      "Stop the Pirates ever growing threat to local stability.",
+      "An aggressive warband of Pirates made an unexpected planetfall and have spread over a concerningly large area. Local Forces have been outmatched by the pirates' audacious tactics. The TCR needs to insert, secure the area, and ultimately find and destroy the pirates' base of operations.",
+      "The pirates have been beaten and dispersed.",
+      "The pirates keep spreading!",
+      ""
+    ]
+  },
+  {
+    "name": "operation.pirates_generic_operation",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.pirates_generic_operation",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Pirate Incursion",
+    "Goal": "Put an end to the spreading pirate incursion on this planet.",
+    "Description": "Pirates are menacing civilians and overrunning local security. Only the Impetus has the speed and firepower to arrive on scene and resolve the issue.",
+    "DisplayDescription": "Pirates are menacing civilians and overrunning local security. Only the Impetus has the speed and firepower to arrive on scene and resolve the issue.",
+    "VictoryDescription": "The pirates have been beaten and dispersed.",
+    "FailureDescription": "The pirates got away with their loot.",
+    "Condition": {
+      "ExpressionStr": "",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.pirates_capture_area_two_small_pirate_bases_comms_gas",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_capture_area_one_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_capture_area_one_medium_pirate_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_rescue_one_medium_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_rescue_two_small_pirate_bases",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirate_base_assault_medium_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirate_base_assault_large_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_hold_ground_medium_civ_base",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.pirates_hold_ground_large_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_hold_ground_wreck_base_medium",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_sabotage_two_targets_two_locations",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_sabotage_civ_settlement_generator_data",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_high_value_target",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_terror_attack_medium_civ_base",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_raid_two_targets_two_locations_trucks_fuel",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.pirates_capture_area_two_small_pirate_bases_comms_gas",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_capture_area_one_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_capture_area_one_medium_pirate_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_rescue_one_medium_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_rescue_two_small_pirate_bases",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirate_base_assault_medium_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirate_base_assault_large_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_hold_ground_medium_civ_base",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.pirates_hold_ground_large_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_hold_ground_wreck_base_medium",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_sabotage_two_targets_two_locations",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_sabotage_civ_settlement_generator_data",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_high_value_target",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_terror_attack_medium_civ_base",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_raid_two_targets_two_locations_trucks_fuel",
+        "Weight": 10
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.pirates_capture_area_two_small_pirate_bases_comms_gas",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_capture_area_one_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_capture_area_one_medium_pirate_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_rescue_one_medium_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_rescue_two_small_pirate_bases",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirate_base_assault_medium_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirate_base_assault_large_pirate_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_hold_ground_medium_civ_base",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.pirates_hold_ground_large_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_hold_ground_wreck_base_medium",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_sabotage_two_targets_two_locations",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_sabotage_civ_settlement_generator_data",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.pirates_high_value_target",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_terror_attack_medium_civ_base",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_raid_two_targets_two_locations_trucks_fuel",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Pirate Incursion",
+      "Put an end to the spreading pirate incursion on this planet.",
+      "Pirates are menacing civilians and overrunning local security. Only the Impetus has the speed and firepower to arrive on scene and resolve the issue.",
+      "The pirates have been beaten and dispersed.",
+      "The pirates got away with their loot.",
+      ""
+    ]
+  },
+  {
+    "name": "operation.pirates_thwart_invasion",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.pirates_thwart_invasion",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Thwart Invasion",
+    "Goal": "Deter and break off the Pirate invasion.",
+    "Description": "A large Pirate Fleet secretly gathered over the past months while amassing ships. This is atypical for Pirates, but the goals are lofty: the invasion plans to loot as much as possible until dispersing again. Already, Local Forces are overwhelmed and need our help.",
+    "DisplayDescription": "A large Pirate Fleet secretly gathered over the past months while amassing ships. This is atypical for Pirates, but the goals are lofty: the invasion plans to loot as much as possible until dispersing again. Already, Local Forces are overwhelmed and need our help.",
+    "VictoryDescription": "The pirate invasion has been defeated.",
+    "FailureDescription": "The pirates keep looting!",
+    "Condition": {
+      "ExpressionStr": "",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.pirates_seize_gtam_site",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_hunt_saboteurs",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_secure_repair_depot",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.pirates_interdict_forces",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_retain_spaceport",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_break_off_raid",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_sabotage_supply_infrastructure",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_rescue_and_disengage",
+        "Weight": 10
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.pirates_defeat_pirate_forces",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_crush_bridgehead",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.pirates_high_value_target",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Thwart Invasion",
+      "Deter and break off the Pirate invasion.",
+      "A large Pirate Fleet secretly gathered over the past months while amassing ships. This is atypical for Pirates, but the goals are lofty: the invasion plans to loot as much as possible until dispersing again. Already, Local Forces are overwhelmed and need our help.",
+      "The pirate invasion has been defeated.",
+      "The pirates keep looting!",
+      ""
+    ]
+  },
+  {
+    "name": "operation.rogue_army_generic_operation",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.rogue_army_generic_operation",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Rogue Army Threat",
+    "Goal": "Pacify Region vs Rogue Army Forces",
+    "Description": "The Rogue Army's presence is destroying the local economy and destabilizing the political situation. Let's use some proper TCR might to provide safety and security for these desperate Waybackers.",
+    "DisplayDescription": "The Rogue Army's presence is destroying the local economy and destabilizing the political situation. Let's use some proper TCR might to provide safety and security for these desperate Waybackers.",
+    "VictoryDescription": "You beat back the Rogue Army.",
+    "FailureDescription": "The Rogue Army is advancing.",
+    "Condition": {
+      "ExpressionStr": "rogue_army_ops_unlocked > 0",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.short",
+      "operation_duration.medium",
+      "operation_duration.long"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.rogue_army_capture_area_two_radar_tower_and_outpost_01",
+        "Weight": 2
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_one_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_two_factory_and_outpost_02",
+        "Weight": 2
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_landing_pad_fuel",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_rescue_one_medium_civ_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.rogue_army_rescue_two_military_outposts",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.rogue_army_base_assault_large_minefield_military_base",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_hold_ground_military_ outpost",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.pirates_hold_ground_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_hold_ground_large_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_factory_fuel",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_factory_water",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_civ_settlement_generator_data",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.rogue_army_high_value_targets_factory_fuel",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_terror_attack_medium_civ_base_ARCHETYPE",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_breakthrough_defense_line",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_raid_two_targets_two_supplies_fuel",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.rogue_army_capture_area_two_radar_tower_and_outpost_01",
+        "Weight": 2
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_one_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_two_factory_and_outpost_02",
+        "Weight": 2
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_landing_pad_fuel",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_rescue_one_medium_civ_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.rogue_army_rescue_two_military_outposts",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.rogue_army_base_assault_large_minefield_military_base",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_hold_ground_military_ outpost",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.pirates_hold_ground_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_hold_ground_large_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_factory_fuel",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_factory_water",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_civ_settlement_generator_data",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.rogue_army_high_value_targets_factory_fuel",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_terror_attack_medium_civ_base_ARCHETYPE",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_breakthrough_defense_line",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_raid_two_targets_two_supplies_fuel",
+        "Weight": 10
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.rogue_army_capture_area_two_radar_tower_and_outpost_01",
+        "Weight": 2
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_one_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_two_factory_and_outpost_02",
+        "Weight": 2
+      },
+      {
+        "Template": "mission.rogue_army_capture_area_landing_pad_fuel",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_rescue_one_medium_civ_base",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.rogue_army_rescue_two_military_outposts",
+        "Weight": 5
+      },
+      {
+        "Template": "mission.rogue_army_base_assault_large_minefield_military_base",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_hold_ground_military_ outpost",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.pirates_hold_ground_medium_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.pirates_hold_ground_large_civ_base",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_factory_fuel",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_factory_water",
+        "Weight": 3
+      },
+      {
+        "Template": "mission.rogue_army_sabotage_civ_settlement_generator_data",
+        "Weight": 4
+      },
+      {
+        "Template": "mission.rogue_army_high_value_targets_factory_fuel",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_terror_attack_medium_civ_base_ARCHETYPE",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_breakthrough_defense_line",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_raid_two_targets_two_supplies_fuel",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Rogue Army Threat",
+      "Pacify Region vs Rogue Army Forces",
+      "The Rogue Army's presence is destroying the local economy and destabilizing the political situation. Let's use some proper TCR might to provide safety and security for these desperate Waybackers.",
+      "You beat back the Rogue Army.",
+      "The Rogue Army is advancing.",
+      ""
+    ]
+  },
+  {
+    "name": "operation.rogue_army_turn_the_tide",
+    "Repeatable": true,
+    "CanTimeout": true,
+    "SkipOperationScreens": false,
+    "ShowStartConfirmationDialog": false,
+    "SystemMapIconIdx": -1,
+    "CanHaveFriendlyForce": true,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "operation.rogue_army_turn_the_tide",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Turn the Tide",
+    "Goal": "Stop the advancing Rogue army, break their momentum and counterattack.",
+    "Description": "Rogue Army units have overrun local defenses and are advancing quickly and mostly unhindered. We have to stop them so that an effective defense can be mustered and prepared further back. Be prepared to operate behind enemy lines and fight outnumbered and outgunned.",
+    "DisplayDescription": "Rogue Army units have overrun local defenses and are advancing quickly and mostly unhindered. We have to stop them so that an effective defense can be mustered and prepared further back. Be prepared to operate behind enemy lines and fight outnumbered and outgunned.",
+    "VictoryDescription": "The enemy is stopped and the momentum reversed!",
+    "FailureDescription": "The Rogue Army keeps advancing!",
+    "Condition": {
+      "ExpressionStr": "rogue_army_ops_unlocked > 0",
+      "AutoCompleteSuggestions": []
+    },
+    "StartConfirmationDialogText": "",
+    "OverrideFaction": null,
+    "Durations": [
+      "operation_duration.medium",
+      "operation_duration.long",
+      "operation_duration.short"
+    ],
+    "MissionsFirstLayer": [
+      {
+        "Template": "mission.rogue_army_delay",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_stop_marauders_medium_civ_base",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_relief_outpost",
+        "Weight": 10
+      }
+    ],
+    "MissionsMiddleLayer": [
+      {
+        "Template": "mission.rogue_army_mine_roads",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_pow_rescue",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_search_and_rescue_dropships",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_raid_command_post",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_defend_outpost",
+        "Weight": 10
+      }
+    ],
+    "MissionsFinalLayer": [
+      {
+        "Template": "mission.rogue_army_decapitation_strike",
+        "Weight": 10
+      },
+      {
+        "Template": "mission.rogue_army_breakthrough",
+        "Weight": 10
+      }
+    ],
+    "StoryMissions": [],
+    "VictoryEvent": null,
+    "FailureEvent": null,
+    "AbortEvent": null,
+    "IntroConversations": [],
+    "VictoryConversations": [],
+    "FailureConversations": [],
+    "AbortConversations": [],
+    "m_LocalizedStrings": [
+      "Turn the Tide",
+      "Stop the advancing Rogue army, break their momentum and counterattack.",
+      "Rogue Army units have overrun local defenses and are advancing quickly and mostly unhindered. We have to stop them so that an effective defense can be mustered and prepared further back. Be prepared to operate behind enemy lines and fight outnumbered and outgunned.",
+      "The enemy is stopped and the momentum reversed!",
+      "The Rogue Army keeps advancing!",
+      ""
+    ]
+  }
+]

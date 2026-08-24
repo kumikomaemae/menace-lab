@@ -1,0 +1,3703 @@
+[
+  {
+    "name": "ragdoll_alien01",
+    "BloodPoolPosition": 1,
+    "UseCustomGravity": true,
+    "CustomGravity": -20.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Spine01",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Back_Upper_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "Back_Medium_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "Back_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "Back_Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "Back_Upper_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "Back_Medium_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "Back_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Back_Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "Medium_Upper_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 10,
+        "BoneName": "Medium_Medium_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 11,
+        "BoneName": "Medium_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 12,
+        "BoneName": "Medium_Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 13,
+        "BoneName": "Medium_Upper_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 14,
+        "BoneName": "Medium_Medium_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 15,
+        "BoneName": "Medium_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 16,
+        "BoneName": "Medium_Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 17,
+        "BoneName": "First_Upper_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 18,
+        "BoneName": "First_Medium_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 19,
+        "BoneName": "First_Leg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 20,
+        "BoneName": "First_Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 21,
+        "BoneName": "First_Upper_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 22,
+        "BoneName": "First_Medium_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 23,
+        "BoneName": "First_Leg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 24,
+        "BoneName": "First_Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 25,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 26,
+        "BoneName": "Arm_Upper_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 27,
+        "BoneName": "Arm_Medium_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 28,
+        "BoneName": "Arm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 29,
+        "BoneName": "Finger_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 30,
+        "BoneName": "Nail_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 31,
+        "BoneName": "Arm_Upper_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 32,
+        "BoneName": "Arm_Medium_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 33,
+        "BoneName": "Arm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 34,
+        "BoneName": "Finger_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 35,
+        "BoneName": "Nail_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 500,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 36,
+        "BoneName": "Tail01",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 250,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 37,
+        "BoneName": "Tail04",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 250,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 38,
+        "BoneName": "Tail07",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 250,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_alien01_big",
+    "BloodPoolPosition": 1,
+    "UseCustomGravity": true,
+    "CustomGravity": -16.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 50.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 40.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 30.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 1200,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Leg_Back_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 2,
+        "BoneName": "Leg_Back_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 3,
+        "BoneName": "Leg_Back_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 4,
+        "BoneName": "Leg_Back_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "Leg_Back_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 6,
+        "BoneName": "Leg_Back_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 7,
+        "BoneName": "Leg_Back_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 8,
+        "BoneName": "Leg_Back_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "Leg_Front_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 10,
+        "BoneName": "Leg_Front_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 11,
+        "BoneName": "Leg_Front_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 12,
+        "BoneName": "Leg_Front_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 13,
+        "BoneName": "Leg_Front_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 14,
+        "BoneName": "Leg_Front_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 15,
+        "BoneName": "Leg_Front_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 16,
+        "BoneName": "Leg_Front_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 17,
+        "BoneName": "Leg_Mid_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 18,
+        "BoneName": "Leg_Mid_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 19,
+        "BoneName": "Leg_Mid_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 20,
+        "BoneName": "Leg_Mid_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 21,
+        "BoneName": "Leg_Mid_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 22,
+        "BoneName": "Leg_Mid_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 23,
+        "BoneName": "Leg_Mid_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 24,
+        "BoneName": "Leg_Mid_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 25,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 26,
+        "BoneName": "Tail_01",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 27,
+        "BoneName": "UpperArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 28,
+        "BoneName": "MidArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 29,
+        "BoneName": "LowerArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 30,
+        "BoneName": "Blade_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 31,
+        "BoneName": "UpperArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 32,
+        "BoneName": "MidArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 33,
+        "BoneName": "LowerArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 34,
+        "BoneName": "Blade_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 1000,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_alien_bombardier",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": true,
+    "CustomGravity": -18.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 20.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Leg_Back_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "Leg_Back_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "Leg_Back_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "Leg_Back_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 5,
+        "BoneName": "Leg_Back_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "Leg_Back_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "Leg_Back_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Leg_Back_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 9,
+        "BoneName": "Leg_Front_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 10,
+        "BoneName": "Leg_Front_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 11,
+        "BoneName": "Leg_Front_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 12,
+        "BoneName": "Leg_Front_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 13,
+        "BoneName": "Leg_Front_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 14,
+        "BoneName": "Leg_Front_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 15,
+        "BoneName": "Leg_Front_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 16,
+        "BoneName": "Leg_Front_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 17,
+        "BoneName": "Leg_Mid_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 18,
+        "BoneName": "Leg_Mid_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 19,
+        "BoneName": "Leg_Mid_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 20,
+        "BoneName": "Leg_Mid_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 21,
+        "BoneName": "Leg_Mid_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 22,
+        "BoneName": "Leg_Mid_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 23,
+        "BoneName": "Leg_Mid_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 24,
+        "BoneName": "Leg_Mid_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 25,
+        "BoneName": "Spine_01",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 26,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 27,
+        "BoneName": "Tentacle_Base_B",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 28,
+        "BoneName": "Tentacle_B_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 29,
+        "BoneName": "Tentacle_B_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 30,
+        "BoneName": "Tentacle_B_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 31,
+        "BoneName": "Tentacle_B_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 32,
+        "BoneName": "Tentacle_B_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 33,
+        "BoneName": "Tentacle_B_06",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 34,
+        "BoneName": "Tentacle_Base_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 35,
+        "BoneName": "Tentacle_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 36,
+        "BoneName": "Tentacle_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 37,
+        "BoneName": "Tentacle_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 38,
+        "BoneName": "Tentacle_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 39,
+        "BoneName": "Tentacle_L_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 40,
+        "BoneName": "Tentacle_L_06",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 41,
+        "BoneName": "Tentacle_Base_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 42,
+        "BoneName": "Tentacle_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 43,
+        "BoneName": "Tentacle_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 44,
+        "BoneName": "Tentacle_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 45,
+        "BoneName": "Tentacle_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 46,
+        "BoneName": "Tentacle_R_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 47,
+        "BoneName": "Tentacle_R_06",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 48,
+        "BoneName": "Tentacle_Base_T",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 49,
+        "BoneName": "Tentacle_T_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 50,
+        "BoneName": "Tentacle_T_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 51,
+        "BoneName": "Tentacle_T_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 52,
+        "BoneName": "Tentacle_T_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 53,
+        "BoneName": "Tentacle_T_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 54,
+        "BoneName": "Tentacle_T_06",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 55,
+        "BoneName": "Tail_01",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 56,
+        "BoneName": "Tail_02",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 57,
+        "BoneName": "Tail_03",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 58,
+        "BoneName": "Tail_04",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 59,
+        "BoneName": "Tail_05",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 60,
+        "BoneName": "Tail_Tip",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 61,
+        "BoneName": "Belly_01",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 62,
+        "BoneName": "Belly_02",
+        "Area": 1,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_alien_dragonfly",
+    "BloodPoolPosition": 1,
+    "UseCustomGravity": true,
+    "CustomGravity": -18.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "Tentacle_Base_B",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "Tentacle_B_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "Tentacle_B_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "Tentacle_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "Tentacle_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "Tentacle_L_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Tentacle_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 9,
+        "BoneName": "Tentacle_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 10,
+        "BoneName": "Tentacle_R_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 11,
+        "BoneName": "Tentacle_T_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 12,
+        "BoneName": "Tentacle_T_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 13,
+        "BoneName": "Tentacle_T_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 14,
+        "BoneName": "Tentacle_T_05",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 15,
+        "BoneName": "Leg_Back_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 16,
+        "BoneName": "Leg_Back_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 17,
+        "BoneName": "Leg_Back_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 18,
+        "BoneName": "Leg_Back_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 19,
+        "BoneName": "Leg_Back_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 20,
+        "BoneName": "Leg_Back_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 21,
+        "BoneName": "Leg_Front_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 22,
+        "BoneName": "Leg_Front_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 23,
+        "BoneName": "Leg_Front_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 24,
+        "BoneName": "Leg_Front_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 25,
+        "BoneName": "Leg_Front_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 26,
+        "BoneName": "Leg_Front_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 27,
+        "BoneName": "Leg_Mid_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 28,
+        "BoneName": "Leg_Mid_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 29,
+        "BoneName": "Leg_Mid_L_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 30,
+        "BoneName": "Leg_Mid_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 31,
+        "BoneName": "Leg_Mid_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 32,
+        "BoneName": "Leg_Mid_R_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 33,
+        "BoneName": "Tail_01",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 34,
+        "BoneName": "Tail_02",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 35,
+        "BoneName": "Tail_03",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 36,
+        "BoneName": "Tail_04",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 37,
+        "BoneName": "Tail_05",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 38,
+        "BoneName": "Wing_B_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 39,
+        "BoneName": "Wing_B_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 40,
+        "BoneName": "Wing_F_L_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 41,
+        "BoneName": "Wing_F_R_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 42,
+        "BoneName": "Tentacle_B_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 43,
+        "BoneName": "Tentacle_B_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 44,
+        "BoneName": "Tentacle_B_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 45,
+        "BoneName": "Tentacle_T_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 46,
+        "BoneName": "Tentacle_Base_T",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 47,
+        "BoneName": "Wing_Root_F_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 48,
+        "BoneName": "Tentacle_Base_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 49,
+        "BoneName": "Tentacle_L_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 50,
+        "BoneName": "Tentacle_L_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 51,
+        "BoneName": "Tentacle_Base_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 52,
+        "BoneName": "Tentacle_R_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 53,
+        "BoneName": "Tentacle_R_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_construct_boomer",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": true,
+    "CustomGravity": -25.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Hips",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Spine_02",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "UpperLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "LowerLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 5,
+        "BoneName": "Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 6,
+        "BoneName": "UpperLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "LowerLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "Neck",
+        "Area": 1,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_construct_guncrawler",
+    "BloodPoolPosition": 1,
+    "UseCustomGravity": false,
+    "CustomGravity": -9.81,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": true,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Root_Bone",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 100,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Arm_Lower_Bone",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "Arm_Upper_Bone",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "Torso_Bone",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "GrenadeLauncher_Bone",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 100,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 5,
+        "BoneName": "MachineGun_Bone",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 100,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "Ammo_Chain_Bone",
+        "Area": 32,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "Neck_2",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 100,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_construct_gunslinger",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": false,
+    "CustomGravity": -9.81,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 2,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Spine_1",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 2,
+        "BoneName": "Spine_2",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 3,
+        "BoneName": "Disruptor_UpperArm",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 4,
+        "BoneName": "Disruptor_ForeArm",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "Disruptor",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 6,
+        "BoneName": "Laser_UpperArm",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 7,
+        "BoneName": "Laser_ForeArm",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 8,
+        "BoneName": "Laser",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 10,
+        "BoneName": "Repeater_UpperArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 11,
+        "BoneName": "Repeater_ForeArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 12,
+        "BoneName": "Repeater_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 13,
+        "BoneName": "Repeater_UpperArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 14,
+        "BoneName": "Repeater_ForeArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 15,
+        "BoneName": "Repeater_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 16,
+        "BoneName": "RocketPod_UpperArm",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 17,
+        "BoneName": "RocketPod_ForeArm",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 18,
+        "BoneName": "Back_CableEnd",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 682,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 19,
+        "BoneName": "Pipe_Bottom_L",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 20,
+        "BoneName": "Pipe_Bottom_R",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 21,
+        "BoneName": "Pipe_Mid_L",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 22,
+        "BoneName": "Pipe_Mid_R",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 23,
+        "BoneName": "Pipe_Top_L",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 24,
+        "BoneName": "Pipe_Top_R",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 3,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 25,
+        "BoneName": "Thigh_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 26,
+        "BoneName": "Calf_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 27,
+        "BoneName": "Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 28,
+        "BoneName": "Toes_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 29,
+        "BoneName": "Thigh_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 30,
+        "BoneName": "Calf_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 31,
+        "BoneName": "Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 32,
+        "BoneName": "Toes_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 33,
+        "BoneName": "Neck",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 3,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_construct_skirmisher",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": false,
+    "CustomGravity": -9.81,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "spine_01",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "upperLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "lowerLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 3,
+        "BoneName": "foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 4,
+        "BoneName": "upperLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 5,
+        "BoneName": "lowerLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 6,
+        "BoneName": "foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 7,
+        "BoneName": "spine_03",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "upperArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 9,
+        "BoneName": "lowerArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 10,
+        "BoneName": "hand_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 11,
+        "BoneName": "upperArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 12,
+        "BoneName": "lowerArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 13,
+        "BoneName": "rifle",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_construct_soldier",
+    "BloodPoolPosition": 1,
+    "UseCustomGravity": true,
+    "CustomGravity": -25.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 1,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Spine_01",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 2,
+        "BoneName": "UpperArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 3,
+        "BoneName": "LowerArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 4,
+        "BoneName": "UpperArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "LowerArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 6,
+        "BoneName": "Hand_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 7,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Thigh_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "Calf_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 10,
+        "BoneName": "Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 11,
+        "BoneName": "Thigh_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 12,
+        "BoneName": "Calf_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 13,
+        "BoneName": "Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_construct_stalker",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": false,
+    "CustomGravity": -9.81,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "pelvis",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "spine_01",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "upperarm_l",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "lowerarm_l",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "hand_l",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "upperarm_r",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "lowerarm_r",
+        "Area": 4,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "hand_r",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 8,
+        "BoneName": "middle_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 9,
+        "BoneName": "pinky_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 10,
+        "BoneName": "spine_03",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 11,
+        "BoneName": "neck",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 12,
+        "BoneName": "tank",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 13,
+        "BoneName": "tube_back_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 14,
+        "BoneName": "tube_front_01",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 15,
+        "BoneName": "tube_front_02",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 16,
+        "BoneName": "tube_front_03",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 17,
+        "BoneName": "tube_front_04",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 18,
+        "BoneName": "upperleg_l",
+        "Area": 8,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 19,
+        "BoneName": "lowerleg_l",
+        "Area": 8,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 20,
+        "BoneName": "foot_l",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 21,
+        "BoneName": "upperleg_r",
+        "Area": 8,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 22,
+        "BoneName": "lowerleg_r",
+        "Area": 8,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 23,
+        "BoneName": "foot_r",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_construct_worker_new",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": false,
+    "CustomGravity": -9.81,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 1,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Spine_02",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "UpperArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "LowerArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "Hand_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "UpperArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "LowerArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "Hand_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 8,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 9,
+        "BoneName": "Thigh_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 10,
+        "BoneName": "Calf_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 11,
+        "BoneName": "Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 12,
+        "BoneName": "Thigh_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 13,
+        "BoneName": "Calf_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 14,
+        "BoneName": "Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_human",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": true,
+    "CustomGravity": -25.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 2,
+    "GeometryRootIndex": 2,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Head",
+        "Area": 1,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 1,
+        "BoneName": "Spine2",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "Hips",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "UpperArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "LowerArm_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 5,
+        "BoneName": "Hand_L",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 6,
+        "BoneName": "UpperLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "LowerLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "UpperArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 10,
+        "BoneName": "LowerArm_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 11,
+        "BoneName": "Hand_R",
+        "Area": 4,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 12,
+        "BoneName": "UpperLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 13,
+        "BoneName": "LowerLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 14,
+        "BoneName": "Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_lf_walker",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": false,
+    "CustomGravity": -9.81,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 2,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Torso",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 300,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "Exhaust_L",
+        "Area": 16,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "Exhaust_R",
+        "Area": 16,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "Footstep",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "UpperLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "MiddleLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "LowerLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "UpperLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 10,
+        "BoneName": "MiddleLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 11,
+        "BoneName": "LowerLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 12,
+        "BoneName": "Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      }
+    ]
+  },
+  {
+    "name": "ragdoll_marine_walker",
+    "BloodPoolPosition": 0,
+    "UseCustomGravity": true,
+    "CustomGravity": -15.0,
+    "CustomGravityForceMode": 5,
+    "DismemberedPartMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "DismemberedPartHitForceMult": 15.0,
+    "DismemberedPartHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "AdditionalDismemberedPieces": {
+      "x": 1,
+      "y": 3
+    },
+    "AdditionalDismemberedPieceScale": {
+      "x": 0.7,
+      "y": 1.2
+    },
+    "AdditionalDismemberedPieceMaxDirectionOffsetInDeg": {
+      "x": 30.0,
+      "y": 30.0,
+      "z": 30.0
+    },
+    "AdditionalDismemberedPieceHitForceMult": 15.0,
+    "AdditionalDismemberedPieceHitForceMultOffset": {
+      "x": -0.5,
+      "y": 0.5
+    },
+    "RootHasGeometry": false,
+    "CenterPartIndex": 0,
+    "GeometryRootIndex": 0,
+    "Parts": [
+      {
+        "Index": 0,
+        "BoneName": "Pelvis",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 1,
+        "BoneName": "Thigh_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 2,
+        "BoneName": "MiddleLeg_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 3,
+        "BoneName": "Calf_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 4,
+        "BoneName": "Foot_L",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 5,
+        "BoneName": "Thigh_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 6,
+        "BoneName": "MiddleLeg_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 240,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 7,
+        "BoneName": "Calf_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 1
+      },
+      {
+        "Index": 8,
+        "BoneName": "Foot_R",
+        "Area": 8,
+        "NormalHitSelectWeight": 0,
+        "BaseHitForce": 0,
+        "DismemberSelectWeight": 0,
+        "MovementPreventsSleep": 0
+      },
+      {
+        "Index": 9,
+        "BoneName": "Torso",
+        "Area": 2,
+        "NormalHitSelectWeight": 10,
+        "BaseHitForce": 200,
+        "DismemberSelectWeight": 10,
+        "MovementPreventsSleep": 1
+      }
+    ]
+  }
+]

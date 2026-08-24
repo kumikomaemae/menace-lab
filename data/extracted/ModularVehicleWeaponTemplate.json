@@ -1,0 +1,2785 @@
+[
+  {
+    "name": "mod_weapon.heavy.cannon_long",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 7,
+    "MaxRange": 11,
+    "AccuracyBonus": 10.0,
+    "AccuracyDropoff": -3.0,
+    "Damage": 180.0,
+    "DamageDropoff": -1.5,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 150.0,
+    "ArmorPenetrationDropoff": -2.0,
+    "DamageToArmorDurability": 130.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 30.0,
+    "SlotType": 10,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 60
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 40,
+    "MinCampaignProgress": 0,
+    "TradeValue": 80,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.heavy.cannon_long",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_heavy_cannonlong_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_heavy_cannonlong_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.apc_tank"
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_heavy_cannonlong_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_heavy_cannonlong_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "heavy_cannon_long_912x318",
+    "IconEquipmentDisabled": "heavy_cannon_long_inactive_912x318",
+    "IconSkillBar": "heavy_cannon_long_465x111",
+    "IconSkillBarDisabled": "heavy_cannon_long_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.shoot_apfsds_tank_gun_mgs",
+      "active.mod.twinfire.shoot_apfds_tank_gun_mgs"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Long Barreled Tank Gun",
+    "DisplayTitle": "Long Barreled Tank Gun",
+    "ShortName": "Heavy Vehicle Weapon",
+    "DisplayShortName": "Heavy Vehicle Weapon",
+    "Description": "A long barrel smooth bore tank gun designed to deliver powerful APFSDS rounds with high speed and accuracy.\n\n\n<style=\"Highlight\">• Extra effective vs. armored targets.\n\nNOTE: Mounting this weapon removes any given transport capability.</style>",
+    "DisplayDescription": "A long barrel smooth bore tank gun designed to deliver powerful APFSDS rounds with high speed and accuracy.\n\n\n<style=\"Highlight\">• Extra effective vs. armored targets.\n\nNOTE: Mounting this weapon removes any given transport capability.</style>",
+    "HasIcon": true,
+    "IconAssetName": "heavy_cannon_long_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.heavy.cannon_short",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 2,
+    "IdealRange": 5,
+    "MaxRange": 8,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -6.0,
+    "Damage": 170.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 100.0,
+    "ArmorPenetrationDropoff": -4.0,
+    "DamageToArmorDurability": 180.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -2.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 60.0,
+    "SlotType": 10,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 45
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 30,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.heavy.cannon_short",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Setups": [
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_heavy_cannonshort_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_heavy_cannonshort_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.apc_tank"
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_heavy_cannonshort_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_heavy_cannonshort_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "cannon_short_912x318",
+    "IconEquipmentDisabled": "cannon_short_inactive_912x318",
+    "IconSkillBar": "cannon_short_912x318",
+    "IconSkillBarDisabled": "cannon_short_inactive_912x318",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.shoot_short_cannon",
+      "active.mod.twinfire.shoot_short_cannon"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Short Barreled Tank Gun",
+    "DisplayTitle": "Short Barreled Tank Gun",
+    "ShortName": "Heavy Vehicle Weapon",
+    "DisplayShortName": "Heavy Vehicle Weapon",
+    "Description": "A short barreled tank gun, also called a howitzer-like. It fires large caliber, low velocity HE rounds. Its attacks are ideal to take out structures and strongpoints. Due to its low <link=\"armor_penetration\">armor penetration</link> it is only viable to use against light vehicles.\n\n\n<style=\"Highlight\">• Extra effective vs. structures.\n\nNOTE: Mounting this weapon removes any given transport capability.</style>",
+    "DisplayDescription": "A short barreled tank gun, also called a howitzer-like. It fires large caliber, low velocity HE rounds. Its attacks are ideal to take out structures and strongpoints. Due to its low <link=\"armor_penetration\">armor penetration</link> it is only viable to use against light vehicles.\n\n\n<style=\"Highlight\">• Extra effective vs. structures.\n\nNOTE: Mounting this weapon removes any given transport capability.</style>",
+    "HasIcon": true,
+    "IconAssetName": "cannon_short_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "Short Barreled Tank Gun",
+      "Heavy Vehicle Weapon",
+      "A short barreled tank gun, also called a howitzer-like. It fires large caliber, low velocity HE rounds. Its attacks are ideal to take out structures and strongpoints. Due to its low <link=\"armor_penetration\">armor penetration</link> it is only viable to use against light vehicles.\n\n\n<style=\"Highlight\">• Extra effective vs. structures.\n\nNOTE: Mounting this weapon removes any given transport capability.</style>"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.heavy.mortar",
+    "SupportsIntegrationOfLightWeapons": false,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 8,
+    "IdealRange": 12,
+    "MaxRange": 16,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -5.0,
+    "Damage": 25.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 35.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 15.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 60.0,
+    "SlotType": 10,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 65
+    },
+    "VisualAlterationSlot": 6,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": true,
+    "Rarity": 50,
+    "MinCampaignProgress": 0,
+    "TradeValue": 90,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.heavy.mortar",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Setups": [
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_heavy_mortar_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_open"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_heavy_mortar_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_heavy_mortar_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_heavy_mortar_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "mortar_120mm_912x318",
+    "IconEquipmentDisabled": "mortar_120mm_inactive_912x318",
+    "IconSkillBar": "mortar_120mm_465x111",
+    "IconSkillBarDisabled": "mortar_120mm_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.fire_120mm_mortar_autoloader",
+      "active.mod.launch_mortar_smoke_autoloader",
+      "active.mod.twinfire.fire_120mm_mortar_autoloader",
+      "active.mod.twinfire.launch_mortar_smoke_autoloader"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "120mm Mortar",
+    "DisplayTitle": "120mm Mortar",
+    "ShortName": "Heavy Vehicle Weapon",
+    "DisplayShortName": "Heavy Vehicle Weapon",
+    "Description": "A 120mm mortar used to shoot HE or smoke rounds over long distances. Very inaccurate but devastating if it hits close to any soft target. It is ideal for long range fire support or to soften up dug in enemies.\n\nNOTE: Mounting this weapon removes any given transport capability.",
+    "DisplayDescription": "A 120mm mortar used to shoot HE or smoke rounds over long distances. Very inaccurate but devastating if it hits close to any soft target. It is ideal for long range fire support or to soften up dug in enemies.\n\nNOTE: Mounting this weapon removes any given transport capability.",
+    "HasIcon": true,
+    "IconAssetName": "mortar_120mm_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": [
+      "120mm Mortar",
+      "Heavy Vehicle Weapon",
+      "A 120mm mortar used to shoot HE or smoke rounds over long distances. Very inaccurate but devastating if it hits close to any soft target. It is ideal for long range fire support or to soften up dug in enemies.\n\nNOTE: Mounting this weapon removes any given transport capability."
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.heavy.twin_hmg",
+    "SupportsIntegrationOfLightWeapons": false,
+    "DisableOtherWeaponSlots": true,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 5,
+    "MaxRange": 10,
+    "AccuracyBonus": -15.0,
+    "AccuracyDropoff": -5.0,
+    "Damage": 25.0,
+    "DamageDropoff": -1.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 55.0,
+    "ArmorPenetrationDropoff": -2.0,
+    "DamageToArmorDurability": 25.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.7,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 12.0,
+    "SlotType": 10,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 90
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 50,
+    "MinCampaignProgress": 0,
+    "TradeValue": 80,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.heavy.twin_hmg",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_heavy_twinheavymg_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_heavy_twinheavymg_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_heavy_twinheavymg_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_heavy_twinheavymg_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "heavy_mg_twin_912x318",
+    "IconEquipmentDisabled": "heavy_mg_twin_inactive_912x318",
+    "IconSkillBar": "heavy_mg_twin_465x111",
+    "IconSkillBarDisabled": "heavy_mg_twin_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.twin_heavy_machinegun_suppressive",
+      "active.mod.twinfire.twin_heavy_machinegun_suppressive"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Twin M6 Heavy Machinegun",
+    "DisplayTitle": "Twin M6 Heavy Machinegun",
+    "ShortName": "Heavy Vehicle Weapon",
+    "DisplayShortName": "Heavy Vehicle Weapon",
+    "Description": "The M6 - Catercorner Heavy Machinegun (CMG) was originally designed as an anti-aircraft gun, but it has been adopted more and more into an infantry support weapon. With its large 12,7x99mm caliber it can easily penetrate lightly armored vehicles as well as buildings and cover. Due to its extreme weight the weapon is mainly used mounted on vehicles.\n\nNOTE: Mounting this weapon removes any given transport capability. It also disables the light weapon slot if a coaxial turret is used.",
+    "DisplayDescription": "The M6 - Catercorner Heavy Machinegun (CMG) was originally designed as an anti-aircraft gun, but it has been adopted more and more into an infantry support weapon. With its large 12,7x99mm caliber it can easily penetrate lightly armored vehicles as well as buildings and cover. Due to its extreme weight the weapon is mainly used mounted on vehicles.\n\nNOTE: Mounting this weapon removes any given transport capability. It also disables the light weapon slot if a coaxial turret is used.",
+    "HasIcon": true,
+    "IconAssetName": "heavy_mg_twin_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.heavy.twin_minigun",
+    "SupportsIntegrationOfLightWeapons": false,
+    "DisableOtherWeaponSlots": true,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 3,
+    "MaxRange": 8,
+    "AccuracyBonus": -5.0,
+    "AccuracyDropoff": -7.0,
+    "Damage": 13.0,
+    "DamageDropoff": -0.7,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 40.0,
+    "ArmorPenetrationDropoff": -1.7,
+    "DamageToArmorDurability": 15.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.6,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 10.0,
+    "SlotType": 10,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 140
+    },
+    "VisualAlterationSlot": 6,
+    "VisualAlterationSlotSecondary": 0,
+    "AttachLightAtNight": true,
+    "Rarity": 60,
+    "MinCampaignProgress": 0,
+    "TradeValue": 110,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.heavy.twin_minigun",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_heavy_twinminigun_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_heavy_twinminigun_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_heavy_twinminigun_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_heavy_twinminigun_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "minigun_twin_912x318",
+    "IconEquipmentDisabled": "minigun_twin_inactive_912x318",
+    "IconSkillBar": "minigun_twin_465x111",
+    "IconSkillBarDisabled": "minigun_twin_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.twin_minigun_salvo",
+      "active.mod.twin_minigun_strafing",
+      "active.mod.twinfire.twin_minigun_salvo",
+      "active.mod.twinfire.twin_minigun_strafing"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Twin Griffin Dynamics Rotary Barrel Machinegun",
+    "DisplayTitle": "Twin Griffin Dynamics Rotary Barrel Machinegun",
+    "ShortName": "Heavy Vehicle Weapon",
+    "DisplayShortName": "Heavy Vehicle Weapon",
+    "Description": "A synchronized pair of rotary multi-barrel machine gun originally mounted on space- and aircraft. Due to the extremely <link=\"rate_of_fire\">high rate of fire</link> the gun can heat up quickly. The more heat builds up the less accurate the gun gets.\n\nNOTE: Mounting this weapon removes any given transport capability. It also disables the light weapon slot if a coaxial turret is used.",
+    "DisplayDescription": "A synchronized pair of rotary multi-barrel machine gun originally mounted on space- and aircraft. Due to the extremely <link=\"rate_of_fire\">high rate of fire</link> the gun can heat up quickly. The more heat builds up the less accurate the gun gets.\n\nNOTE: Mounting this weapon removes any given transport capability. It also disables the light weapon slot if a coaxial turret is used.",
+    "HasIcon": true,
+    "IconAssetName": "minigun_twin_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.light.anti_materiel_rifle",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 3,
+    "IdealRange": 8,
+    "MaxRange": 11,
+    "AccuracyBonus": -5.0,
+    "AccuracyDropoff": -6.0,
+    "Damage": 80.0,
+    "DamageDropoff": -0.3,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 110.0,
+    "ArmorPenetrationDropoff": -0.5,
+    "DamageToArmorDurability": 70.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.7,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 40.0,
+    "SlotType": 8,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 40
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 70,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Tier 1 MMG mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.light.anti_materiel_rifle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_light_antitankrifle_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_light_antitankrifle_carrier",
+        "BarrelOnlyModel": "mg_light_barrel_carrier",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 8,
+        "StandaloneModel": "ws_light_antitankrifle_ht",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_light_antitankrifle_ifv",
+        "BarrelOnlyModel": "mg_light_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_light_antitankrifle_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_light_antitankrifle_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_light_antitankrifle_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_light_antitankrifle_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "anti_materiel_912x318",
+    "IconEquipmentDisabled": "anti_materiel_inactive_912x318",
+    "IconSkillBar": "anti_materiel_465x111",
+    "IconSkillBarDisabled": "anti_materiel_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.shoot_anti_materiel_rifle",
+      "active.mod.twinfire.shoot_anti_materiel_rifle"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Anti-Materiel Rifle \"Crocodile\"",
+    "DisplayTitle": "Anti-Materiel Rifle \"Crocodile\"",
+    "ShortName": "AT Rifle",
+    "DisplayShortName": "AT Rifle",
+    "Description": "A large caliber anti-materiel rifle developed by Catercorner and dubbed \"Crocodile\" as part of their Hard Target Interdiction (HTI) program. The experiences from the development of the M6 HMG lead to this very heavy but effective weapon that can engage hard targets and light vehicles over extremely long ranges.",
+    "DisplayDescription": "A large caliber anti-materiel rifle developed by Catercorner and dubbed \"Crocodile\" as part of their Hard Target Interdiction (HTI) program. The experiences from the development of the M6 HMG lead to this very heavy but effective weapon that can engage hard targets and light vehicles over extremely long ranges.",
+    "HasIcon": true,
+    "IconAssetName": "anti_materiel_144x144",
+    "Tags": [
+      "vehicle_weapon"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.light.auto_grenade_launcher",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 3,
+    "IdealRange": 5,
+    "MaxRange": 10,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -4.0,
+    "Damage": 30.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 30.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 35.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 50.0,
+    "SlotType": 8,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 45
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 30,
+    "MinCampaignProgress": 0,
+    "TradeValue": 55,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.light.auto_grenade_launcher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_light_autogrenadelauncher_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_light_autogrenadelauncher_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_light_autogrenadelauncher_carrier",
+        "BarrelOnlyModel": "autogrenadelauncher_barrel_carrier",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_light_autogrenadelauncher_ifv",
+        "BarrelOnlyModel": "autogrenadelauncher_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_light_autogrenadelauncher_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 8,
+        "StandaloneModel": "ws_light_autogrenadelauncher_ht",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_light_autogrenadelauncher_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_light_autogrenadelauncher_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "auto_grenade_launcher_912x318",
+    "IconEquipmentDisabled": "auto_grenade_launcher_inactive_912x318",
+    "IconSkillBar": "auto_grenade_launcher_465x111",
+    "IconSkillBarDisabled": "auto_grenade_launcher_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.launch_frag_grenade_salvo_gmw",
+      "active.mod.twinfire.launch_frag_grenade_salvo_gmw"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "K-GMW Auto Grenade Launcher",
+    "DisplayTitle": "K-GMW Auto Grenade Launcher",
+    "ShortName": "Light Vehicle Weapon",
+    "DisplayShortName": "Light Vehicle Weapon",
+    "Description": "Official designation MK9MOD2 - Kingpost Ordnance Factory Grenade Machine Weapon (K-GMW) is an Auto Grenade Launcher that is usually fitted to vehicles. It can fire 3 round explosive bursts in quick succession over decent distance to suppress and disrupt enemy forces or destroy light cover.  ",
+    "DisplayDescription": "Official designation MK9MOD2 - Kingpost Ordnance Factory Grenade Machine Weapon (K-GMW) is an Auto Grenade Launcher that is usually fitted to vehicles. It can fire 3 round explosive bursts in quick succession over decent distance to suppress and disrupt enemy forces or destroy light cover.  ",
+    "HasIcon": true,
+    "IconAssetName": "auto_grenade_launcher_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.light.chaingun",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 3,
+    "MaxRange": 7,
+    "AccuracyBonus": -10.0,
+    "AccuracyDropoff": -6.0,
+    "Damage": 13.0,
+    "DamageDropoff": -0.8,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 26.0,
+    "ArmorPenetrationDropoff": -1.8,
+    "DamageToArmorDurability": 7.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.5,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 7.0,
+    "SlotType": 8,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 25
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 15,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.light.chaingun",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_light_chaingun_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_light_chaingun_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_light_chaingun_carrier",
+        "BarrelOnlyModel": "chaingun_light_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_light_chaingun_ifv",
+        "BarrelOnlyModel": "chaingun_light_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_light_chaingun_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_light_chaingun_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_light_chaingun_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_light_chaingun_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 8,
+        "StandaloneModel": "ws_light_chaingun_ht",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "chaingun_medium_912x318",
+    "IconEquipmentDisabled": "chaingun_medium_inactive_912x318",
+    "IconSkillBar": "chaingun_medium_465x111",
+    "IconSkillBarDisabled": "chaingun_medium_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.chaingun_salvo",
+      "active.mod.twinfire.chaingun_salvo"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Mounted Chaingun",
+    "DisplayTitle": "Mounted Chaingun",
+    "ShortName": "Light Vehicle Weapon",
+    "DisplayShortName": "Light Vehicle Weapon",
+    "Description": "A larger version of the typical Pirate infantry chaingun firing a bigger caliber round. It has an extremely high <link=\"rate_of_fire\">rate of fire</link> and is ideal to suppress or even outright disable enemy infantry formations. The more it shoots in quick succession the higher is the chance for it to jam.",
+    "DisplayDescription": "A larger version of the typical Pirate infantry chaingun firing a bigger caliber round. It has an extremely high <link=\"rate_of_fire\">rate of fire</link> and is ideal to suppress or even outright disable enemy infantry formations. The more it shoots in quick succession the higher is the chance for it to jam.",
+    "HasIcon": true,
+    "IconAssetName": "chaingun_medium_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.light.flamethrower",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 1,
+    "MaxRange": 4,
+    "AccuracyBonus": 100.0,
+    "AccuracyDropoff": 0.0,
+    "Damage": 0.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 0.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 0.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 0.0,
+    "SlotType": 8,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 25
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 40,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.light.flamethrower",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_light_flamethrower_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_light_flamethrower_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_light_flamethrower_carrier",
+        "BarrelOnlyModel": "flamethrower_light_barrel_carrier",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_light_flamethrower_ifv",
+        "BarrelOnlyModel": "flamethrower_light_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_light_flamethrower_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 8,
+        "StandaloneModel": "ws_light_flamethrower_ht",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_light_flamethrower_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_light_flamethrower_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "flamethrower_light_912x318",
+    "IconEquipmentDisabled": "flamethrower_light_inactive_912x318",
+    "IconSkillBar": "flamethrower_light_465x111",
+    "IconSkillBarDisabled": "flamethrower_light_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.shoot_flamethrower",
+      "active.mod.twinfire.shoot_flamethrower"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Flamethrower",
+    "DisplayTitle": "Flamethrower",
+    "ShortName": "Light Vehicle Weapon",
+    "DisplayShortName": "Light Vehicle Weapon",
+    "Description": "A flame thrower that propels a jet of ignited liquid over short distances. Ideal to flush out enemies in cover or fortifications. The jet can set the ground but also structures or vehicles on fire.",
+    "DisplayDescription": "A flame thrower that propels a jet of ignited liquid over short distances. Ideal to flush out enemies in cover or fortifications. The jet can set the ground but also structures or vehicles on fire.",
+    "HasIcon": true,
+    "IconAssetName": "flamethrower_light_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.light.light_mg",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 4,
+    "MaxRange": 7,
+    "AccuracyBonus": -20.0,
+    "AccuracyDropoff": -4.0,
+    "Damage": 16.0,
+    "DamageDropoff": -0.8,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 40.0,
+    "ArmorPenetrationDropoff": -1.2,
+    "DamageToArmorDurability": 7.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.4,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 11.0,
+    "SlotType": 8,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 35
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 10,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "Tier 1 LMG Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.light.light_mg",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_light_lightmachinegun_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_light_lightmachinegun_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_light_lightmachinegun_carrier",
+        "BarrelOnlyModel": "mg_light_barrel_carrier",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_light_lightmachinegun_ifv",
+        "BarrelOnlyModel": "mg_light_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_light_lightmachinegun_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 8,
+        "StandaloneModel": "ws_light_lightmachinegun_ht",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_light_lightmachinegun_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_light_lightmachinegun_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "light_medium_mg_912x318",
+    "IconEquipmentDisabled": "light_medium_mg_inactive_912x318",
+    "IconSkillBar": "light_medium_mg_465x111",
+    "IconSkillBarDisabled": "light_medium_mg_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.light_machinegun",
+      "active.mod.twinfire.light_machinegun"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "M10E ESAW",
+    "DisplayTitle": "M10E ESAW",
+    "ShortName": "Light Vehicle Weapon",
+    "DisplayShortName": "Light Vehicle Weapon",
+    "Description": "The ESAW is among the most common light machine guns employed by many forces throughout the core worlds but also common in fringe systems like the Wayback. It is produced by Enzige who are known for light and reliable small calibe and high <link=\"rate_of_fire\">rate of fire</link> systems. Ideal for suppressing enemy positions while advancing.",
+    "DisplayDescription": "The ESAW is among the most common light machine guns employed by many forces throughout the core worlds but also common in fringe systems like the Wayback. It is produced by Enzige who are known for light and reliable small calibe and high <link=\"rate_of_fire\">rate of fire</link> systems. Ideal for suppressing enemy positions while advancing.",
+    "HasIcon": true,
+    "IconAssetName": "light_medium_mg_144x144",
+    "Tags": [
+      "vehicle_weapon"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.light.medium_mg",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 4,
+    "MaxRange": 8,
+    "AccuracyBonus": -20.0,
+    "AccuracyDropoff": -4.0,
+    "Damage": 16.0,
+    "DamageDropoff": -0.8,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 40.0,
+    "ArmorPenetrationDropoff": -1.2,
+    "DamageToArmorDurability": 7.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.4,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 11.0,
+    "SlotType": 8,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 35
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 40,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Tier 1 MMG mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.light.medium_mg",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Setups": [
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_light_mediummachinegun_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_light_mediummachinegun_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_light_mediummachinegun_carrier",
+        "BarrelOnlyModel": "mg_light_barrel_carrier",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_light_mediummachinegun_ifv",
+        "BarrelOnlyModel": "mg_light_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_light_mediummachinegun_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 8,
+        "StandaloneModel": "ws_light_mediummachinegun_ht",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_light_mediummachinegun_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_light_mediummachinegun_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "light_medium_mg_912x318",
+    "IconEquipmentDisabled": "light_medium_mg_inactive_912x318",
+    "IconSkillBar": "light_medium_mg_465x111",
+    "IconSkillBarDisabled": "light_medium_mg_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.medium_machinegun_suppressive_fire",
+      "active.mod.twinfire.medium_machinegun_suppressive_fire"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "CMG50 MMG",
+    "DisplayTitle": "CMG50 MMG",
+    "ShortName": "Light Vehicle Weapon",
+    "DisplayShortName": "Light Vehicle Weapon",
+    "Description": "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. ",
+    "DisplayDescription": "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. ",
+    "HasIcon": true,
+    "IconAssetName": "light_medium_mg_144x144",
+    "Tags": [
+      "vehicle_weapon"
+    ],
+    "m_LocalizedStrings": [
+      "CMG50 MMG",
+      "Light Vehicle Weapon",
+      "Catercorner, being specialized in reliable fire support solutions, developed the CMG50 to fill the medium machine gun slot of basic infantry squads and vehicles alike. Sturdy, reliable and packs a punch but the accuracy and ammo capacity are not the best. "
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.light.plasma_rifle",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 4,
+    "MaxRange": 8,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -4.0,
+    "Damage": 40.0,
+    "DamageDropoff": -0.5,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 35.0,
+    "ArmorPenetrationDropoff": -1.0,
+    "DamageToArmorDurability": 80.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -1.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 15.0,
+    "SlotType": 8,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 50
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 50,
+    "MinCampaignProgress": 0,
+    "TradeValue": 130,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.light.plasma_rifle",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_light_plasmarifle_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_light_plasmarifle_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_light_plasmarifle_carrier",
+        "BarrelOnlyModel": "plasmarifle_light_barrel_carrier",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_light_plasmarifle_ifv",
+        "BarrelOnlyModel": "plasmarifle_light_barrel_ifv",
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_light_plasmarifle_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 8,
+        "StandaloneModel": "ws_light_plasmarifle_ht",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_light_plasmarifle_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_light_plasmarifle_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "plasmarifle_light_912x318",
+    "IconEquipmentDisabled": "plasmarifle_light_inactive_912x318",
+    "IconSkillBar": "plasmarifle_light_465x111",
+    "IconSkillBarDisabled": "plasmarifle_light_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.shoot_plasma_rifle",
+      "active.mod.plasma_rifle.vent",
+      "active.mod.twinfire.shoot_plasma_rifle",
+      "active.mod.twinfire.plasma_rifle.vent"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "E4A2 ELSA Plasma Rifle",
+    "DisplayTitle": "E4A2 ELSA Plasma Rifle",
+    "ShortName": "Light Vehicle Weapon",
+    "DisplayShortName": "Light Vehicle Weapon",
+    "Description": "An improved version of the E2A6 this electrothermal accelerator is more safe to use, has a higher range and power. HIG used self-evolving algorithms to ensure maximum stability of the magnet fields used to control the discharge of the weapon. It effectively melts body armor and vehicle platings.",
+    "DisplayDescription": "An improved version of the E2A6 this electrothermal accelerator is more safe to use, has a higher range and power. HIG used self-evolving algorithms to ensure maximum stability of the magnet fields used to control the discharge of the weapon. It effectively melts body armor and vehicle platings.",
+    "HasIcon": true,
+    "IconAssetName": "plasmarifle_light_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.anti_tank_gun",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 6,
+    "MaxRange": 11,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -4.0,
+    "Damage": 140.0,
+    "DamageDropoff": -3.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 120.0,
+    "ArmorPenetrationDropoff": -3.0,
+    "DamageToArmorDurability": 200.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -3.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 40.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 55
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.anti_tank_gun",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_antitankgun_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_antitankgun_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_antitankgun_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_antitankgun_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_antitankgun_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_antitankgun_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_antitankgun_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_antitankgun_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "at_rgl_912x318",
+    "IconEquipmentDisabled": "at_rgl_inactive_912x318",
+    "IconSkillBar": "at_rgl_465x111",
+    "IconSkillBarDisabled": "at_rgl_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.fire_anti_tank_gun_rgl",
+      "active.mod.twinfire.fire_anti_tank_gun_rgl"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "AT-RGL",
+    "DisplayTitle": "AT-RGL",
+    "ShortName": "Anti-Tank Gun",
+    "DisplayShortName": "Anti-Tank Gun",
+    "Description": "A recoilless anti-tank grenade launcher that shoots a 73mm shell instead of a rocket. The projectile is not self propelled so it loses momentum with distance but has a higher initial speed, giving it a decent accuracy over range and power, it also has no minimum range.",
+    "DisplayDescription": "A recoilless anti-tank grenade launcher that shoots a 73mm shell instead of a rocket. The projectile is not self propelled so it loses momentum with distance but has a higher initial speed, giving it a decent accuracy over range and power, it also has no minimum range.",
+    "HasIcon": true,
+    "IconAssetName": "at_rgl_144x144",
+    "Tags": [
+      "vehicle_weapon"
+    ],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.atgm_launcher",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 6,
+    "IdealRange": 7,
+    "MaxRange": 11,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": 0.0,
+    "Damage": 220.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 180.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 300.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 50.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 65
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 40,
+    "MinCampaignProgress": 0,
+    "TradeValue": 75,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.atgm_launcher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_atgmlauncher_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_atgmlauncher_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_atgmlauncher_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_atgmlauncher_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_atgmlauncher_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_atgmlauncher_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_atgmlauncher_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_atgmlauncher_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "atgm_912x318",
+    "IconEquipmentDisabled": "atgm_inactive_912x318",
+    "IconSkillBar": "atgm_465x111",
+    "IconSkillBarDisabled": "atgm_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.atgm.direct_fire",
+      "active.mod.atgm.indirect_fire",
+      "active.mod.twinfire.atgm.direct_fire",
+      "active.mod.twinfire.atgm.indirect_fire"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "ATGM Launcher",
+    "DisplayTitle": "ATGM Launcher",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "A launcher for anti-tank guided missiles. The missiles can be fired either in direct or in indirect fire modes. The indirect fire mode requires a marked target to be fired at but will ignore line of sight and will automatically hit.",
+    "DisplayDescription": "A launcher for anti-tank guided missiles. The missiles can be fired either in direct or in indirect fire modes. The indirect fire mode requires a marked target to be fired at but will ignore line of sight and will automatically hit.",
+    "HasIcon": true,
+    "IconAssetName": "atgm_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.auto_laser",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 3,
+    "MaxRange": 7,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -5.0,
+    "Damage": 30.0,
+    "DamageDropoff": -1.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 90.0,
+    "ArmorPenetrationDropoff": -2.0,
+    "DamageToArmorDurability": 40.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -2.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 10.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 40
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.auto_laser",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_autolaser_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_autolaser_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_autolaser_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_autolaser_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_autolaser_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_autolaser_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_autolaser_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_autolaser_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "autolaser_912x318",
+    "IconEquipmentDisabled": "autolaser_inactive_912x318",
+    "IconSkillBar": "autolaser_465x111",
+    "IconSkillBarDisabled": "autolaser_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.fire_auto_laser",
+      "active.mod.auto_laser.vent",
+      "active.mod.twinfire.fire_auto_laser",
+      "active.mod.twinfire.auto_laser.vent"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Auto-Laser",
+    "DisplayTitle": "Auto-Laser",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "A multi-barreled autolaser that fires high-energy beams in quick succession. Not very accurate but effective against heavy infantry and most light vehicles. Builds up heat that has to be vented to prevent the system from overheating.",
+    "DisplayDescription": "A multi-barreled autolaser that fires high-energy beams in quick succession. Not very accurate but effective against heavy infantry and most light vehicles. Builds up heat that has to be vented to prevent the system from overheating.",
+    "HasIcon": true,
+    "IconAssetName": "autolaser_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.autocannon",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 2,
+    "IdealRange": 5,
+    "MaxRange": 10,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -4.0,
+    "Damage": 60.0,
+    "DamageDropoff": -1.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 45.0,
+    "ArmorPenetrationDropoff": -2.0,
+    "DamageToArmorDurability": 70.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.8,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 15.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 55
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.autocannon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_autocannon_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_autocannon_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_autocannon_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_autocannon_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_autocannon_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_autocannon_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_autocannon_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_autocannon_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "autocannon_912x318",
+    "IconEquipmentDisabled": "autocannon_inactive_912x318",
+    "IconSkillBar": "autocannon_465x111",
+    "IconSkillBarDisabled": "autocannon_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.autocannon_salvo",
+      "active.mod.twinfire.autocannon_salvo"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "MK20A3 BC Autocannon",
+    "DisplayTitle": "MK20A3 BC Autocannon",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "The Griffin Dynamics Board Cannon (BC) was initially developed to be attached to air- and spacecraft hardpoints. The MK20A3 has been adapted and optimized to be fitted into tanks and other ground fighting vehicles. It fires 20mm explosive rounds in quick succession that are both devastating to light vehicles and infantry alike. ",
+    "DisplayDescription": "The Griffin Dynamics Board Cannon (BC) was initially developed to be attached to air- and spacecraft hardpoints. The MK20A3 has been adapted and optimized to be fitted into tanks and other ground fighting vehicles. It fires 20mm explosive rounds in quick succession that are both devastating to light vehicles and infantry alike. ",
+    "HasIcon": true,
+    "IconAssetName": "autocannon_144x144",
+    "Tags": [
+      "vehicle_weapon"
+    ],
+    "m_LocalizedStrings": [
+      "MK20A3 BC Autocannon",
+      "Medium Vehicle Weapon",
+      "The Griffin Dynamics Board Cannon (BC) was initially developed to be attached to air- and spacecraft hardpoints. The MK20A3 has been adapted and optimized to be fitted into tanks and other ground fighting vehicles. It fires 20mm explosive rounds in quick succession that are both devastating to light vehicles and infantry alike. "
+    ],
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.heavy_flamer",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 2,
+    "MaxRange": 5,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": 0.0,
+    "Damage": 6.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 0.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 0.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 0.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 45
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 25,
+    "MinCampaignProgress": 0,
+    "TradeValue": 50,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.heavy_flamer",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_heavyflamer_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_heavyflamer_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_heavyflamer_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_heavyflamer_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_heavyflamer_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_heavyflamer_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_heavyflamer_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_heavyflamer_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "heavyflamer_912x318",
+    "IconEquipmentDisabled": "heavyflamer_inactive_912x318",
+    "IconSkillBar": "heavyflamer_465x111",
+    "IconSkillBarDisabled": "heavyflamer_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.heavy_flamethrower",
+      "active.mod.twinfire.heavy_flamethrower"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Heavy Flamethrower",
+    "DisplayTitle": "Heavy Flamethrower",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "A heavy flamthrower shooting burning substances over a short distance and hits an area of $1x$2 tiles. Causes affected tiles to burn and can set structures and vehicles on fire. As it ignores cover it is ideal to flush out fortified infantry units.",
+    "DisplayDescription": "A heavy flamthrower shooting burning substances over a short distance and hits an area of $1x$2 tiles. Causes affected tiles to burn and can set structures and vehicles on fire. As it ignores cover it is ideal to flush out fortified infantry units.",
+    "HasIcon": true,
+    "IconAssetName": "heavyflamer_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.heavy_mg",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 5,
+    "MaxRange": 10,
+    "AccuracyBonus": -10.0,
+    "AccuracyDropoff": -5.0,
+    "Damage": 25.0,
+    "DamageDropoff": -1.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 55.0,
+    "ArmorPenetrationDropoff": -2.0,
+    "DamageToArmorDurability": 25.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.7,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 12.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 45
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.heavy_mg",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_heavymg_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_heavymg_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_heavymg_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_heavymg_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_heavymg_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_heavymg_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_heavymg_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_heavymg_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "heavy_mg_912x318",
+    "IconEquipmentDisabled": "heavy_mg_inactive_912x318",
+    "IconSkillBar": "heavy_mg_465x111",
+    "IconSkillBarDisabled": "heavy_mg_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.single_heavy_machinegun_suppressive",
+      "active.mod.twinfire.single_heavy_machinegun_suppressive"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "M6 CMG",
+    "DisplayTitle": "M6 CMG",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "The M6 - Catercorner Heavy Machinegun (CMG) was originally designed as an anti-aircraft gun, but it has been adopted more and more into an infantry support weapon. With its large 12,7x99mm caliber it can easily penetrate lightly armored vehicles as well as buildings and cover. Due to its extreme weight the weapon is mainly used mounted on vehicles.",
+    "DisplayDescription": "The M6 - Catercorner Heavy Machinegun (CMG) was originally designed as an anti-aircraft gun, but it has been adopted more and more into an infantry support weapon. With its large 12,7x99mm caliber it can easily penetrate lightly armored vehicles as well as buildings and cover. Due to its extreme weight the weapon is mainly used mounted on vehicles.",
+    "HasIcon": true,
+    "IconAssetName": "heavy_mg_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.laser_lance",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 6,
+    "MaxRange": 10,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -2.0,
+    "Damage": 130.0,
+    "DamageDropoff": -1.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 180.0,
+    "ArmorPenetrationDropoff": -2.0,
+    "DamageToArmorDurability": 120.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -2.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 20.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 50
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 40,
+    "MinCampaignProgress": 0,
+    "TradeValue": 35,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.laser_lance",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_laserlance_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_laserlance_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_laserlance_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_laserlance_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_laserlance_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_laserlance_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_laserlance_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_laserlance_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "laserlance_912x318",
+    "IconEquipmentDisabled": "laserlance_inactive_912x318",
+    "IconSkillBar": "laserlance_465x111",
+    "IconSkillBarDisabled": "laserlance_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.fire_laser_lance",
+      "active.mod.laser_lance.vent",
+      "active.mod.twinfire.fire_laser_lance",
+      "active.mod.twinfire.laser_lance.vent"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Laser Lance",
+    "DisplayTitle": "Laser Lance",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "A heavy military grade laser lance used in ship to ship combat. A devastating weapon against vehicles and heavy armor. Overheats quickly and has to be vented but has unlimited ammo.",
+    "DisplayDescription": "A heavy military grade laser lance used in ship to ship combat. A devastating weapon against vehicles and heavy armor. Overheats quickly and has to be vented but has unlimited ammo.",
+    "HasIcon": true,
+    "IconAssetName": "laserlance_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.minigun",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 3,
+    "MaxRange": 8,
+    "AccuracyBonus": -5.0,
+    "AccuracyDropoff": -7.0,
+    "Damage": 13.0,
+    "DamageDropoff": -0.7,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 40.0,
+    "ArmorPenetrationDropoff": -1.7,
+    "DamageToArmorDurability": 15.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": -0.6,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 10.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 70
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 45,
+    "MinCampaignProgress": 0,
+    "TradeValue": 80,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.minigun",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_minigun_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_minigun_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_minigun_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_minigun_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_minigun_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_minigun_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_minigun_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_minigun_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "minigun_912x318",
+    "IconEquipmentDisabled": "minigun_inactive_912x318",
+    "IconSkillBar": "minigun_465x111",
+    "IconSkillBarDisabled": "minigun_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.minigun_salvo",
+      "active.mod.minigun_strafing",
+      "active.mod.twinfire.minigun_salvo",
+      "active.mod.twinfire.minigun_strafing"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Griffin Dynamics Rotary Barrel Machinegun",
+    "DisplayTitle": "Griffin Dynamics Rotary Barrel Machinegun",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "A rotary multi-barrel machine gun originally mounted on space- and aircraft. Comes with a very high<link=\"rate_of_fire\"> rate of fire</link> but heats up quickly due to the high rate of fire. The more heat builds up the less accurate the gun gets.",
+    "DisplayDescription": "A rotary multi-barrel machine gun originally mounted on space- and aircraft. Comes with a very high<link=\"rate_of_fire\"> rate of fire</link> but heats up quickly due to the high rate of fire. The more heat builds up the less accurate the gun gets.",
+    "HasIcon": true,
+    "IconAssetName": "minigun_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.rocket_launcher",
+    "SupportsIntegrationOfLightWeapons": true,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 3,
+    "IdealRange": 5,
+    "MaxRange": 9,
+    "AccuracyBonus": 5.0,
+    "AccuracyDropoff": 0.0,
+    "Damage": 160.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 110.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 250.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 50.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 50
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 15,
+    "MinCampaignProgress": 0,
+    "TradeValue": 65,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.rocket_launcher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_rocketlauncher_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_rocketlauncher_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_rocketlauncher_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_rocketlauncher_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_rocketlauncher_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_rocketlauncher_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_rocketlauncher_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_rocketlauncher_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "walker_rocket_launcher_912x318",
+    "IconEquipmentDisabled": "walker_rocket_launcher_inactive_912x318",
+    "IconSkillBar": "walker_rocket_launcher_465x111",
+    "IconSkillBarDisabled": "walker_rocket_launcher_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.launch_rocket",
+      "active.mod.twinfire.launch_rocket"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Rocket Launcher",
+    "DisplayTitle": "Rocket Launcher",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "The 100mm diameter portable anti-tank launcher (PAL) produced by the explosives company Powderworks is a cheap and hard-hitting anti-vehicle solution. It is rather heavy and cumbersome but will take out most light and even medium vehicles with a single hit. In a pinch it can also be employed against fortified positions.",
+    "DisplayDescription": "The 100mm diameter portable anti-tank launcher (PAL) produced by the explosives company Powderworks is a cheap and hard-hitting anti-vehicle solution. It is rather heavy and cumbersome but will take out most light and even medium vehicles with a single hit. In a pinch it can also be employed against fortified positions.",
+    "HasIcon": true,
+    "IconAssetName": "walker_rocket_launcher_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.rocket_organ",
+    "SupportsIntegrationOfLightWeapons": false,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 8,
+    "IdealRange": 12,
+    "MaxRange": 18,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -2.0,
+    "Damage": 40.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 40.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 35.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 30.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 30
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 20,
+    "MinCampaignProgress": 0,
+    "TradeValue": 30,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.rocket_organ",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_rocketorgan_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_rocketorgan_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_rocketorgan_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_rocketorgan_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_rocketorgan_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_rocketorgan_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_rocketorgan_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_rocketorgan_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "rocket_organ_912x318",
+    "IconEquipmentDisabled": "rocket_organ_inactive_912x318",
+    "IconSkillBar": "rocket_organ_465x111",
+    "IconSkillBarDisabled": "rocket_organ_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.rocket_organ_barrage.fire",
+      "active.mod.rocket_organ_barrage.reload",
+      "active.mod.twinfire.rocket_organ_barrage.fire",
+      "active.mod.twinfire.rocket_organ_barrage.reload"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Rocket Organ",
+    "DisplayTitle": "Rocket Organ",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "A large array of launcher tubes filled with unguided rockets. Fires a huge barrage of unguided rockets at the target area. The rockets are very inaccurate and scatter on impact but deliver high suppression on all nearby infantry. A direct hit can even damage vehicles or structures. Needs to be reloaded after each salvo.",
+    "DisplayDescription": "A large array of launcher tubes filled with unguided rockets. Fires a huge barrage of unguided rockets at the target area. The rockets are very inaccurate and scatter on impact but deliver high suppression on all nearby infantry. A direct hit can even damage vehicles or structures. Needs to be reloaded after each salvo.",
+    "HasIcon": true,
+    "IconAssetName": "rocket_organ_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.scanner_ground_radar",
+    "SupportsIntegrationOfLightWeapons": false,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 1,
+    "IdealRange": 5,
+    "MaxRange": 20,
+    "AccuracyBonus": 200.0,
+    "AccuracyDropoff": 0.0,
+    "Damage": 0.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 0.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 0.0,
+    "DamageToArmorDurabilityMult": 0.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 0.0,
+    "Suppression": 0.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 45
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 30,
+    "MinCampaignProgress": 0,
+    "TradeValue": 60,
+    "BlackMarketMaxQuantity": 1,
+    "m_GameDesignComment": "Mod",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.scanner_ground_radar",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_scanner_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_scanner_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_scanner_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_scanner_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_scanner_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_scanner_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_scanner_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_scanner_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "ground_radar_912x318",
+    "IconEquipmentDisabled": "ground_radar_inactive_912x318",
+    "IconSkillBar": "ground_radar_465x111",
+    "IconSkillBarDisabled": "ground_radar_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.mod.motion_scanner_vehicle",
+      "active.mod.twinfire.motion_scanner_vehicle"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Ground Radar",
+    "DisplayTitle": "Ground Radar",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "An advanced ground radar device developed to pick up signatures of any enemy unit in a large area. Detected enemy movement will stay marked for one turn.",
+    "DisplayDescription": "An advanced ground radar device developed to pick up signatures of any enemy unit in a large area. Detected enemy movement will stay marked for one turn.",
+    "HasIcon": true,
+    "IconAssetName": "ground_radar_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  },
+  {
+    "name": "mod_weapon.medium.swarm_airburst_launcher",
+    "SupportsIntegrationOfLightWeapons": false,
+    "DisableOtherWeaponSlots": false,
+    "AnimType": 0,
+    "AnimSize": 0,
+    "AnimGrip": 0,
+    "MinRange": 2,
+    "IdealRange": 4,
+    "MaxRange": 8,
+    "AccuracyBonus": 0.0,
+    "AccuracyDropoff": -8.0,
+    "Damage": 12.0,
+    "DamageDropoff": 0.0,
+    "DamagePctCurrentHitpoints": 0.0,
+    "DamagePctCurrentHitpointsMin": 0.0,
+    "DamagePctMaxHitpoints": 0.0,
+    "DamagePctMaxHitpointsMin": 0.0,
+    "ArmorPenetration": 20.0,
+    "ArmorPenetrationDropoff": 0.0,
+    "DamageToArmorDurability": 30.0,
+    "DamageToArmorDurabilityMult": 1.0,
+    "DamageToArmorDurabilityDropoff": 0.0,
+    "DamageToArmorDurabilityDropoffMult": 1.0,
+    "Suppression": 30.0,
+    "SlotType": 9,
+    "ItemType": 1,
+    "ExclusiveCategory": 0,
+    "DeployCosts": {
+      "m_Supplies": 60
+    },
+    "VisualAlterationSlot": -1,
+    "VisualAlterationSlotSecondary": -1,
+    "AttachLightAtNight": false,
+    "Rarity": 35,
+    "MinCampaignProgress": 0,
+    "TradeValue": 45,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "mod_weapon.medium.swarm_airburst_launcher",
+    "m_IsGarbage": false,
+    "m_IsInitialized": false,
+    "Setups": [
+      {
+        "Vehicle": 3,
+        "StandaloneModel": "ws_medium_rocketorgan_piratetruck",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 1,
+        "StandaloneModel": "ws_medium_rocketorgan_atv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 0,
+        "StandaloneModel": "ws_medium_rocketorgan_carrier",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.carrier_medium"
+      },
+      {
+        "Vehicle": 2,
+        "StandaloneModel": "ws_medium_rocketorgan_ifv",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 4,
+        "StandaloneModel": "ws_medium_rocketorgan_walker01light",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 5,
+        "StandaloneModel": "ws_medium_rocketorgan_walker02medium",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 6,
+        "StandaloneModel": "ws_medium_rocketorgan_walker03heavy",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": null
+      },
+      {
+        "Vehicle": 7,
+        "StandaloneModel": "ws_medium_rocketorgan_mbt",
+        "BarrelOnlyModel": null,
+        "OverrideChassisModel": "el.mbt_chassis_marine"
+      }
+    ],
+    "AnimationSoundTemplate": null,
+    "IconEquipment": "rocket_organ_912x318",
+    "IconEquipmentDisabled": "rocket_organ_inactive_912x318",
+    "IconSkillBar": "rocket_organ_465x111",
+    "IconSkillBarDisabled": "rocket_organ_inactive_465x111",
+    "IconSkillBarAlternative": null,
+    "IconSkillBarAlternativeDisabled": null,
+    "OnlyEquipableBy": [],
+    "SkillsGranted": [
+      "active.fire_swarm_airburst_launcher"
+    ],
+    "Model": null,
+    "ModelSecondary": null,
+    "Title": "Swarm Airburst Launcher",
+    "DisplayTitle": "Swarm Airburst Launcher",
+    "ShortName": "Medium Vehicle Weapon",
+    "DisplayShortName": "Medium Vehicle Weapon",
+    "Description": "A launcher shooting a large but inaccurate rocket volley that covers a sizeable area with a hail of shrapnel. Ineffective against any armor but devastating against large groups of soft targets.",
+    "DisplayDescription": "A launcher shooting a large but inaccurate rocket volley that covers a sizeable area with a hail of shrapnel. Ineffective against any armor but devastating against large groups of soft targets.",
+    "HasIcon": true,
+    "IconAssetName": "rocket_organ_144x144",
+    "Tags": [],
+    "m_LocalizedStrings": null,
+    "Icon": null
+  }
+]

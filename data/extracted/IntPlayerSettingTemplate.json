@@ -1,0 +1,560 @@
+[
+  {
+    "name": "audio_ambience_volume",
+    "Type": 24,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 200,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_ambience_volume",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Ambience Volume",
+    "m_LocalizedStrings": [
+      "Ambience Volume",
+      "%"
+    ]
+  },
+  {
+    "name": "audio_effects_volume",
+    "Type": 0,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 200,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_effects_volume",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Effects Volume",
+    "m_LocalizedStrings": [
+      "Effects Volume",
+      "%"
+    ]
+  },
+  {
+    "name": "audio_master_volume",
+    "Type": 1,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 200,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_master_volume",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Master Volume",
+    "m_LocalizedStrings": [
+      "Master Volume",
+      "%"
+    ]
+  },
+  {
+    "name": "audio_music_volume",
+    "Type": 2,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 200,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_music_volume",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Music Volume",
+    "m_LocalizedStrings": [
+      "Music Volume",
+      "%"
+    ]
+  },
+  {
+    "name": "audio_ui_volume",
+    "Type": 25,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 200,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_ui_volume",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "UI Volume",
+    "m_LocalizedStrings": [
+      "UI Volume",
+      "%"
+    ]
+  },
+  {
+    "name": "audio_voice_volume",
+    "Type": 3,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 200,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "audio_voice_volume",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Voice Volume",
+    "m_LocalizedStrings": [
+      "Voice Volume",
+      "%"
+    ]
+  },
+  {
+    "name": "controls_cam_keyboard_pan_acceleration",
+    "Type": 21,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_keyboard_pan_acceleration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Keyboard Pan Acceleration",
+    "m_LocalizedStrings": [
+      "Keyboard Pan Acceleration",
+      ""
+    ]
+  },
+  {
+    "name": "controls_cam_keyboard_pan_speed",
+    "Type": 4,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_keyboard_pan_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Keyboard Pan Speed",
+    "m_LocalizedStrings": [
+      "Keyboard Pan Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "controls_cam_keyboard_rotate_acceleration",
+    "Type": 22,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_keyboard_rotate_acceleration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Camera Rotate Acceleration",
+    "m_LocalizedStrings": [
+      "Camera Rotate Acceleration",
+      ""
+    ]
+  },
+  {
+    "name": "controls_cam_rotate_speed",
+    "Type": 6,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_rotate_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Camera Rotate Speed",
+    "m_LocalizedStrings": [
+      "Camera Rotate Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "controls_cam_screen_edge_pan_acceleration",
+    "Type": 23,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_screen_edge_pan_acceleration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Screen Edge Pan Acceleration",
+    "m_LocalizedStrings": [
+      "Screen Edge Pan Acceleration",
+      ""
+    ]
+  },
+  {
+    "name": "controls_cam_screen_edge_pan_speed",
+    "Type": 5,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_screen_edge_pan_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Screen Edge Pan Speed",
+    "m_LocalizedStrings": [
+      "Screen Edge Pan Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "controls_cam_zoom_speed",
+    "Type": 7,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "controls_cam_zoom_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Zoom Speed",
+    "m_LocalizedStrings": [
+      "Zoom Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "dev_cam_move_up_down_acceleration",
+    "Type": 20,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_move_up_down_acceleration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Camera Move Up/Down Acceleration",
+    "m_LocalizedStrings": [
+      "Camera Move Up/Down Acceleration",
+      ""
+    ]
+  },
+  {
+    "name": "dev_cam_move_up_down_speed",
+    "Type": 19,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_move_up_down_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Camera Move Up/Down Speed",
+    "m_LocalizedStrings": [
+      "Camera Move Up/Down Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "dev_cam_pitch_acceleration",
+    "Type": 16,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_pitch_acceleration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Camera Pitch Acceleration",
+    "m_LocalizedStrings": [
+      "Camera Pitch Acceleration",
+      ""
+    ]
+  },
+  {
+    "name": "dev_cam_pitch_speed",
+    "Type": 15,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_pitch_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Camera Pitch Speed",
+    "m_LocalizedStrings": [
+      "Camera Pitch Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "dev_cam_roll_acceleration",
+    "Type": 18,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_roll_acceleration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Camera Roll Acceleration",
+    "m_LocalizedStrings": [
+      "Camera Roll Acceleration",
+      ""
+    ]
+  },
+  {
+    "name": "dev_cam_roll_speed",
+    "Type": 17,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_roll_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Camera Roll Speed",
+    "m_LocalizedStrings": [
+      "Camera Roll Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "dev_cam_slow_keyboard_pan_speed",
+    "Type": 26,
+    "DefaultValue": 1,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_slow_keyboard_pan_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Slow Camera Pan Speed",
+    "m_LocalizedStrings": [
+      "Slow Camera Pan Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "dev_cam_yaw_acceleration",
+    "Type": 14,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_yaw_acceleration",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Camera Yaw Acceleration",
+    "m_LocalizedStrings": [
+      "Camera Yaw Acceleration",
+      ""
+    ]
+  },
+  {
+    "name": "dev_cam_yaw_speed",
+    "Type": 13,
+    "DefaultValue": 100,
+    "MinValue": 0,
+    "MaxValue": 300,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_cam_yaw_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Camera Yaw Speed",
+    "m_LocalizedStrings": [
+      "Camera Yaw Speed",
+      "%"
+    ]
+  },
+  {
+    "name": "dev_combat_log",
+    "Type": 31,
+    "DefaultValue": 0,
+    "MinValue": 0,
+    "MaxValue": 2,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dev_combat_log",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Dev Combat Log",
+    "m_LocalizedStrings": [
+      "Dev Combat Log",
+      ""
+    ]
+  },
+  {
+    "name": "display_index",
+    "Type": 27,
+    "DefaultValue": 0,
+    "MinValue": 0,
+    "MaxValue": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "display_index",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Display Index",
+    "m_LocalizedStrings": [
+      "Display Index",
+      ""
+    ]
+  },
+  {
+    "name": "general_3d_tooltip_delay",
+    "Type": 28,
+    "DefaultValue": 750,
+    "MinValue": 1,
+    "MaxValue": 2000,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_3d_tooltip_delay",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "ms",
+    "Name": "Tile Tooltip Delay",
+    "m_LocalizedStrings": [
+      "Tile Tooltip Delay",
+      "ms"
+    ]
+  },
+  {
+    "name": "general_ai_unit_movement_speed",
+    "Type": 11,
+    "DefaultValue": 1,
+    "MinValue": 1,
+    "MaxValue": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_ai_unit_movement_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "00%",
+    "Name": "AI Unit Movement Speed",
+    "m_LocalizedStrings": [
+      "AI Unit Movement Speed",
+      "00%"
+    ]
+  },
+  {
+    "name": "general_auto_save_slots",
+    "Type": 10,
+    "DefaultValue": 3,
+    "MinValue": 1,
+    "MaxValue": 99,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_auto_save_slots",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Auto Save Slots",
+    "m_LocalizedStrings": [
+      "Auto Save Slots",
+      ""
+    ]
+  },
+  {
+    "name": "general_player_unit_movement_speed",
+    "Type": 12,
+    "DefaultValue": 1,
+    "MinValue": 1,
+    "MaxValue": 3,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_player_unit_movement_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "00%",
+    "Name": "Player Unit Movement Speed",
+    "m_LocalizedStrings": [
+      "Player Unit Movement Speed",
+      "00%"
+    ]
+  },
+  {
+    "name": "general_text_speed",
+    "Type": 9,
+    "DefaultValue": 30,
+    "MinValue": 10,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_text_speed",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "",
+    "Name": "Text Speed",
+    "m_LocalizedStrings": [
+      "Text Speed",
+      ""
+    ]
+  },
+  {
+    "name": "general_ui_tooltip_delay",
+    "Type": 8,
+    "DefaultValue": 500,
+    "MinValue": 1,
+    "MaxValue": 2000,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "general_ui_tooltip_delay",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "ms",
+    "Name": "UI Tooltip Delay",
+    "m_LocalizedStrings": [
+      "UI Tooltip Delay",
+      "ms"
+    ]
+  },
+  {
+    "name": "graphics_upscaler_sharpness",
+    "Type": 30,
+    "DefaultValue": 50,
+    "MinValue": 0,
+    "MaxValue": 100,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "graphics_upscaler_sharpness",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Measure": "%",
+    "Name": "Upscaler Sharpness",
+    "m_LocalizedStrings": [
+      "Upscaler Sharpness",
+      "%"
+    ]
+  }
+]

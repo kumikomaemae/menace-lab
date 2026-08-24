@@ -1,0 +1,2270 @@
+[
+  {
+    "name": "offmap_ability.air_strike",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.air_strike",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.unguided_missile_strike"
+  },
+  {
+    "name": "offmap_ability.airdropped_anti_tank_minefield",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.airdropped_anti_tank_minefield",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_airdropped_anti_tank_minefield"
+  },
+  {
+    "name": "offmap_ability.airdropped_minefield",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.airdropped_minefield",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_airdropped_minefield"
+  },
+  {
+    "name": "offmap_ability.area_scan",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.area_scan",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.area_scan"
+  },
+  {
+    "name": "offmap_ability.auto_laser_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.auto_laser_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_auto_laser_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.cluster_strike",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.cluster_strike",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.cluster_strike"
+  },
+  {
+    "name": "offmap_ability.cluster_strike_upgraded",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.cluster_strike_upgraded",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.cluster_strike_upgraded"
+  },
+  {
+    "name": "offmap_ability.combat_rescue",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.combat_rescue",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.combat_rescue"
+  },
+  {
+    "name": "offmap_ability.deploy_advanced_scanner_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_advanced_scanner_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_advanced_scanner_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_advanced_visual_distortion_field_generator",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_advanced_visual_distortion_field_generator",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_advanced_visual_distortion_field_generator"
+  },
+  {
+    "name": "offmap_ability.deploy_airdropped_conscripts",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_airdropped_conscripts",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_airdropped_conscripts"
+  },
+  {
+    "name": "offmap_ability.deploy_airdropped_regulars",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_airdropped_regulars",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_airdropped_regulars"
+  },
+  {
+    "name": "offmap_ability.deploy_atgm_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_atgm_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_atgm_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_auto_laser_sentry_turret_oci_overhaul",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_auto_laser_sentry_turret_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_auto_laser_sentry_turret_oci_overhaul"
+  },
+  {
+    "name": "offmap_ability.deploy_bunker",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_bunker",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_bunker"
+  },
+  {
+    "name": "offmap_ability.deploy_cover",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_cover",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_sandbag_cover"
+  },
+  {
+    "name": "offmap_ability.deploy_emp_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_emp_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "active.sentry_turret_emp_medium"
+  },
+  {
+    "name": "offmap_ability.deploy_heavy_mg_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_heavy_mg_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_heavy_mg_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_mmg_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_mmg_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_mmg_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_power_auto_laser_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_power_auto_laser_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_power_auto_laser_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_rapid_emp_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_rapid_emp_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_rapid_emp_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_rocket_sentry_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_rocket_sentry_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_rocket_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_scanner_turret",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_scanner_turret",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_scanner_sentry_turret"
+  },
+  {
+    "name": "offmap_ability.deploy_visual_distortion_field_generator",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_visual_distortion_field_generator",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_visual_distortion_field_generator"
+  },
+  {
+    "name": "offmap_ability.deploy_xenos_hardened",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_xenos_hardened",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_xenos_hardened"
+  },
+  {
+    "name": "offmap_ability.deploy_xenos_small",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.deploy_xenos_small",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.deploy_sandbag_cover"
+  },
+  {
+    "name": "offmap_ability.designate_target",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.designate_target",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.designate_target"
+  },
+  {
+    "name": "offmap_ability.designate_target_array",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.designate_target_array",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.designate_target_array"
+  },
+  {
+    "name": "offmap_ability.dropship_autocannon_strafing_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_autocannon_strafing_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.dropship_autocannon_strafing_run"
+  },
+  {
+    "name": "offmap_ability.dropship_gatling_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_gatling_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.dropship_gatling_gun_run"
+  },
+  {
+    "name": "offmap_ability.dropship_katana_bomb",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_katana_bomb",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.dropship_katana_bomb"
+  },
+  {
+    "name": "offmap_ability.dropship_long_reach_katana_bomb",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_long_reach_katana_bomb",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.dropship_long_reach_katana_bomb"
+  },
+  {
+    "name": "offmap_ability.dropship_medium_machinegun_strafing_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "SoundOnAvailable": {
+      "bankId": 6,
+      "itemId": 298145969
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_medium_machinegun_strafing_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.dropship_machinegun_strafing_run"
+  },
+  {
+    "name": "offmap_ability.dropship_minigun_strafing",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_minigun_strafing",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.dropship_minigun_strafing"
+  },
+  {
+    "name": "offmap_ability.dropship_plasma_cannon_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "SoundOnAvailable": {
+      "bankId": 6,
+      "itemId": 298145969
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_plasma_cannon_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.plasma_cannon_run"
+  },
+  {
+    "name": "offmap_ability.dropship_plasma_rifle_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "SoundOnAvailable": {
+      "bankId": 6,
+      "itemId": 298145969
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.dropship_plasma_rifle_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.dropship_plasma_rifle_run"
+  },
+  {
+    "name": "offmap_ability.electronic_warfare_system",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.electronic_warfare_system",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.electronic_warfare_system"
+  },
+  {
+    "name": "offmap_ability.emergency_smoke_screen",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.emergency_smoke_screen",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.emergency_smoke_screen"
+  },
+  {
+    "name": "offmap_ability.emp_shells",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.emp_shells",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.emp_shells"
+  },
+  {
+    "name": "offmap_ability.emp_wave",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.emp_wave",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.emp_wave"
+  },
+  {
+    "name": "offmap_ability.fire",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.fire",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.fire"
+  },
+  {
+    "name": "offmap_ability.gravity_manipulator",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.gravity_manipulator",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.gravity_manipulator"
+  },
+  {
+    "name": "offmap_ability.gravity_manipulator_oci_overhaul",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.gravity_manipulator_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.gravity_manipulator_oci_overhaul"
+  },
+  {
+    "name": "offmap_ability.guided_missle_strike",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.guided_missle_strike",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.guided_missile_strike"
+  },
+  {
+    "name": "offmap_ability.hacker_attack",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.hacker_attack",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.hacker_attack"
+  },
+  {
+    "name": "offmap_ability.hacker_attack_oci_overhaul",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": -408882481,
+      "itemId": 289341417
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.hacker_attack_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.hacker_attack_oci_overhaul"
+  },
+  {
+    "name": "offmap_ability.hacker_takeover",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": -408882481,
+      "itemId": 965703347
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.hacker_takeover",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.hacker_takeover"
+  },
+  {
+    "name": "offmap_ability.hallucinogenic_chemtrails",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.hallucinogenic_chemtrails",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.hallucinogenic_chemtrails"
+  },
+  {
+    "name": "offmap_ability.hallucinogenic_chemtrails_upgraded",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.hallucinogenic_chemtrails_upgraded",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.hallucinogenic_chemtrails_upgraded"
+  },
+  {
+    "name": "offmap_ability.heavy_gravity_manipulator_oci_overhaul",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.heavy_gravity_manipulator_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.heavy_gravity_manipulator"
+  },
+  {
+    "name": "offmap_ability.heavy_rocket_pod_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.heavy_rocket_pod_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.heavy_rocket_pod_run"
+  },
+  {
+    "name": "offmap_ability.incendiary_rocket_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.incendiary_rocket_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.incendiary_rocket_pod_run"
+  },
+  {
+    "name": "offmap_ability.ion_cannon",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 3,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.ion_cannon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.ion_cannon"
+  },
+  {
+    "name": "offmap_ability.ion_cannon_oci_overhaul",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 3,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.ion_cannon_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.ion_cannon"
+  },
+  {
+    "name": "offmap_ability.main_battery_salvo",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.main_battery_salvo",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.main_battery_salvo"
+  },
+  {
+    "name": "offmap_ability.massive_barrage",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 3,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.massive_barrage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.massive_barrage"
+  },
+  {
+    "name": "offmap_ability.medevac",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.medevac",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.medevac"
+  },
+  {
+    "name": "offmap_ability.medevac_oci_overhaul",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.medevac_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.medevac_oci_overhaul"
+  },
+  {
+    "name": "offmap_ability.napalm_strike",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.napalm_strike",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.napalm_strike"
+  },
+  {
+    "name": "offmap_ability.orbital_laser_sniper",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.orbital_laser_sniper",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "active.orbital_sniper_laser_lance"
+  },
+  {
+    "name": "offmap_ability.orbital_railgun",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 1859063524
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.orbital_railgun",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.shoot_orbital_railgun"
+  },
+  {
+    "name": "offmap_ability.overcharged_shield_projector",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.overcharged_shield_projector",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.overcharged_shield_projector"
+  },
+  {
+    "name": "offmap_ability.recon_flyover",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.recon_flyover",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.recon_flyover"
+  },
+  {
+    "name": "offmap_ability.rigged_for_demolition",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.rigged_for_demolition",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.rigged_for_demolition"
+  },
+  {
+    "name": "offmap_ability.rigged_for_explosion",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.rigged_for_explosion",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.rigged_for_explosion"
+  },
+  {
+    "name": "offmap_ability.rocket_pod_run_new",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.rocket_pod_run_new",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.rocket_pod_run_new"
+  },
+  {
+    "name": "offmap_ability.rocket_run",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.rocket_run",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.rocket_pod_run"
+  },
+  {
+    "name": "offmap_ability.sensor_decoy_array",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.sensor_decoy_array",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.sensor_decoy_array"
+  },
+  {
+    "name": "offmap_ability.sensor_decoys",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.sensor_decoys",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.sensor_decoys"
+  },
+  {
+    "name": "offmap_ability.sensor_decoys_oci_overhaul",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.sensor_decoys_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.sensor_decoys_oci_overhaul"
+  },
+  {
+    "name": "offmap_ability.shield_projector",
+    "UpgradeType": 2,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.shield_projector",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.shield_projector"
+  },
+  {
+    "name": "offmap_ability.show_of_force",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.show_of_force",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.show_of_force"
+  },
+  {
+    "name": "offmap_ability.signal_blocker",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.signal_blocker",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.block_signal"
+  },
+  {
+    "name": "offmap_ability.signal_jammer",
+    "UpgradeType": 1,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.signal_jammer",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.jam_signal"
+  },
+  {
+    "name": "offmap_ability.smart_airburst_shells",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.smart_airburst_shells",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.smart_airburst_shells"
+  },
+  {
+    "name": "offmap_ability.smoke_curtain",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 0,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.smoke_curtain",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.smoke_curtain"
+  },
+  {
+    "name": "offmap_ability.smoke_curtain_oci_overhaul",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.smoke_curtain_oci_overhaul",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.smoke_curtain_oci_overhaul"
+  },
+  {
+    "name": "offmap_ability.supply_drop",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.supply_drop",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.supply_drop"
+  },
+  {
+    "name": "offmap_ability.sustained_barrage",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 3,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.sustained_barrage",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.sustained_barrage"
+  },
+  {
+    "name": "offmap_ability.transmit_hum",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.transmit_hum",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.transmit_hum"
+  },
+  {
+    "name": "offmap_ability.transmit_hum_array",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 0,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.transmit_hum_array",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.transmit_hum_array"
+  },
+  {
+    "name": "offmap_ability.unguided_missle_strike",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.unguided_missle_strike",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.unguided_missile_strike"
+  },
+  {
+    "name": "offmap_ability.unguided_missle_strike_tutorial",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 1,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.unguided_missle_strike_tutorial",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.unguided_missile_strike_tutorial"
+  },
+  {
+    "name": "offmap_ability.upgraded_ion_cannon",
+    "UpgradeType": 0,
+    "OffmapAbilityType": 1,
+    "DelayInRounds": 2,
+    "AvailableDurationInRounds": 1,
+    "Repetitions": 1,
+    "RepetitionDelayInRounds": 1,
+    "SoundOnScheduled": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnAvailable": {
+      "bankId": 0,
+      "itemId": 0
+    },
+    "SoundOnUse": {
+      "bankId": 631059796,
+      "itemId": 866095814
+    },
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "offmap_ability.upgraded_ion_cannon",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SkillTemplate": "offmap.upgraded_ion_cannon"
+  }
+]

@@ -1,0 +1,393 @@
+[
+  {
+    "name": "enemy_asset.anti_tank_weapon_arsenal",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.anti_tank_weapon_arsenal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "AT-Weapon Arsenal",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units now carry an RPG.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units now carry an RPG.",
+    "m_LocalizedStrings": [
+      "AT-Weapon Arsenal",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units now carry an RPG."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_06_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.combat_drug_laboratory",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.combat_drug_laboratory",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Combat Drug Laboratory",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"hitpoints\">Hitpoints</link> of all pirate soldiers by $1.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"hitpoints\">Hitpoints</link> of all pirate soldiers by $1.",
+    "m_LocalizedStrings": [
+      "Combat Drug Laboratory",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"hitpoints\">Hitpoints</link> of all pirate soldiers by $1."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_06_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.combat_training_center",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.combat_training_center",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Combat Training Center",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units gain the \"counter-strike\" perk and will shoot back at their attacker if possible.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units gain the \"counter-strike\" perk and will shoot back at their attacker if possible.",
+    "m_LocalizedStrings": [
+      "Combat Training Center",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units gain the \"counter-strike\" perk and will shoot back at their attacker if possible."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_03_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.counter_intelligence_center",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.counter_intelligence_center",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Counter-Intelligence Center",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces player intelligence level by $1. ",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces player intelligence level by $1. ",
+    "m_LocalizedStrings": [
+      "Counter-Intelligence Center",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces player intelligence level by $1. "
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_07_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.forward_operating_bases",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.forward_operating_bases",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Forward Operating Bases",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases enemy army points by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases enemy army points by $1%.",
+    "m_LocalizedStrings": [
+      "Forward Operating Bases",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases enemy army points by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_05_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.hidden_supply_stashes",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.hidden_supply_stashes",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Hidden Supply Stashes",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases enemy army points by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases enemy army points by $1%.",
+    "m_LocalizedStrings": [
+      "Hidden Supply Stashes",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases enemy army points by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_05_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.improvised_metal_workshop",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.improvised_metal_workshop",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Improvised Metal Workshop",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"armor\">Armor</link> for all enemy pirate turrets and vehicles by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"armor\">Armor</link> for all enemy pirate turrets and vehicles by $1%.",
+    "m_LocalizedStrings": [
+      "Improvised Metal Workshop",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"armor\">Armor</link> for all enemy pirate turrets and vehicles by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_03_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.insurgents_hideout",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.insurgents_hideout",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Insurgents Hideout",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces mission supplies by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces mission supplies by $1%.",
+    "m_LocalizedStrings": [
+      "Insurgents Hideout",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces mission supplies by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_04_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.interdiction",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.interdiction",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Interdiction",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces player supplies by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces player supplies by $1%.",
+    "m_LocalizedStrings": [
+      "Interdiction",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces player supplies by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_04_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.orbital_imaging_relay",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.orbital_imaging_relay",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Orbital Imaging Relay",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"detection\">Detection</link> of all Pirate units by $1.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"detection\">Detection</link> of all Pirate units by $1.",
+    "m_LocalizedStrings": [
+      "Orbital Imaging Relay",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"detection\">Detection</link> of all Pirate units by $1."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_07_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.propaganda_center",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.propaganda_center",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Propaganda Center",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nRegular broadcasts with inspiring or more likely threatening messages.\n\nIncreases Pirate <link=\"discipline\">Discipline</link> by $1. ",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nRegular broadcasts with inspiring or more likely threatening messages.\n\nIncreases Pirate <link=\"discipline\">Discipline</link> by $1. ",
+    "m_LocalizedStrings": [
+      "Propaganda Center",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nRegular broadcasts with inspiring or more likely threatening messages.\n\nIncreases Pirate <link=\"discipline\">Discipline</link> by $1. "
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_01_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.rogue_anti_tank_arsenal",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.rogue_anti_tank_arsenal",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Anti-Tank Weapon Arsenal",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units now carry an RPG.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units now carry an RPG.",
+    "m_LocalizedStrings": [
+      "Anti-Tank Weapon Arsenal",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army infantry units now carry an RPG."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_05_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.rogue_atmospheric_comms_jammer",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.rogue_atmospheric_comms_jammer",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Atmospheric Comms Jammer",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nCommunication between the Major and the Impetus are partially jammed. Increases the delay on offmap abilities by $1 round.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nCommunication between the Major and the Impetus are partially jammed. Increases the delay on offmap abilities by $1 round.",
+    "m_LocalizedStrings": [
+      "Atmospheric Comms Jammer",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nCommunication between the Major and the Impetus are partially jammed. Increases the delay on offmap abilities by $1 round."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_02_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.rogue_raided_armory",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.rogue_raided_armory",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Raided Armory",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army Infantry units now carry Battle Rifles instead of Carbines.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army Infantry units now carry Battle Rifles instead of Carbines.",
+    "m_LocalizedStrings": [
+      "Raided Armory",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nAll Rogue Army Infantry units now carry Battle Rifles instead of Carbines."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_05_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.rogue_road_blocks",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.rogue_road_blocks",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Road Blocks",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces the players deployment zone by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces the players deployment zone by $1%.",
+    "m_LocalizedStrings": [
+      "Road Blocks",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces the players deployment zone by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_03_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.satellite_targeting_relay_station",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.satellite_targeting_relay_station",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Satellite Targeting Relay Station",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"accuracy\">Accuracy</link> for all pirates by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"accuracy\">Accuracy</link> for all pirates by $1%.",
+    "m_LocalizedStrings": [
+      "Satellite Targeting Relay Station",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nIncreases <link=\"accuracy\">Accuracy</link> for all pirates by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_02_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  },
+  {
+    "name": "enemy_asset.terror_camp",
+    "DisableAfterMission": false,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "enemy_asset.terror_camp",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "Name": "Terror Camp",
+    "Description": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces <link=\"discipline\">Discipline</link> of all player units by $1%.",
+    "DisplayDescription": "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces <link=\"discipline\">Discipline</link> of all player units by $1%.",
+    "m_LocalizedStrings": [
+      "Terror Camp",
+      "This is an active enemy asset. It grants its bonus to the enemy faction on this operation. It will be disabled for the rest of the operation when the corresponding mission is completed.\n\nReduces <link=\"discipline\">Discipline</link> of all player units by $1%."
+    ],
+    "HasIcon": true,
+    "IconAssetName": "enemy_asset_03_116x116",
+    "IconBig": "enemy_asset_icon_big_01",
+    "Effects": [
+      "(BaseGameEffect)"
+    ],
+    "Icon": null
+  }
+]

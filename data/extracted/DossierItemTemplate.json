@@ -1,0 +1,102 @@
+[
+  {
+    "name": "dossier.pilot",
+    "m_DossierType": 1,
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dossier.pilot",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_UnlockedLeaders": [
+      "pilot.exconde",
+      "pilot.ivey",
+      "pilot.rewa",
+      "pilot.bog",
+      "pilot.achilleas"
+    ],
+    "RedeemNotification": "New hirable pilot: {0}",
+    "m_TradeValues": [
+      15,
+      30,
+      60,
+      90,
+      140,
+      180,
+      250,
+      350
+    ],
+    "m_LocalizedStrings": [
+      "Pilot Dossier",
+      "Pilot Dossier Short Description",
+      "A carefully researched dossier about a potential Pilot to be added to the Impetus SL roster. Included are contact details, skill and ability assessments, and motivational profiles enabling us to convince this person to join our cause. \n\nUnlocks a random Pilot for hiring. ",
+      "New hirable pilot: {0}"
+    ],
+    "Title": "Pilot Dossier",
+    "DisplayTitle": "Pilot Dossier",
+    "ShortName": "Pilot Dossier Short Description",
+    "DisplayShortName": "Pilot Dossier Short Description",
+    "Description": "A carefully researched dossier about a potential Pilot to be added to the Impetus SL roster. Included are contact details, skill and ability assessments, and motivational profiles enabling us to convince this person to join our cause. \n\nUnlocks a random Pilot for hiring. ",
+    "DisplayDescription": "A carefully researched dossier about a potential Pilot to be added to the Impetus SL roster. Included are contact details, skill and ability assessments, and motivational profiles enabling us to convince this person to join our cause. \n\nUnlocks a random Pilot for hiring. ",
+    "HasIcon": true,
+    "IconAssetName": "dossier_pilot_144x144",
+    "Tags": [],
+    "Icon": null
+  },
+  {
+    "name": "dossier.squad_leader",
+    "m_DossierType": 0,
+    "Rarity": 0,
+    "MinCampaignProgress": 0,
+    "TradeValue": 10,
+    "BlackMarketMaxQuantity": 0,
+    "m_GameDesignComment": "",
+    "m_LocaState": 2,
+    "m_ID": "dossier.squad_leader",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "m_UnlockedLeaders": [
+      "squad_leader.wetteroth",
+      "squad_leader.greifinger",
+      "squad_leader.sy",
+      "squad_leader.yaz",
+      "squad_leader.vamplew",
+      "squad_leader.sachin",
+      "squad_leader.carda",
+      "squad_leader.darby",
+      "squad_leader.lim",
+      "squad_leader.pike",
+      "squad_leader.tech"
+    ],
+    "RedeemNotification": "New hirable squad leader: {0}",
+    "m_TradeValues": [
+      15,
+      25,
+      35,
+      50,
+      70,
+      90,
+      110,
+      140
+    ],
+    "m_LocalizedStrings": [
+      "Squad Leader Dossier",
+      "Squad Leader Dossier Short Description",
+      "A carefully researched dossier about a potential Squad Leader to be added to the Impetus SL roster. Included are contact details, skill and ability assessments, and motivational profiles enabling us to convince this person to join our cause. \n\nUnlocks a random Squad Leader for hiring. ",
+      "New hirable squad leader: {0}"
+    ],
+    "Title": "Squad Leader Dossier",
+    "DisplayTitle": "Squad Leader Dossier",
+    "ShortName": "Squad Leader Dossier Short Description",
+    "DisplayShortName": "Squad Leader Dossier Short Description",
+    "Description": "A carefully researched dossier about a potential Squad Leader to be added to the Impetus SL roster. Included are contact details, skill and ability assessments, and motivational profiles enabling us to convince this person to join our cause. \n\nUnlocks a random Squad Leader for hiring. ",
+    "DisplayDescription": "A carefully researched dossier about a potential Squad Leader to be added to the Impetus SL roster. Included are contact details, skill and ability assessments, and motivational profiles enabling us to convince this person to join our cause. \n\nUnlocks a random Squad Leader for hiring. ",
+    "HasIcon": true,
+    "IconAssetName": "dossier_infantry_144x144",
+    "Tags": [],
+    "Icon": null
+  }
+]

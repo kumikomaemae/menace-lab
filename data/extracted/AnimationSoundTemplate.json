@@ -1,0 +1,124 @@
+[
+  {
+    "name": "alien_bombardier_animation_sounds",
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "alien_bombardier_animation_sounds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SoundTriggers": [
+      "(SoundTrigger)"
+    ]
+  },
+  {
+    "name": "alien_warrior_animation_sounds",
+    "m_GameDesignComment": "",
+    "m_LocaState": 1,
+    "m_ID": "alien_warrior_animation_sounds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SoundTriggers": [
+      "(SoundTrigger)"
+    ]
+  },
+  {
+    "name": "construct_carrier_animation_sounds",
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "construct_carrier_animation_sounds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SoundTriggers": [
+      "(SoundTrigger)"
+    ]
+  },
+  {
+    "name": "construct_scarecrow_animation_sounds",
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "construct_scarecrow_animation_sounds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SoundTriggers": [
+      {
+        "Key": "scarecrow_attack_stab",
+        "Sounds": [
+          {
+            "bankId": 883172872,
+            "itemId": 476
+          }
+        ]
+      },
+      {
+        "Key": "scarecrow_attack_aoe",
+        "Sounds": [
+          {
+            "bankId": 883172872,
+            "itemId": 476
+          }
+        ]
+      },
+      "(SoundTrigger)"
+    ]
+  },
+  {
+    "name": "construct_soldier_animation_sounds",
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "construct_soldier_animation_sounds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SoundTriggers": [
+      {
+        "Key": "idle_var_02",
+        "Sounds": [
+          {
+            "bankId": 883172872,
+            "itemId": 476
+          }
+        ]
+      },
+      {
+        "Key": "idle_var_03",
+        "Sounds": [
+          {
+            "bankId": 883172872,
+            "itemId": 476
+          }
+        ]
+      },
+      {
+        "Key": "walk_hydraulic",
+        "Sounds": [
+          {
+            "bankId": 883172872,
+            "itemId": 476
+          }
+        ]
+      },
+      "(SoundTrigger)"
+    ]
+  },
+  {
+    "name": "infantry_weapon_animation_sounds",
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "infantry_weapon_animation_sounds",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SoundTriggers": [
+      "(SoundTrigger)"
+    ]
+  },
+  {
+    "name": "sounds_test",
+    "m_GameDesignComment": "",
+    "m_LocaState": 0,
+    "m_ID": "sounds_test",
+    "m_IsGarbage": false,
+    "m_IsInitialized": true,
+    "SoundTriggers": [
+      "(SoundTrigger)"
+    ]
+  }
+]

@@ -1,0 +1,1276 @@
+[
+  {
+    "name": "lightcondition.backbone_day",
+    "DustColor": {
+      "r": 0.44313726,
+      "g": 0.32941177,
+      "b": 0.21960784,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_backbone_day",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.backbone_day",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.backbone_dayovercast",
+    "DustColor": {
+      "r": 0.44313726,
+      "g": 0.32941177,
+      "b": 0.21960784,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_backbone_dayovercast",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.backbone_dayovercast",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.backbone_night",
+    "DustColor": {
+      "r": 0.44313726,
+      "g": 0.32941177,
+      "b": 0.21960784,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_backbone_night",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.backbone_night",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": "effect.light.night"
+  },
+  {
+    "name": "lightcondition.dice_day",
+    "DustColor": {
+      "r": 0.8784314,
+      "g": 0.88235295,
+      "b": 0.8862745,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.93962264,
+      "g": 0.93962264,
+      "b": 0.93962264,
+      "a": 0.0
+    },
+    "SnowAmount": 0.194,
+    "DirectionalLightPrefab": "p.directionallight_dice_day",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.dice_day",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.dice_dayovercast",
+    "DustColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.0
+    },
+    "SnowAmount": 0.2,
+    "DirectionalLightPrefab": "p.directionallight_dice_dayovercast",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.dice_dayovercast",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.dice_daysnowstorm",
+    "DustColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.0
+    },
+    "SnowAmount": 1.0,
+    "DirectionalLightPrefab": "p.directionallight_dice_daysnowstorm",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.dice_daysnowstorm",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.dice_night",
+    "DustColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.0
+    },
+    "SnowAmount": 0.2,
+    "DirectionalLightPrefab": "p.directionallight_dice_night",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.dice_nightclear",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": "effect.light.night"
+  },
+  {
+    "name": "lightcondition.dice_nightovercast",
+    "DustColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.0
+    },
+    "SnowAmount": 0.2,
+    "DirectionalLightPrefab": "p.directionallight_dice_night",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.dice_nightsnowstorm",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": "effect.light.night"
+  },
+  {
+    "name": "lightcondition.dice_nightsnowstorm",
+    "DustColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.6039216
+    },
+    "SnowColor": {
+      "r": 0.8509804,
+      "g": 0.8509804,
+      "b": 0.8509804,
+      "a": 0.0
+    },
+    "SnowAmount": 1.0,
+    "DirectionalLightPrefab": "p.directionallight_dice_nightsnowstorm",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.dice_nightsnowstorm",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": "effect.light.night"
+  },
+  {
+    "name": "lightcondition.mock_day",
+    "DustColor": {
+      "r": 0.74509805,
+      "g": 0.54901963,
+      "b": 0.3372549,
+      "a": 0.25490198
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_mock_day",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.mock_day",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.mock_dayovercast",
+    "DustColor": {
+      "r": 0.74509805,
+      "g": 0.54901963,
+      "b": 0.3372549,
+      "a": 0.2509804
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_mock_dayovercast",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.mock_dayovercast",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.mock_daysandstorm",
+    "DustColor": {
+      "r": 0.74509805,
+      "g": 0.54901963,
+      "b": 0.3372549,
+      "a": 0.2509804
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_mock_daysandstorm",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.mock_daysandstorm",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": null
+  },
+  {
+    "name": "lightcondition.mock_night",
+    "DustColor": {
+      "r": 0.74509805,
+      "g": 0.54901963,
+      "b": 0.3372549,
+      "a": 0.2509804
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_mock_night",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.mock_night",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": "effect.light.night"
+  },
+  {
+    "name": "lightcondition.mock_nightsandstorm",
+    "DustColor": {
+      "r": 0.74509805,
+      "g": 0.54901963,
+      "b": 0.3372549,
+      "a": 0.2509804
+    },
+    "SnowColor": {
+      "r": 0.9019608,
+      "g": 0.9019608,
+      "b": 0.9019608,
+      "a": 0.0
+    },
+    "SnowAmount": 0.0,
+    "DirectionalLightPrefab": "p.directionallight_mock_nightsandstorm",
+    "DirectionalActorLightPrefab": null,
+    "HDRPProfile": "vp.mock_nightsandstorm",
+    "TileHighlightColorOverrides": {
+      "UnwalkableColor": {
+        "Enabled": false
+      },
+      "FowUnwalkableColor": {
+        "Enabled": false
+      },
+      "FowOutlineColor": {
+        "Enabled": false
+      },
+      "FowOutlineInnerGlowColor": {
+        "Enabled": false
+      },
+      "ObjectiveColor": {
+        "Enabled": false
+      },
+      "ObjectiveGlowColor": {
+        "Enabled": false
+      },
+      "SkillRangeColor": {
+        "Enabled": false
+      },
+      "SkillRangeGlowColor": {
+        "Enabled": false
+      },
+      "AoEFillColor": {
+        "Enabled": false
+      },
+      "AoELineColor": {
+        "Enabled": false
+      },
+      "SpecialAoETileColor": {
+        "Enabled": false
+      },
+      "DelayedAoEFillColor": {
+        "Enabled": false
+      },
+      "DelayedAoEOutlineColor": {
+        "Enabled": false
+      },
+      "DelayedAoEInnerLineColor": {
+        "Enabled": false
+      },
+      "UnplayableOutlineColor": {
+        "Enabled": false
+      },
+      "EnemyViewColor": {
+        "Enabled": false
+      },
+      "EnemyViewGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsColor": {
+        "Enabled": false
+      },
+      "EnemySkillsGlowColor": {
+        "Enabled": false
+      },
+      "EnemySkillsTintColor": {
+        "Enabled": false
+      },
+      "MovementColor": {
+        "Enabled": false
+      },
+      "MovementGlowColor": {
+        "Enabled": false
+      },
+      "MovementTintColor": {
+        "Enabled": false
+      }
+    },
+    "SkillToApply": "effect.light.night"
+  }
+]

@@ -1,0 +1,154 @@
+[
+  {
+    "name": "skill_uses_display.ammo",
+    "ShowInItemTooltips": true,
+    "ShowOnSkillBarWeapon": false,
+    "NotchLayout": 2,
+    "NotchHeight": 12,
+    "NotchWidth": 6,
+    "NotchGapWidth": -1,
+    "NotchGroupGapWidth": 2,
+    "NotchFullTint": {
+      "r": 1.0,
+      "g": 0.8588236,
+      "b": 0.48627454,
+      "a": 1.0
+    },
+    "NotchFullDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchEmptyTint": {
+      "r": 1.0,
+      "g": 0.8588236,
+      "b": 0.48627454,
+      "a": 1.0
+    },
+    "NotchEmptyDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchFullIcon": "ammo_use_01",
+    "NotchFullDisabledIcon": "ammo_use_01",
+    "NotchEmptyIcon": "ammo_use_empty_01",
+    "NotchEmptyDisabledIcon": "ammo_use_empty_01"
+  },
+  {
+    "name": "skill_uses_display.charges",
+    "ShowInItemTooltips": false,
+    "ShowOnSkillBarWeapon": false,
+    "NotchLayout": 2,
+    "NotchHeight": 6,
+    "NotchWidth": 24,
+    "NotchGapWidth": 0,
+    "NotchGroupGapWidth": 2,
+    "NotchFullTint": {
+      "r": 0.035294093,
+      "g": 0.48450685,
+      "b": 0.92941177,
+      "a": 1.0
+    },
+    "NotchFullDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchEmptyTint": {
+      "r": 0.03529412,
+      "g": 0.4862745,
+      "b": 0.92941177,
+      "a": 1.0
+    },
+    "NotchEmptyDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchFullIcon": "skill_heat_full",
+    "NotchFullDisabledIcon": "skill_heat_full",
+    "NotchEmptyIcon": "skill_heat_empty",
+    "NotchEmptyDisabledIcon": "skill_heat_empty"
+  },
+  {
+    "name": "skill_uses_display.default",
+    "ShowInItemTooltips": true,
+    "ShowOnSkillBarWeapon": false,
+    "NotchLayout": 3,
+    "NotchHeight": 6,
+    "NotchWidth": 6,
+    "NotchGapWidth": 0,
+    "NotchGroupGapWidth": 2,
+    "NotchFullTint": {
+      "r": 1.0,
+      "g": 0.83921576,
+      "b": 0.49411768,
+      "a": 1.0
+    },
+    "NotchFullDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchEmptyTint": {
+      "r": 1.0,
+      "g": 0.83921576,
+      "b": 0.49411768,
+      "a": 1.0
+    },
+    "NotchEmptyDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchFullIcon": "skill_use_full",
+    "NotchFullDisabledIcon": "skill_use_full",
+    "NotchEmptyIcon": "skill_use_empty",
+    "NotchEmptyDisabledIcon": "skill_use_empty"
+  },
+  {
+    "name": "skill_uses_display.heat",
+    "ShowInItemTooltips": false,
+    "ShowOnSkillBarWeapon": true,
+    "NotchLayout": 2,
+    "NotchHeight": 6,
+    "NotchWidth": 17,
+    "NotchGapWidth": 0,
+    "NotchGroupGapWidth": 2,
+    "NotchFullTint": {
+      "r": 0.9294118,
+      "g": 0.03529412,
+      "b": 0.03529412,
+      "a": 1.0
+    },
+    "NotchFullDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchEmptyTint": {
+      "r": 0.9294118,
+      "g": 0.03529412,
+      "b": 0.03529412,
+      "a": 1.0
+    },
+    "NotchEmptyDisabledTint": {
+      "r": 0.54901963,
+      "g": 0.54901963,
+      "b": 0.54901963,
+      "a": 1.0
+    },
+    "NotchFullIcon": "skill_heat_full",
+    "NotchFullDisabledIcon": "skill_heat_full",
+    "NotchEmptyIcon": "skill_heat_empty",
+    "NotchEmptyDisabledIcon": "skill_heat_empty"
+  }
+]
